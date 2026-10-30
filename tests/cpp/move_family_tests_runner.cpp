@@ -7,7 +7,7 @@
 * spec to run_module. The section translation units supply the predicate bodies
 * the spec's entries reference.
 *
-* path:  /build/cmake/config/testing/djinterp/restd/move_family/move_family_tests_runner.cpp
+* path:  /build/cmake/config/testing/re_std/cpp/move_family_tests_runner.cpp
 * author(s): Samuel 'teer' Neal-Blim                       created: 2026.07.10
 ******************************************************************************/
 
@@ -18,8 +18,7 @@
 #include "move_family_tests.hpp"
 
 
-int
-main()
+int main()
 {
     namespace dt = ::djinterp::test;
     namespace tt = ::djinterp::testing;
