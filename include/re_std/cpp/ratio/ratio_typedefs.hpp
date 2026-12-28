@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           ratio_typedefs.hpp
+* re_std [ratio]                                              ratio_typedefs.hpp
 *
 * SI prefix typedefs header:
 *   The twenty named ratios of the SI prefix system, from atto to exa
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio_typedefs.hpp
+* path:      /include/re_std/cpp/ratio/ratio_typedefs.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

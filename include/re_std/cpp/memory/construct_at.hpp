@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             construct_at.hpp
+* re_std [memory]                                               construct_at.hpp
 *
 * placement-new wrapper, normalised to look like a function call:
 *   re_std::construct_at(_p, _args...) is equivalent to
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/construct_at.hpp
+* path:      /include/re_std/cpp/memory/construct_at.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

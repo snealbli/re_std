@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 invoke_r.hpp
+* re_std [functional]                                               invoke_r.hpp
 *
 * invoke_r function header:
 * function: invoke with an explicit return type.
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/invoke_r.hpp
+* path:      /include/re_std/cpp/functional/invoke_r.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.26

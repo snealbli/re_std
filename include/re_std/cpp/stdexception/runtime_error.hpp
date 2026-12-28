@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            runtime_error.hpp
+* re_std [stdexception]                                        runtime_error.hpp
 *
 * runtime_error:
 *   base of the "errors detectable only as the program runs" branch of
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/runtime_error.hpp
+* path:      /include/re_std/cpp/stdexception/runtime_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

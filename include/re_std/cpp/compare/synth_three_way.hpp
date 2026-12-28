@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          synth_three_way.hpp
+* re_std [compare]                                           synth_three_way.hpp
 *
 * synth-three-way, the standard's exposition-only comparison:
 *   What a pair, a tuple and an array order an element by: the element's own <=>
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/compare/synth_three_way.hpp
+* path:      /include/re_std/cpp/compare/synth_three_way.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

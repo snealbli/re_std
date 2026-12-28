@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              ranges_swap.hpp
+* re_std [concepts]                                              ranges_swap.hpp
 *
 * ranges_swap swap specialization header:
 *   the re_std::ranges::swap customisation point object.
@@ -61,7 +61,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/ranges_swap.hpp
+* path:      /include/re_std/cpp/concepts/ranges_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.25

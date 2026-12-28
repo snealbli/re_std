@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     charconv
+* re_std [charconv]                                                     charconv
 *
 * <charconv>, complete:
 *   Every header of re_std's charconv module: numbers to text and text to
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/charconv
+* path:      /include/re_std/cpp/charconv/charconv
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

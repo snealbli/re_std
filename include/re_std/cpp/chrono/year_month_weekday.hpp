@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       year_month_weekday.hpp
+* re_std [chrono]                                         year_month_weekday.hpp
 *
 * chrono::year_month_weekday, the first, second ... of a weekday in a month:
 *   2026y/November/Thursday[4]. It converts to a sys_days and from one.
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/year_month_weekday.hpp
+* path:      /include/re_std/cpp/chrono/year_month_weekday.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

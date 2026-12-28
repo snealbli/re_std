@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            valarray_swap.hpp
+* re_std [valarray]                                            valarray_swap.hpp
 *
 * swap of two valarrays:
 *   Their elements change hands and none is copied, so the arrays may differ in
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/valarray_swap.hpp
+* path:      /include/re_std/cpp/valarray/valarray_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

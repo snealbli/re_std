@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             bitset_tests.cpp
+* re_std [bitset]                                               bitset_tests.cpp
 *
 *   re_std::bitset against std::bitset: the same operations on both, at widths
 * that are less than a word, a word, one more, and several, and the same bits,
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/bitset/bitset_tests.cpp
+* path:      /tests/cpp/bitset/bitset_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -20,10 +20,10 @@
 #include <stdexcept>  // std::overflow_error, std::invalid_argument
 #include <string>     // std::string
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/bitset/bitset.hpp"  // re_std::bitset
+#include "../../../include/re_std/cpp/bitset/bitset.hpp"  // re_std::bitset
 
 
 NS_DJINTERP

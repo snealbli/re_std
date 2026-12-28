@@ -1,14 +1,14 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       bitset
+* re_std [bitset]                                                         bitset
 *
 * <bitset> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/bitset/.
+*   Aggregates the granular headers under /include/re_std/cpp/bitset/.
 *
 *   All of std::bitset is here, from C++11: the bits, their hash, the
 * strings they are read from and written to, and the stream operators.
 *
 *
-* path:      /inc/re_std/cpp/bitset/bitset
+* path:      /include/re_std/cpp/bitset/bitset
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.23

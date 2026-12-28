@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     bad_array_new_length.hpp
+* re_std [new]                                          bad_array_new_length.hpp
 *
 * bad_array_new_length header:
 *   Exception thrown by array form of operator new when the total
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/bad_array_new_length.hpp
+* path:      /include/re_std/cpp/new/bad_array_new_length.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

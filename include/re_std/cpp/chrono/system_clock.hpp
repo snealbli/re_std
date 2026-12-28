@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             system_clock.hpp
+* re_std [chrono]                                               system_clock.hpp
 *
 * the system_clock class:
 *   The wall clock. Its epoch is the Unix epoch - 1970-01-01 00:00:00
@@ -59,7 +59,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/system_clock.hpp
+* path:      /include/re_std/cpp/chrono/system_clock.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.24

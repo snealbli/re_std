@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         container_memory.hpp
+* re_std [memory]                                           container_memory.hpp
 *
 * What a container asks of its allocator:
 *   at every level: where the room comes from and goes to, how an element is
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_memory.hpp
+* path:      /include/re_std/cpp/memory/container_memory.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.26

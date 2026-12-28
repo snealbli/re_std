@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           atomic_pointer.hpp
+* re_std [memory]                                             atomic_pointer.hpp
 *
 * a pointer that several threads may set:
 *   The database of time zones is read when it is first asked for, a zone when
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/atomic_pointer.hpp
+* path:      /include/re_std/cpp/memory/atomic_pointer.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.26

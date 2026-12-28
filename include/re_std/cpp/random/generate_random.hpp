@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          generate_random.hpp
+* re_std [random]                                            generate_random.hpp
 *
 * The function templates ranges::generate_random:
 *   A whole range filled with a generator's numbers, or a distribution's, in one
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/random/generate_random.hpp
+* path:      /include/re_std/cpp/random/generate_random.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

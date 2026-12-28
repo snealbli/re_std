@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                          set
+* re_std [set]                                                               set
 *
 * The umbrella of re_std's <set>:
 *   set<Key, Compare, Allocator>, keys in an order, each of them once, and
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/set/set
+* path:      /include/re_std/cpp/set/set
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.26

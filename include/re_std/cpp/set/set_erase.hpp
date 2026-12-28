@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                set_erase.hpp
+* re_std [set]                                                     set_erase.hpp
 *
 * Taking elements out of a set by a test:
 *   erase_if, which gives how many went. std has it from C++20.
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/set/set_erase.hpp
+* path:      /include/re_std/cpp/set/set_erase.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          underflow_error.hpp
+* re_std [stdexception]                                      underflow_error.hpp
 *
 * underflow_error:
 *   <stdexcept> class derived from runtime_error; reported on arithmetic underflow. Runtime-provided,
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/underflow_error.hpp
+* path:      /include/re_std/cpp/stdexception/underflow_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

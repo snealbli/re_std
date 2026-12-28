@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               duration_compare_three_way.hpp
+* re_std [chrono]                                 duration_compare_three_way.hpp
 *
 * the duration three-way comparison:
 *   operator<=> for durations of mixed periods. C++20 only - the
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_compare_three_way.hpp
+* path:      /include/re_std/cpp/chrono/duration_compare_three_way.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

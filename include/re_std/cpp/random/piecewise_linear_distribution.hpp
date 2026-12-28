@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                            piecewise_linear_distribution.hpp
+* re_std [random]                              piecewise_linear_distribution.hpp
 *
 * The class template piecewise_linear_distribution:
 *   Numbers over intervals side by side, whose density runs straight from one
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/piecewise_linear_distribution.hpp
+* path:      /include/re_std/cpp/random/piecewise_linear_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         contiguous_range.hpp
+* re_std [ranges]                                           contiguous_range.hpp
 *
 * contiguous_range concept-trait header:
 *   Provides the C++20 contiguous_range concept as a SFINAE-detection
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/ranges/contiguous_range.hpp
+* path:      /include/re_std/cpp/ranges/contiguous_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.24

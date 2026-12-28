@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             iter_concept.hpp
+* re_std [iterator]                                             iter_concept.hpp
 *
 * iter_concept trait header:
 *   ITER_CONCEPT - the member-typedef pull-through that decides which iterator
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/iter_concept.hpp
+* path:      /include/re_std/cpp/iterator/iter_concept.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.24

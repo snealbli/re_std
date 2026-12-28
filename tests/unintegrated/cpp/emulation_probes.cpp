@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         emulation_probes.cpp
+* re_std [core]                                             emulation_probes.cpp
 *
 * Probes of how later language features can be written at C++98.
 *   Evidence for re_std's audit of 2026.12.21, which rates how hard each
@@ -14,7 +14,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/emulation_probes.cpp
+* path:      /tests/unintegrated/cpp/emulation_probes.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.21
 *                                                            revised: 2026.12.21
@@ -24,10 +24,10 @@
 #include <cstdio>   // printf
 #include <vector>   // vector
 // re_std
-#include "../../../../inc/re_std/config.hpp"  // RE_STD_* configuration
-#include "../../../../inc/re_std/cpp/type_traits/false_type.hpp"  // false_type
-#include "../../../../inc/re_std/cpp/type_traits/is_pointer.hpp"  // is_pointer
-#include "../../../../inc/re_std/cpp/type_traits/true_type.hpp"   // true_type
+#include "../../../include/re_std/config.hpp"  // RE_STD_* configuration
+#include "../../../include/re_std/cpp/type_traits/false_type.hpp"  // false_type
+#include "../../../include/re_std/cpp/type_traits/is_pointer.hpp"  // is_pointer
+#include "../../../include/re_std/cpp/type_traits/true_type.hpp"   // true_type
 
 
 // RE_STD_PROBE_TYPEOF

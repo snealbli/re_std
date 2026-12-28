@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       integer_arithmetic.hpp
+* re_std [cstdlib]                                        integer_arithmetic.hpp
 *
 * the integer abs and div families (re-exports):
 *   abs / labs / llabs, div / ldiv / lldiv, and the div_t / ldiv_t /
@@ -51,7 +51,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/integer_arithmetic.hpp
+* path:      /include/re_std/cpp/cstdlib/integer_arithmetic.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.22

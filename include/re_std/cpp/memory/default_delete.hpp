@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           default_delete.hpp
+* re_std [memory]                                             default_delete.hpp
 *
 * the default deleter for unique_ptr:
 *   default_delete<T>     -  calls `delete _p` on its argument.
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/default_delete.hpp
+* path:      /include/re_std/cpp/memory/default_delete.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

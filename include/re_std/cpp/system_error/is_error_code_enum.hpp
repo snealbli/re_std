@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       is_error_code_enum.hpp
+* re_std [system_error]                                   is_error_code_enum.hpp
 *
 * the is_error_code_enum trait (re-export + _v back-port):
 *   the user customisation-point trait marking an enum as an error_code enum
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/is_error_code_enum.hpp
+* path:      /include/re_std/cpp/system_error/is_error_code_enum.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

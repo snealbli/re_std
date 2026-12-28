@@ -1,9 +1,9 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   config.hpp
+* re_std [core]                                                       config.hpp
 *
 * re_std's own configuration: everything it needs to know about the language,
 * the compiler and the runtime, and the qualifier kit it spells its code with.
-*   re_std stands on its own - nothing under inc/re_std/ includes anything
+*   re_std stands on its own - nothing under include/re_std/ includes anything
 * outside it - so this header replaces what it used to take from djinterp's
 * root and env layer. Every macro is spelled RE_STD_, never D_, so this kit and
 * djinterp's can never collide, and each answers exactly as its djinterp
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/config.hpp
+* path:      /include/re_std/config.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.10.01
 *                                                            revised: 2026.12.23

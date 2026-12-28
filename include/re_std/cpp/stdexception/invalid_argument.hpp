@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         invalid_argument.hpp
+* re_std [stdexception]                                     invalid_argument.hpp
 *
 * invalid_argument:
 *   <stdexcept> class derived from logic_error; reported for an argument value that is invalid for the operation. Runtime-provided,
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/invalid_argument.hpp
+* path:      /include/re_std/cpp/stdexception/invalid_argument.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               shift_left.hpp
+* re_std [algorithm]                                              shift_left.hpp
 *
 * shift_left algorithm header:
 *   Shifts the elements of [_first, _last) leftward by _n positions.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/shift_left.hpp
+* path:      /include/re_std/cpp/algorithm/shift_left.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

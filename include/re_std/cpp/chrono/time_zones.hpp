@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               time_zones.hpp
+* re_std [chrono]                                                 time_zones.hpp
 *
 * All of <chrono>'s time zones:
 *   The database, its zones and links, what a zone does and when, and a time in
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_zones.hpp
+* path:      /include/re_std/cpp/chrono/time_zones.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

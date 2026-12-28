@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  set_pmr.hpp
+* re_std [set]                                                       set_pmr.hpp
 *
 * sets that ask a memory_resource:
 *   pmr::set<Key, Compare> and pmr::multiset<Key, Compare> are set and multiset
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/set/set_pmr.hpp
+* path:      /include/re_std/cpp/set/set_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

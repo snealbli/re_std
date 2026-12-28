@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                make_shared_for_overwrite.hpp
+* re_std [memory]                                  make_shared_for_overwrite.hpp
 *
 * default-init variant of make_shared:
 *   make_shared_for_overwrite<T>()      non-array, default-init
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/make_shared_for_overwrite.hpp
+* path:      /include/re_std/cpp/memory/make_shared_for_overwrite.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.26

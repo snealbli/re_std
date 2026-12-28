@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         forward_list_pmr.hpp
+* re_std [forward_list]                                     forward_list_pmr.hpp
 *
 * a forward_list that asks a memory_resource:
 *   pmr::forward_list<T> is forward_list<T> with a polymorphic_allocator, and so
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/forward_list/forward_list_pmr.hpp
+* path:      /include/re_std/cpp/forward_list/forward_list_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

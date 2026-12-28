@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     errc.hpp
+* re_std [system_error]                                                 errc.hpp
 *
 * the errc scoped enumeration (re-export), and a class in its place at C++98:
 *   errc is a C++11 scoped enumeration whose enumerators mirror the POSIX
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/system_error/errc.hpp
+* path:      /include/re_std/cpp/system_error/errc.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.23

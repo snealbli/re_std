@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    pair_common_reference.hpp
+* re_std [utility]                                     pair_common_reference.hpp
 *
 * what two pairs have in common:
 *   common_type of two pairs is the pair of their members' common types, and
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++23 <--> C++26
-* path:      /inc/re_std/cpp/utility/pair_common_reference.hpp
+* path:      /include/re_std/cpp/utility/pair_common_reference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

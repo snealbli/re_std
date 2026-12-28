@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     special_member_param.hpp
+* re_std [utility]                                      special_member_param.hpp
 *
 * special_member_param support header:
 *   internal::copy_param and internal::move_param: the parameter of a copy or
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/special_member_param.hpp
+* path:      /include/re_std/cpp/utility/special_member_param.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

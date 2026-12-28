@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           is_polymorphic.hpp
+* re_std [type_traits]                                        is_polymorphic.hpp
 *
 * is_polymorphic trait header:
 *   is_polymorphic<T>::value is true iff T is a class type declaring or
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_polymorphic.hpp
+* path:      /include/re_std/cpp/type_traits/is_polymorphic.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.27
 *                                                            revised: 2026.12.21

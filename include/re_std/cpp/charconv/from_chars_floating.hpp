@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      from_chars_floating.hpp
+* re_std [charconv]                                      from_chars_floating.hpp
 *
 * from_chars of a floating-point value:
 *   What strtod reads in the C locale, but no space and no plus sign at the
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/from_chars_floating.hpp
+* path:      /include/re_std/cpp/charconv/from_chars_floating.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

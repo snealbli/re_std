@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             pool_options.hpp
+* re_std [memory_resource]                                      pool_options.hpp
 *
 * what a pool resource is asked for:
 *   How many blocks one chunk of a pool has at most, and how large a block is
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/pool_options.hpp
+* path:      /include/re_std/cpp/memory_resource/pool_options.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

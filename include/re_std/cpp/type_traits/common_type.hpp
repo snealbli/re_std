@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              common_type.hpp
+* re_std [type_traits]                                           common_type.hpp
 *
 * common_type trait:
 *   The "type all of the inputs share" computation, used most prominently
@@ -58,7 +58,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/common_type.hpp
+* path:      /include/re_std/cpp/type_traits/common_type.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

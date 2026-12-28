@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          iterator_traits.hpp
+* re_std [iterator]                                          iterator_traits.hpp
 *
 * iterator_traits class header:
 * extracts the five (or six, on C++20+) type aliases that an iterator
@@ -65,7 +65,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/iterator_traits.hpp
+* path:      /include/re_std/cpp/iterator/iterator_traits.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.24

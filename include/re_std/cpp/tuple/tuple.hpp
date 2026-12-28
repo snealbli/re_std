@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    tuple.hpp
+* re_std [tuple]                                                       tuple.hpp
 *
 * tuple class header:
 *   Fixed-size collection of heterogeneous values, a generalisation of `pair` to
@@ -64,7 +64,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple.hpp
+* path:      /include/re_std/cpp/tuple/tuple.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      variant_alternative.hpp
+* re_std [variant]                                       variant_alternative.hpp
 *
 * variant_alternative trait header:
 *   variant_alternative<I, V>::type yields the I-th alternative
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_alternative.hpp
+* path:      /include/re_std/cpp/variant/variant_alternative.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

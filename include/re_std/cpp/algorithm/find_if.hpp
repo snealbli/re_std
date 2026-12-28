@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  find_if.hpp
+* re_std [algorithm]                                                 find_if.hpp
 *
 * find_if algorithm header:
 *   Linear search for the first element in [_first, _last) satisfying
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/find_if.hpp
+* path:      /include/re_std/cpp/algorithm/find_if.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           noop_coroutine.hpp
+* re_std [coroutine]                                          noop_coroutine.hpp
 *
 * noop_coroutine function header:
 *   noop_coroutine() returns a handle to a coroutine that does nothing when
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/noop_coroutine.hpp
+* path:      /include/re_std/cpp/coroutine/noop_coroutine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

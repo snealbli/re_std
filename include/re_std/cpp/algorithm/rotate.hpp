@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   rotate.hpp
+* re_std [algorithm]                                                  rotate.hpp
 *
 * rotate algorithm header:
 *   Performs a left rotation on [_first, _last) such that the element
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/rotate.hpp
+* path:      /include/re_std/cpp/algorithm/rotate.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

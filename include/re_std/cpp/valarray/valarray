@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     valarray
+* re_std [valarray]                                                     valarray
 *
 * <valarray>, complete:
 *   Every header of re_std's valarray module: the class template valarray and
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/valarray
+* path:      /include/re_std/cpp/valarray/valarray
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

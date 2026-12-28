@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    print.hpp
+* re_std [print]                                                       print.hpp
 *
 * Text made of values, printed:
 *   print("{} is {:.2f}", name, value) writes what format would give to stdout,
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/print/print.hpp
+* path:      /include/re_std/cpp/print/print.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

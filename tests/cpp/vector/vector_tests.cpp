@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             vector_tests.cpp
+* re_std [vector]                                               vector_tests.cpp
 *
 *   re_std's <vector>: long runs of random operations beside std's own vector;
 * what becomes of the elements, which are counted, and of the vector when one of
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/vector/vector_tests.cpp
+* path:      /tests/cpp/vector/vector_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25
@@ -23,11 +23,11 @@
 #include <string>     // std::string
 #include <vector>     // std::vector, the model
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 #include "../containers/container_objects.hpp"  // counted, numbered, dice ...
 // re_std
-#include "../../../../inc/re_std/cpp/vector/vector"  // the module
+#include "../../../include/re_std/cpp/vector/vector"  // the module
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std
@@ -42,7 +42,7 @@
     #include <compare>  // std::partial_ordering
     #include <ranges>   // std::ranges::contiguous_range
     // re_std
-    #include "../../../../inc/re_std/cpp/string/string"  // in constexpr
+    #include "../../../include/re_std/cpp/string/string"  // in constexpr
 #endif
 
 

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               time_point.hpp
+* re_std [chrono]                                                 time_point.hpp
 *
 * the time_point class template:
 *   A duration measured from a clock's epoch, tagged with the clock it was
@@ -48,7 +48,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_point.hpp
+* path:      /include/re_std/cpp/chrono/time_point.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.22

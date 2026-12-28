@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                make_heap.hpp
+* re_std [algorithm]                                               make_heap.hpp
 *
 * make_heap algorithm header:
 *   Rearranges [_first, _last) into a max-heap per operator< (or _comp).
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/make_heap.hpp
+* path:      /include/re_std/cpp/algorithm/make_heap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

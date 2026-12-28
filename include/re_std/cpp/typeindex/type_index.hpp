@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               type_index.hpp
+* re_std [typeindex]                                              type_index.hpp
 *
 * class type_index:
 *   Copyable, assignable wrapper around a std::type_info reference, so a
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/typeindex/type_index.hpp
+* path:      /include/re_std/cpp/typeindex/type_index.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.05
 *                                                            revised: 2026.12.21

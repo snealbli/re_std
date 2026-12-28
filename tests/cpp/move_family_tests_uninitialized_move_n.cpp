@@ -1,9 +1,9 @@
 /*******************************************************************************
-* djinterp [re_std]                   move_family_tests_uninitialized_move_n.cpp
+* re_std [core]                       move_family_tests_uninitialized_move_n.cpp
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/move_family_tests_uninitialized_move_n.cpp
+* path:      /tests/cpp/move_family_tests_uninitialized_move_n.cpp
 * link(s):   TBA
 * author(s): TBA                                                    created: TBA
 *                                                            revised: 2026.12.21

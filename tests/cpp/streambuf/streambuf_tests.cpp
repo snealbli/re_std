@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          streambuf_tests.cpp
+* re_std [streambuf]                                         streambuf_tests.cpp
 *
 *   re_std::basic_streambuf against std::basic_streambuf: one buffer, written
 * once over whichever base it is given, run through the same random calls on
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/streambuf/streambuf_tests.cpp
+* path:      /tests/cpp/streambuf/streambuf_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -20,10 +20,10 @@
 #include <streambuf>  // std::basic_streambuf
 #include <string>     // std::basic_string, std::to_string
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/streambuf/basic_streambuf.hpp"
+#include "../../../include/re_std/cpp/streambuf/basic_streambuf.hpp"
 
 
 NS_DJINTERP

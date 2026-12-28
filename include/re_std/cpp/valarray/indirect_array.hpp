@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           indirect_array.hpp
+* re_std [valarray]                                           indirect_array.hpp
 *
 * The class template indirect_array:
 *   What v[indices] gives for a valarray that may change and an array of size_t:
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/indirect_array.hpp
+* path:      /include/re_std/cpp/valarray/indirect_array.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

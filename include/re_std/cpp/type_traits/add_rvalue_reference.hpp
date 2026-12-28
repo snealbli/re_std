@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     add_rvalue_reference.hpp
+* re_std [type_traits]                                  add_rvalue_reference.hpp
 *
 * add_rvalue_reference trait header:
 *   Yields the rvalue-reference form of Type. If Type is `void` (any
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/add_rvalue_reference.hpp
+* path:      /include/re_std/cpp/type_traits/add_rvalue_reference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

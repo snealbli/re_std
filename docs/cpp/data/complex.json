@@ -1,6 +1,6 @@
 {
   "header": "<complex>",
-  "subtitle": "Measured 2026-12-22: 28 of 29 rows work (26 from C++98, 2 from C++11 or C++14). SHIPPED 2026-12-22. The whole of <complex> through C++26 but the extended floating-point types, in 13 headers and the umbrella. Everything is constexpr from C++14 at the latest, the elementary functions included, which std makes so in C++26. Those functions are ported from djinterp's math module by scripts/re_std/port_math_kernels.py, one text for both halves. A program that includes the umbrella compiles in under half the time std's <complex> takes, since it includes no stream.",
+  "subtitle": "Measured 2026-12-22: 28 of 29 rows work (26 from C++98, 2 from C++11 or C++14). SHIPPED 2026-12-22. The whole of <complex> through C++26 but the extended floating-point types, in 13 headers and the umbrella. Everything is constexpr from C++14 at the latest, the elementary functions included, which std makes so in C++26. Those functions are ported from djinterp's math module by scripts/port_math_kernels.py, one text for both halves. A program that includes the umbrella compiles in under half the time std's <complex> takes, since it includes no stream.",
   "legend_blurb": "<complex> provides complex numbers: the class template, its arithmetic, and the elementary functions of a complex number.",
   "symbols": [
     {

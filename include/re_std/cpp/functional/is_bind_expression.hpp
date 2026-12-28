@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       is_bind_expression.hpp
+* re_std [functional]                                     is_bind_expression.hpp
 *
 * is_bind_expression trait header:
 * trait: detects bind-expression types.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/is_bind_expression.hpp
+* path:      /include/re_std/cpp/functional/is_bind_expression.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

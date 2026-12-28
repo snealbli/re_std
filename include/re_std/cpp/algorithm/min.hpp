@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      min.hpp
+* re_std [algorithm]                                                     min.hpp
 *
 * min algorithm header:
 *   Two families, each with a comparator overload:
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/min.hpp
+* path:      /include/re_std/cpp/algorithm/min.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

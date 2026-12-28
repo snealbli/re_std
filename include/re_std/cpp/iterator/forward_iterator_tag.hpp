@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     forward_iterator_tag.hpp
+* re_std [iterator]                                     forward_iterator_tag.hpp
 *
 * forward_iterator_tag class header:
 * tag for forward iterators — multi-pass, single-direction iteration.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/forward_iterator_tag.hpp
+* path:      /include/re_std/cpp/iterator/forward_iterator_tag.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

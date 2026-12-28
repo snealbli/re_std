@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               slide_view.hpp
+* re_std [ranges]                                                 slide_view.hpp
 *
 * slide_view header:
 *   Provides the C++23 sliding-window adaptor. slide_view<V> yields
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/slide_view.hpp
+* path:      /include/re_std/cpp/ranges/slide_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

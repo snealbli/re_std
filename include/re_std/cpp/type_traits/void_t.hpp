@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   void_t.hpp
+* re_std [type_traits]                                                void_t.hpp
 *
 * void_t alias header:
 *   Maps any well-formed type sequence to `void`. The cornerstone of
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/void_t.hpp
+* path:      /include/re_std/cpp/type_traits/void_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     size.hpp
+* re_std [iterator]                                                     size.hpp
 *
 * size function header:
 * size(c) returns c.size() for containers, or the extent N for raw
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/size.hpp
+* path:      /include/re_std/cpp/iterator/size.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

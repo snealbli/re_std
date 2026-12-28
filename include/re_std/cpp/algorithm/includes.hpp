@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 includes.hpp
+* re_std [algorithm]                                                includes.hpp
 *
 * includes algorithm header:
 *   Returns true if every element of the sorted range [_first2, _last2)
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/includes.hpp
+* path:      /include/re_std/cpp/algorithm/includes.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

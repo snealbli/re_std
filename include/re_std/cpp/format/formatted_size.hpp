@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           formatted_size.hpp
+* re_std [format]                                             formatted_size.hpp
 *
 * How large a text would be:
 *   formatted_size counts the characters of what format would give, without a
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/formatted_size.hpp
+* path:      /include/re_std/cpp/format/formatted_size.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          pair_tuple_size.hpp
+* re_std [tuple]                                             pair_tuple_size.hpp
 *
 * tuple_size<pair> specialisation header:
 *   Specialises re_std::tuple_size for re_std::pair so that
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/pair_tuple_size.hpp
+* path:      /include/re_std/cpp/tuple/pair_tuple_size.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

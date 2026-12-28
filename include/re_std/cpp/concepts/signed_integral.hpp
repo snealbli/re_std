@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          signed_integral.hpp
+* re_std [concepts]                                          signed_integral.hpp
 *
 * signed_integral concept header:
 *   Type is a signed integral type.
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/signed_integral.hpp
+* path:      /include/re_std/cpp/concepts/signed_integral.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

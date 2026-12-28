@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              add_pointer.hpp
+* re_std [type_traits]                                           add_pointer.hpp
 *
 * add_pointer trait header:
 *   Yields the pointer-to form of Type, stripping any top-level
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/add_pointer.hpp
+* path:      /include/re_std/cpp/type_traits/add_pointer.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

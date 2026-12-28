@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            optional_hash.hpp
+* re_std [optional]                                            optional_hash.hpp
 *
 * optional_hash support header:
 *   hash<optional<T>> specialisation.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/optional/optional_hash.hpp
+* path:      /include/re_std/cpp/optional/optional_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

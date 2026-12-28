@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      static_pointer_cast.hpp
+* re_std [memory]                                        static_pointer_cast.hpp
 *
 * static_pointer_cast function header:
 * shared_ptr cast that uses static_cast on the underlying pointer.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/static_pointer_cast.hpp
+* path:      /include/re_std/cpp/memory/static_pointer_cast.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

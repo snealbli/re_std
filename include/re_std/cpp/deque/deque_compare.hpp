@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            deque_compare.hpp
+* re_std [deque]                                               deque_compare.hpp
 *
 * The comparisons of deques:
 *   two are equal when they have as many elements, each equal to its fellow, and
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/deque/deque_compare.hpp
+* path:      /include/re_std/cpp/deque/deque_compare.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

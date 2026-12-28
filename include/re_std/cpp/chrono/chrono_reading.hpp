@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           chrono_reading.hpp
+* re_std [chrono]                                             chrono_reading.hpp
 *
 * A time or a date, put together from what was read:
 *   A format string may name a day in many ways: by its month and day, by its
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_reading.hpp
+* path:      /include/re_std/cpp/chrono/chrono_reading.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

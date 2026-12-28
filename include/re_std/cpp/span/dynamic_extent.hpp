@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           dynamic_extent.hpp
+* re_std [span]                                               dynamic_extent.hpp
 *
 * the dynamic_extent constant:
 *   Sentinel size used as the default second template argument of
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/span/dynamic_extent.hpp
+* path:      /include/re_std/cpp/span/dynamic_extent.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

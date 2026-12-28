@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             initializer_list
+* re_std [initializer_list]                                     initializer_list
 *
 * umbrella header for the re_std initializer_list module:
 *   pulls in every granular module of <initializer_list>: the
@@ -8,7 +8,7 @@
 *   symbol may include the corresponding granular header instead.
 *
 *
-* path:      /inc/re_std/initializer_list/initializer_list
+* path:      /include/re_std/cpp/initializer_list/initializer_list
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.10.01

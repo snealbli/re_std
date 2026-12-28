@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           view_interface.hpp
+* re_std [ranges]                                             view_interface.hpp
 *
 * view_interface CRTP base header:
 *   Provides the C++20 CRTP base class that supplies a uniform set of
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/view_interface.hpp
+* path:      /include/re_std/cpp/ranges/view_interface.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

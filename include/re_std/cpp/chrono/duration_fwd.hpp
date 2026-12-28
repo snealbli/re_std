@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             duration_fwd.hpp
+* re_std [chrono]                                               duration_fwd.hpp
 *
 * the duration forward declaration and the is_duration trait:
 *   This header exists to break a dependency cycle, and holds nothing the
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_fwd.hpp
+* path:      /include/re_std/cpp/chrono/duration_fwd.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

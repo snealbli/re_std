@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           format_unicode.hpp
+* re_std [format]                                             format_unicode.hpp
 *
 * The columns a text takes:
 *   <format> fills a field to a width in columns, and cuts a string to a
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_unicode.hpp
+* path:      /include/re_std/cpp/format/format_unicode.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

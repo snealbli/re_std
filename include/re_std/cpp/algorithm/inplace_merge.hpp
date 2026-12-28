@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            inplace_merge.hpp
+* re_std [algorithm]                                           inplace_merge.hpp
 *
 * inplace_merge algorithm header:
 *   Merges two consecutive sorted subranges [_first, _middle) and
@@ -52,7 +52,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/inplace_merge.hpp
+* path:      /include/re_std/cpp/algorithm/inplace_merge.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

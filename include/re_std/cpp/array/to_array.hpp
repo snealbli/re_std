@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 to_array.hpp
+* re_std [array]                                                    to_array.hpp
 *
 * to_array factory header:
 *   Provides the two C++20 to_array overloads:
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/array/to_array.hpp
+* path:      /include/re_std/cpp/array/to_array.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

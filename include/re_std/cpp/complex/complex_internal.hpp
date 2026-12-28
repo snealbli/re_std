@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         complex_internal.hpp
+* re_std [complex]                                          complex_internal.hpp
 *
 * Internals of <complex>, not part of its interface:
 *   complex_multiply and complex_divide are what operator* and operator/
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex_internal.hpp
+* path:      /include/re_std/cpp/complex/complex_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

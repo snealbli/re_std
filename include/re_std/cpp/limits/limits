@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       limits
+* re_std [limits]                                                         limits
 *
 * umbrella header for the re_std limits module:
 *   pulls in numeric_limits<T> and the two rounding/denormal enumerations.
@@ -7,7 +7,7 @@
 *   may include its granular header instead.
 *
 *
-* path:      /inc/re_std/limits/limits
+* path:      /include/re_std/cpp/limits/limits
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.10.01

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             alignment_of.hpp
+* re_std [type_traits]                                          alignment_of.hpp
 *
 * alignment_of trait header:
 *   Yields the alignment requirement of Type as a `std::size_t` value.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/alignment_of.hpp
+* path:      /include/re_std/cpp/type_traits/alignment_of.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           exclusive_scan.hpp
+* re_std [numeric]                                            exclusive_scan.hpp
 *
 * exclusive_scan writes the running fold up to but EXCLUDING the
 * corresponding input:
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/exclusive_scan.hpp
+* path:      /include/re_std/cpp/numeric/exclusive_scan.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

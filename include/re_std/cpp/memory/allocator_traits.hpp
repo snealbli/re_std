@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         allocator_traits.hpp
+* re_std [memory]                                           allocator_traits.hpp
 *
 * uniform allocator interface:
 *   allocator_traits<Alloc> normalises an allocator type so that
@@ -66,7 +66,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/allocator_traits.hpp
+* path:      /include/re_std/cpp/memory/allocator_traits.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.15

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             variant_umbrella
+* re_std [variant]                                              variant_umbrella
 *
 * variant umbrella header:
 *   Convenience header that #includes every granular module under
@@ -35,7 +35,7 @@
 *     - Full constexpr surface
 *
 *
-* path:      /inc/re_std/variant/variant_umbrella
+* path:      /include/re_std/cpp/variant/variant_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.22

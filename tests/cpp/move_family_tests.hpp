@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        move_family_tests.hpp
+* re_std [core]                                            move_family_tests.hpp
 *
 *   Unit-test suite header for the re_std "move family": the utility cast
 * (re_std::move) and move_if_noexcept, the move / move_backward algorithms, the
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/move_family_tests.hpp
+* path:      /tests/cpp/move_family_tests.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.10
 *                                                            revised: 2026.12.21
@@ -48,24 +48,24 @@
 #include <iterator>
 // djinterp
 // djinterp core (macros / gates)
-#include "djinterp/cpp/djinterp.hpp"
+#include <djinterp/cpp/djinterp.hpp>
 // the headers under test
-#include "re_std/cpp/utility/move.hpp"
-#include "re_std/cpp/utility/move_if_noexcept.hpp"
-#include "re_std/cpp/algorithm/move.hpp"
-#include "re_std/cpp/algorithm/move_backward.hpp"
-#include "re_std/cpp/memory/uninitialized_move.hpp"
-#include "re_std/cpp/memory/uninitialized_move_n.hpp"
-#include "re_std/cpp/iterator/move_iterator.hpp"
-#include "re_std/cpp/iterator/iter_move.hpp"
-#include "re_std/cpp/type_traits/is_move_assignable.hpp"
-#include "re_std/cpp/type_traits/is_move_constructible.hpp"
-#include "re_std/cpp/type_traits/is_nothrow_move_assignable.hpp"
-#include "re_std/cpp/type_traits/is_nothrow_move_constructible.hpp"
-#include "re_std/cpp/type_traits/is_trivially_move_assignable.hpp"
-#include "re_std/cpp/type_traits/is_trivially_move_constructible.hpp"
+#include "../../include/re_std/cpp/utility/move.hpp"
+#include "../../include/re_std/cpp/utility/move_if_noexcept.hpp"
+#include "../../include/re_std/cpp/algorithm/move.hpp"
+#include "../../include/re_std/cpp/algorithm/move_backward.hpp"
+#include "../../include/re_std/cpp/memory/uninitialized_move.hpp"
+#include "../../include/re_std/cpp/memory/uninitialized_move_n.hpp"
+#include "../../include/re_std/cpp/iterator/move_iterator.hpp"
+#include "../../include/re_std/cpp/iterator/iter_move.hpp"
+#include "../../include/re_std/cpp/type_traits/is_move_assignable.hpp"
+#include "../../include/re_std/cpp/type_traits/is_move_constructible.hpp"
+#include "../../include/re_std/cpp/type_traits/is_nothrow_move_assignable.hpp"
+#include "../../include/re_std/cpp/type_traits/is_nothrow_move_constructible.hpp"
+#include "../../include/re_std/cpp/type_traits/is_trivially_move_assignable.hpp"
+#include "../../include/re_std/cpp/type_traits/is_trivially_move_constructible.hpp"
 // test framework
-#include "djinterp/modules/test/cpp/test_defaults.hpp"
+#include <djinterp/modules/test/cpp/test_defaults.hpp>
 
 NS_DJINTERP
 NS_TESTING

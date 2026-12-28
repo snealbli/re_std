@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          shared_ptr_hash.hpp
+* re_std [memory]                                            shared_ptr_hash.hpp
 *
 * shared_ptr hash support header:
 *   re_std::hash specialisation for shared_ptr.
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/shared_ptr_hash.hpp
+* path:      /include/re_std/cpp/memory/shared_ptr_hash.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

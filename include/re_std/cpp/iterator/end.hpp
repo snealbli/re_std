@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      end.hpp
+* re_std [iterator]                                                      end.hpp
 *
 * end function header:
 * free-function end(container) — see begin.hpp for design notes.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/end.hpp
+* path:      /include/re_std/cpp/iterator/end.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

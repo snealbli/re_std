@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     boyer_moore_searcher.hpp
+* re_std [functional]                                   boyer_moore_searcher.hpp
 *
 * boyer_moore_searcher class header:
 *   full Boyer-Moore: bad-character rule AND good-suffix rule.
@@ -70,7 +70,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/boyer_moore_searcher.hpp
+* path:      /include/re_std/cpp/functional/boyer_moore_searcher.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.15

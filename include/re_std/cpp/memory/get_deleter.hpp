@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              get_deleter.hpp
+* re_std [memory]                                                get_deleter.hpp
 *
 * extract a typed pointer to a shared_ptr's stored deleter:
 *   D* d = re_std::get_deleter<D>(_sp);
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/get_deleter.hpp
+* path:      /include/re_std/cpp/memory/get_deleter.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

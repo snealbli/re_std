@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    time_point_arithmetic.hpp
+* re_std [chrono]                                      time_point_arithmetic.hpp
 *
 * the time_point arithmetic operators:
 *   The four operations the affine structure of a timeline permits, and
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_point_arithmetic.hpp
+* path:      /include/re_std/cpp/chrono/time_point_arithmetic.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

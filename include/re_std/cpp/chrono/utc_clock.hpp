@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                utc_clock.hpp
+* re_std [chrono]                                                  utc_clock.hpp
 *
 * chrono::utc_clock, a clock that counts leap seconds:
 *   The time since 1970-01-01 00:00:00 UTC with every second that was put in
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/utc_clock.hpp
+* path:      /include/re_std/cpp/chrono/utc_clock.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

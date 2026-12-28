@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           join_with_view.hpp
+* re_std [ranges]                                             join_with_view.hpp
 *
 * join_with_view header:
 *   Provides the C++23 separator-join adaptor. join_with_view<V, S>
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/join_with_view.hpp
+* path:      /include/re_std/cpp/ranges/join_with_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              align_val_t.hpp
+* re_std [new]                                                   align_val_t.hpp
 *
 * align_val_t header:
 *   Strong typedef for an alignment value. Used by C++17's over-
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/align_val_t.hpp
+* path:      /include/re_std/cpp/new/align_val_t.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

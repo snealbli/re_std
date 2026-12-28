@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    complex_tuple_element.hpp
+* re_std [complex]                                     complex_tuple_element.hpp
 *
 * tuple_element for complex:
 *   The type of either part of a complex number, C++26's; here from C++11, where
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex_tuple_element.hpp
+* path:      /include/re_std/cpp/complex/complex_tuple_element.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

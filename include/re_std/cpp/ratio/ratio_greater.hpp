@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            ratio_greater.hpp
+* re_std [ratio]                                               ratio_greater.hpp
 *
 * ratio_greater header:
 *   R1 > R2, i.e. R2 < R1 with the operands swapped.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio_greater.hpp
+* path:      /include/re_std/cpp/ratio/ratio_greater.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

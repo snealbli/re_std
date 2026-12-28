@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    binomial_distribution.hpp
+* re_std [random]                                      binomial_distribution.hpp
 *
 * The class template binomial_distribution:
 *   How many of t trials succeed, each with probability p. Where t p or t (1 -
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/binomial_distribution.hpp
+* path:      /include/re_std/cpp/random/binomial_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

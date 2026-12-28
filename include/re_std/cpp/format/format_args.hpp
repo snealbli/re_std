@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              format_args.hpp
+* re_std [format]                                                format_args.hpp
 *
 * The arguments of format, all together:
 *   basic_format_args is a view of them, which a function of a program's own can
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_args.hpp
+* path:      /include/re_std/cpp/format/format_args.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  function_tests_function.cpp
+* re_std [functional]                                function_tests_function.cpp
 *
 * The function suite, block "function": re_std::function's construction,
 * copying, moving, assignment, swap, target access and calls, over each kind
@@ -7,7 +7,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/functional/function_tests_function.cpp
+* path:      /tests/cpp/functional/function_tests_function.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.11.11
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           inclusive_scan.hpp
+* re_std [numeric]                                            inclusive_scan.hpp
 *
 * inclusive_scan is the parallel-friendly prefix-fold:
 *   d[0] = src[0]
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/inclusive_scan.hpp
+* path:      /include/re_std/cpp/numeric/inclusive_scan.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

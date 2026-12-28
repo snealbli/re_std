@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        holds_alternative.hpp
+* re_std [variant]                                         holds_alternative.hpp
 *
 * holds_alternative<T>(v) header:
 *   Query: does variant v currently hold an alternative of type T?
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/holds_alternative.hpp
+* path:      /include/re_std/cpp/variant/holds_alternative.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

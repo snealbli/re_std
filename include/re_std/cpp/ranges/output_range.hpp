@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             output_range.hpp
+* re_std [ranges]                                               output_range.hpp
 *
 * output_range header:
 *   Provides the C++20 output_range concept as a SFINAE trait. The
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/output_range.hpp
+* path:      /include/re_std/cpp/ranges/output_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

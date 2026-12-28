@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                deque_pmr.hpp
+* re_std [deque]                                                   deque_pmr.hpp
 *
 * a deque that asks a memory_resource:
 *   pmr::deque<T> is deque<T> with a polymorphic_allocator, and so of one type
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/deque/deque_pmr.hpp
+* path:      /include/re_std/cpp/deque/deque_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

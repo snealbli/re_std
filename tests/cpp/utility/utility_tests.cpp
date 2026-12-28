@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            utility_tests.cpp
+* re_std [utility]                                             utility_tests.cpp
 *
 *   re_std's <utility>, with nothing of re_std included but its umbrella: each
 * thing that std's header has is used here once, so that one the umbrella does
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/utility/utility_tests.cpp
+* path:      /tests/cpp/utility/utility_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -16,10 +16,10 @@
 // std
 #include <cstddef>  // std::size_t
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/utility/utility.hpp"  // the module
+#include "../../../include/re_std/cpp/utility/utility.hpp"  // the module
 
 
 NS_DJINTERP

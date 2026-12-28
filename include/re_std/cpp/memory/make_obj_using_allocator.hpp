@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 make_obj_using_allocator.hpp
+* re_std [memory]                                   make_obj_using_allocator.hpp
 *
 * an object that has an allocator, made of any arguments:
 *   make_obj_using_allocator<T>(allocator, args...) makes a T of args, and gives
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/make_obj_using_allocator.hpp
+* path:      /include/re_std/cpp/memory/make_obj_using_allocator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   rbegin.hpp
+* re_std [iterator]                                                   rbegin.hpp
 *
 * rbegin function header:
 * rbegin(c) returns an iterator to the last element, traversing in
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/rbegin.hpp
+* path:      /include/re_std/cpp/iterator/rbegin.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

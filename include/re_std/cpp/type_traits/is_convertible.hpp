@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           is_convertible.hpp
+* re_std [type_traits]                                        is_convertible.hpp
 *
 * is_convertible trait header:
 *   is_convertible<From, To>::value is true iff the imaginary function
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_convertible.hpp
+* path:      /include/re_std/cpp/type_traits/is_convertible.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.27
 *                                                            revised: 2026.12.21

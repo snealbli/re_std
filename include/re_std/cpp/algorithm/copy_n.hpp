@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   copy_n.hpp
+* re_std [algorithm]                                                  copy_n.hpp
 *
 * copy_n algorithm header:
 *   Copies the first _n elements starting at _first into the output
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/copy_n.hpp
+* path:      /include/re_std/cpp/algorithm/copy_n.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

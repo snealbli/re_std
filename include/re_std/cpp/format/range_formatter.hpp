@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          range_formatter.hpp
+* re_std [format]                                            range_formatter.hpp
 *
 * How a range is written:
 *   [1, 2, 3], or {1, 2, 3} for a set and {1: 2} for a map; and its elements by
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/range_formatter.hpp
+* path:      /include/re_std/cpp/format/range_formatter.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.24

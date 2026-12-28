@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        std_iterator_tags.hpp
+* re_std [iterator]                                        std_iterator_tags.hpp
 *
 * std's iterator tags, for the iterators of re_std's containers:
 *   std's algorithms and containers ask an iterator for one of std's own tags.
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/std_iterator_tags.hpp
+* path:      /include/re_std/cpp/iterator/std_iterator_tags.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

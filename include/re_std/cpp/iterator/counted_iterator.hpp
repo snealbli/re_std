@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         counted_iterator.hpp
+* re_std [iterator]                                         counted_iterator.hpp
 *
 * counted_iterator class header:
 *   counted_iterator - an iterator that carries its own remaining length.
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/counted_iterator.hpp
+* path:      /include/re_std/cpp/iterator/counted_iterator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

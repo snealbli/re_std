@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            allocator_arg.hpp
+* re_std [memory]                                              allocator_arg.hpp
 *
 * tag type and constant marking allocator-extended ctors:
 *   allocator_arg_t  -  empty tag struct.
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/allocator_arg.hpp
+* path:      /include/re_std/cpp/memory/allocator_arg.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

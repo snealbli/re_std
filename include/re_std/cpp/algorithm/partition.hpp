@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                partition.hpp
+* re_std [algorithm]                                               partition.hpp
 *
 * partition algorithm header:
 *   Rearranges the elements of [_first, _last) so that every element
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/partition.hpp
+* path:      /include/re_std/cpp/algorithm/partition.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          restd_any_tests.hpp
+* re_std [any]                                               restd_any_tests.hpp
 *
 * re_std any test suite header:
 *   Declarations, helper types and check macros for the re_std::any unit test
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/any/restd_any_tests.hpp
+* path:      /tests/cpp/any/restd_any_tests.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.22
 *                                                            revised: 2026.12.21
@@ -36,16 +36,16 @@
 #include <cstddef>
 #include <cstdio>
 // djinterp
-#include "djinterp/modules/test/c/test_suite.h"  // D_TEST_EXPECT, specs
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_EXPECT, specs
 // djinterp / re_std
-#include "re_std/cpp/any/any.hpp"
-#include "re_std/cpp/any/any_cast.hpp"
-#include "re_std/cpp/any/any_swap.hpp"
-#include "re_std/cpp/any/bad_any_cast.hpp"
-#include "re_std/cpp/type_traits/type_traits.hpp"
+#include "../../../include/re_std/cpp/any/any.hpp"
+#include "../../../include/re_std/cpp/any/any_cast.hpp"
+#include "../../../include/re_std/cpp/any/any_swap.hpp"
+#include "../../../include/re_std/cpp/any/bad_any_cast.hpp"
+#include "../../../include/re_std/cpp/type_traits/type_traits.hpp"
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
-    #include "re_std/cpp/any/make_any.hpp"
+    #include "../../../include/re_std/cpp/any/make_any.hpp"
 #endif
 
 #if RE_STD_LANG_IS_CPP17_OR_HIGHER && \

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                          map
+* re_std [map]                                                               map
 *
 * The umbrella of re_std's <map>:
 *   map<Key, Mapped, Compare, Allocator>, what is found by a key, each key once,
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/map/map
+* path:      /include/re_std/cpp/map/map
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.26

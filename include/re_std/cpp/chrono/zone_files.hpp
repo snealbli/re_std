@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               zone_files.hpp
+* re_std [chrono]                                                 zone_files.hpp
 *
 * Where the time zones come from:
 *   A folder of compiled zone files, one a zone: America/New_York is a file of a
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zone_files.hpp
+* path:      /include/re_std/cpp/chrono/zone_files.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

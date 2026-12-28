@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   not_fn.hpp
+* re_std [functional]                                                 not_fn.hpp
 *
 * not_fn class header:
 * function: returns a callable that negates the result of `F`.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/not_fn.hpp
+* path:      /include/re_std/cpp/functional/not_fn.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

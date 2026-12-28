@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 byte_ops.hpp
+* re_std [cstddef]                                                  byte_ops.hpp
 *
 * the byte bit operations:
 *   The eleven operators [cstddef.syn] gives byte - <<, >>, |, &, ^, ~ and
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstddef/byte_ops.hpp
+* path:      /include/re_std/cpp/cstddef/byte_ops.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

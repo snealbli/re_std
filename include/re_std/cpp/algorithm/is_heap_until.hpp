@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            is_heap_until.hpp
+* re_std [algorithm]                                           is_heap_until.hpp
 *
 * is_heap_until algorithm header:
 *   Returns the largest prefix iterator end such that [_first, end) is
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/is_heap_until.hpp
+* path:      /include/re_std/cpp/algorithm/is_heap_until.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

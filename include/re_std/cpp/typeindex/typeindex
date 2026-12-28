@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    typeindex
+* re_std [typeindex]                                                   typeindex
 *
 * umbrella header for <typeindex>:
 *   Pulls in the re_std::type_index class. Include this for the std::
@@ -14,7 +14,7 @@
 * RE_STD_HAS_RTTI and is absent where that is unavailable.
 *
 *
-* path:      /inc/re_std/typeindex/typeindex
+* path:      /include/re_std/cpp/typeindex/typeindex
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.05
 *                                                            revised: 2026.12.22

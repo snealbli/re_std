@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               random_access_iterator_tag.hpp
+* re_std [iterator]                               random_access_iterator_tag.hpp
 *
 * random_access_iterator_tag class header:
 * tag for random-access iterators — O(1) jump, [], +/-/+=/-=, full
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/random_access_iterator_tag.hpp
+* path:      /include/re_std/cpp/iterator/random_access_iterator_tag.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           minmax_element.hpp
+* re_std [algorithm]                                          minmax_element.hpp
 *
 * minmax_element algorithm header:
 *   Returns pair(min_it, max_it) for [_first, _last) in a single pass
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/minmax_element.hpp
+* path:      /include/re_std/cpp/algorithm/minmax_element.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.24
 *                                                            revised: 2026.12.21

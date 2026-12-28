@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            binary_search.hpp
+* re_std [algorithm]                                           binary_search.hpp
 *
 * binary_search algorithm header:
 *   Returns true if _value occurs in the sorted/partitioned range
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/binary_search.hpp
+* path:      /include/re_std/cpp/algorithm/binary_search.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

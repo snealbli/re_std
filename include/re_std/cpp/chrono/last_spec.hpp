@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                last_spec.hpp
+* re_std [chrono]                                                  last_spec.hpp
 *
 * chrono::last:
 *   The word that stands for the last day of a month, or the last of a weekday
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/last_spec.hpp
+* path:      /include/re_std/cpp/chrono/last_spec.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

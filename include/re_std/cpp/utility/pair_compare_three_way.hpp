@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   pair_compare_three_way.hpp
+* re_std [utility]                                    pair_compare_three_way.hpp
 *
 * pair operator<=> header:
 *   Adds the C++20 three-way comparison operator to re_std::pair.
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/utility/pair_compare_three_way.hpp
+* path:      /include/re_std/cpp/utility/pair_compare_three_way.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.22

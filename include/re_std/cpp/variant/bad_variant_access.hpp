@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       bad_variant_access.hpp
+* re_std [variant]                                        bad_variant_access.hpp
 *
 * bad_variant_access exception header:
 *   Thrown by get<I>/get<T> when the requested alternative is not
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/bad_variant_access.hpp
+* path:      /include/re_std/cpp/variant/bad_variant_access.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

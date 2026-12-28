@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         boolean_testable.hpp
+* re_std [concepts]                                         boolean_testable.hpp
 *
 * boolean_testable concept header:
 *   internal: Type is usable in a boolean context, negation included.
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/boolean_testable.hpp
+* path:      /include/re_std/cpp/concepts/boolean_testable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.25

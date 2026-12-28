@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  bit_and.hpp
+* re_std [functional]                                                bit_and.hpp
 *
 * bit_and class header:
 * function object: bitwise and (&).
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/bit_and.hpp
+* path:      /include/re_std/cpp/functional/bit_and.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

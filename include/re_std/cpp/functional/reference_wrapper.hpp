@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        reference_wrapper.hpp
+* re_std [functional]                                      reference_wrapper.hpp
 *
 * reference_wrapper class header:
 * class: copyable, assignable wrapper around a reference.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/reference_wrapper.hpp
+* path:      /include/re_std/cpp/functional/reference_wrapper.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

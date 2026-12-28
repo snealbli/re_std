@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    round.hpp
+* re_std [chrono]                                                      round.hpp
 *
 * chrono::round for durations and time_points:
 *   Converts to a coarser precision, rounding to the NEAREST
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/round.hpp
+* path:      /include/re_std/cpp/chrono/round.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       chrono_format_spec.hpp
+* re_std [chrono]                                         chrono_format_spec.hpp
 *
 * The options of a time in a format string:
 *   Fill, alignment and width, as <format>'s own types have them; a precision
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_format_spec.hpp
+* path:      /include/re_std/cpp/chrono/chrono_format_spec.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

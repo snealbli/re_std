@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                      is_pointer_interconvertible_base_of.hpp
+* re_std [type_traits]                   is_pointer_interconvertible_base_of.hpp
 *
 * is_pointer_interconvertible_base_of trait header:
 *   pointer-interconvertible base detection:
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_pointer_interconvertible_base_of.hpp
+* path:      /include/re_std/cpp/type_traits/is_pointer_interconvertible_base_of.hpp
 *                                     is_pointer_interconvertible_base_of.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.12

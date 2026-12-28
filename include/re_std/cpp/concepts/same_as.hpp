@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  same_as.hpp
+* re_std [concepts]                                                  same_as.hpp
 *
 * same_as concept header:
 *   T and U are the same type, cv-qualification included.
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/same_as.hpp
+* path:      /include/re_std/cpp/concepts/same_as.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

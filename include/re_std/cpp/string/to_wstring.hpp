@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               to_wstring.hpp
+* re_std [string]                                                 to_wstring.hpp
 *
 * Numbers written as wide strings:
 *   to_wstring writes an integer in decimal digits, and a floating-point number
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/to_wstring.hpp
+* path:      /include/re_std/cpp/string/to_wstring.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

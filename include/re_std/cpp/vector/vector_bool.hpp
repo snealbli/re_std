@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              vector_bool.hpp
+* re_std [vector]                                                vector_bool.hpp
 *
 * A vector of bits:
 *   re_std::vector<bool, Allocator> has the members of a vector, but for data(),
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_bool.hpp
+* path:      /include/re_std/cpp/vector/vector_bool.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

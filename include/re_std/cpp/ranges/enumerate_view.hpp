@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           enumerate_view.hpp
+* re_std [ranges]                                             enumerate_view.hpp
 *
 * enumerate_view view header:
 *   enumerate_view - pairs each element with its zero-based position.
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/enumerate_view.hpp
+* path:      /include/re_std/cpp/ranges/enumerate_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      bad_expected_access.hpp
+* re_std [expected]                                      bad_expected_access.hpp
 *
 * bad_expected_access exception header:
 *   Provides the exception family thrown by expected<T, E>::value() when
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/bad_expected_access.hpp
+* path:      /include/re_std/cpp/expected/bad_expected_access.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

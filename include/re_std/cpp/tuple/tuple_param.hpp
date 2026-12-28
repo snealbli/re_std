@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              tuple_param.hpp
+* re_std [tuple]                                                 tuple_param.hpp
 *
 * tuple_param support header:
 *   What tuple asks of the things it is made of or assigned, as
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_param.hpp
+* path:      /include/re_std/cpp/tuple/tuple_param.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

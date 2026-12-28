@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   range_common_reference.hpp
+* re_std [ranges]                                     range_common_reference.hpp
 *
 * range_common_reference range-adaptor header:
 *   range_common_reference_t<R> - the common reference type of a range's
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/range_common_reference.hpp
+* path:      /include/re_std/cpp/ranges/range_common_reference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

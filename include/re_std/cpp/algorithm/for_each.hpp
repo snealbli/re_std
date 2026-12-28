@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 for_each.hpp
+* re_std [algorithm]                                                for_each.hpp
 *
 * for_each algorithm header:
 *   Applies _f to every element in [_first, _last) in sequence. Returns
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/for_each.hpp
+* path:      /include/re_std/cpp/algorithm/for_each.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

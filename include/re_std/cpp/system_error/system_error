@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 system_error
+* re_std [system_error]                                             system_error
 *
 * umbrella header for the re_std system_error module:
 *   pulls in every granular module of <system_error>: the error_category
@@ -11,7 +11,7 @@
 *   header instead.
 *
 *
-* path:      /inc/re_std/system_error/system_error
+* path:      /include/re_std/cpp/system_error/system_error
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.10.01

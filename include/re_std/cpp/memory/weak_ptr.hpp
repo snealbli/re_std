@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 weak_ptr.hpp
+* re_std [memory]                                                   weak_ptr.hpp
 *
 * non-owning observer of a shared_ptr-managed object:
 *   weak_ptr<T> tracks an object without keeping it alive. Use lock()
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/weak_ptr.hpp
+* path:      /include/re_std/cpp/memory/weak_ptr.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

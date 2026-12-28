@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                three_way_comparable_with.hpp
+* re_std [compare]                                 three_way_comparable_with.hpp
 *
 * the three_way_comparable_with concept:
 *   The heterogeneous form: constrains TWO types to being three-way
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/compare/three_way_comparable_with.hpp
+* path:      /include/re_std/cpp/compare/three_way_comparable_with.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

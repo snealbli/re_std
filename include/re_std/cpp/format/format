@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       format
+* re_std [format]                                                         format
 *
 * format umbrella header:
 *   Every facility of re_std's <format>: format and its kin, the format string
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format
+* path:      /include/re_std/cpp/format/format
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

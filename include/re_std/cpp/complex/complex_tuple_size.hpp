@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       complex_tuple_size.hpp
+* re_std [complex]                                        complex_tuple_size.hpp
 *
 * tuple_size for complex:
 *   A complex number is a tuple of two, its real and its imaginary part,
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex_tuple_size.hpp
+* path:      /include/re_std/cpp/complex/complex_tuple_size.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

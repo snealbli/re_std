@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         coroutine_traits.hpp
+* re_std [coroutine]                                        coroutine_traits.hpp
 *
 * coroutine_traits trait header:
 *   coroutine_traits<Result, Arguments...> names a coroutine's promise type:
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/coroutine_traits.hpp
+* path:      /include/re_std/cpp/coroutine/coroutine_traits.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

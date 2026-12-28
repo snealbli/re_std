@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 sys_info.hpp
+* re_std [chrono]                                                   sys_info.hpp
 *
 * chrono::sys_info, what a time zone does for a while:
 *   How far it is from UTC, what it is called, and from when to when.
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/sys_info.hpp
+* path:      /include/re_std/cpp/chrono/sys_info.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

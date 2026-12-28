@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                type_info.hpp
+* re_std [typeinfo]                                                type_info.hpp
 *
 * run-time type information header:
 *   Surfaces re_std::type_info as a using-declaration for std::type_info.
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/typeinfo/type_info.hpp
+* path:      /include/re_std/cpp/typeinfo/type_info.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.21

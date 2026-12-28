@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        span_range_opt_in.hpp
+* re_std [span]                                            span_range_opt_in.hpp
 *
 * span range opt-in header:
 *   The two ranges customisation points that span must specialise to
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/span/span_range_opt_in.hpp
+* path:      /include/re_std/cpp/span/span_range_opt_in.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

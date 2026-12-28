@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         ranges_tests_std.cpp
+* re_std [ranges]                                           ranges_tests_std.cpp
 *
 *   re_std's views against std's: every adaptor, and every adaptor over every
 * other, over the same random vectors and lists; the same elements wanted from
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /tests/re_std/cpp/ranges/ranges_tests_std.cpp
+* path:      /tests/cpp/ranges/ranges_tests_std.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.25

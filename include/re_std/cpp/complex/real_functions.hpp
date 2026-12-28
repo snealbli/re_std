@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           real_functions.hpp
+* re_std [complex]                                            real_functions.hpp
 *
 * Internals of <complex>, not part of its interface:
 *   The real functions a complex function is made of, as the two halves have
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/real_functions.hpp
+* path:      /include/re_std/cpp/complex/real_functions.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

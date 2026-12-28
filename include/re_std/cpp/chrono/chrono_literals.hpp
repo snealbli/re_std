@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          chrono_literals.hpp
+* re_std [chrono]                                            chrono_literals.hpp
 *
 * the chrono user-defined literals:
 *   `1s`, `250ms`, `2h` and the rest, in re_std::literals::chrono_literals.
@@ -63,7 +63,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_literals.hpp
+* path:      /include/re_std/cpp/chrono/chrono_literals.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.24

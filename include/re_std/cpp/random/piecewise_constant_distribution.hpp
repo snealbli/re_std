@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                          piecewise_constant_distribution.hpp
+* re_std [random]                            piecewise_constant_distribution.hpp
 *
 * The class template piecewise_constant_distribution:
 *   Numbers over intervals side by side, each interval as likely as its weight
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/piecewise_constant_distribution.hpp
+* path:      /include/re_std/cpp/random/piecewise_constant_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                        reference_converts_from_temporary.hpp
+* re_std [type_traits]                     reference_converts_from_temporary.hpp
 *
 * reference_converts_from_temporary trait header:
 *   dangling-reference detection (copy-initialization form):
@@ -64,7 +64,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/reference_converts_from_temporary.hpp
+* path:      /include/re_std/cpp/type_traits/reference_converts_from_temporary.hpp
 *                                      reference_converts_from_temporary.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13

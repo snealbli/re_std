@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            tuple_element.hpp
+* re_std [tuple]                                               tuple_element.hpp
 *
 * tuple_element trait header:
 *   Yields the type of the I-th element of a tuple-like type. Per
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_element.hpp
+* path:      /include/re_std/cpp/tuple/tuple_element.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     discard_block_engine.hpp
+* re_std [random]                                       discard_block_engine.hpp
 *
 * The adaptor discard_block_engine, ranlux24 and ranlux48:
 *   An engine's numbers in blocks of p, of which the first r are given and the
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/discard_block_engine.hpp
+* path:      /include/re_std/cpp/random/discard_block_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          system_category.hpp
+* re_std [system_error]                                      system_category.hpp
 *
 * the system_category() accessor (re-export):
 *   returns the reference to the program-wide system_category singleton (the
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/system_category.hpp
+* path:      /include/re_std/cpp/system_error/system_category.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

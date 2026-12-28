@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                set_tests.cpp
+* re_std [set]                                                     set_tests.cpp
 *
 *   re_std's <set>: long runs of random operations beside std's set and
 * multiset, with an order to which many that differ are the same; that no
@@ -10,7 +10,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/set/set_tests.cpp
+* path:      /tests/cpp/set/set_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -24,11 +24,11 @@
 #include <utility>   // std::pair
 #include <vector>    // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 #include "../containers/container_objects.hpp"  // counted, numbered, dice ...
 // re_std
-#include "../../../../inc/re_std/cpp/set/set"  // the module
+#include "../../../include/re_std/cpp/set/set"  // the module
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std

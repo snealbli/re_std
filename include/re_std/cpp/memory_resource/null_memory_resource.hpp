@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     null_memory_resource.hpp
+* re_std [memory_resource]                              null_memory_resource.hpp
 *
 * the resource that has none:
 *   What null_memory_resource() points to throws bad_alloc whatever it is asked
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/null_memory_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/null_memory_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

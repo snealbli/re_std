@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             bad_any_cast.hpp
+* re_std [any]                                                  bad_any_cast.hpp
 *
 * bad_any_cast exception header:
 *   Provides the exception type thrown by any_cast when the requested type
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/any/bad_any_cast.hpp
+* path:      /include/re_std/cpp/any/bad_any_cast.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.10
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   minmax.hpp
+* re_std [algorithm]                                                  minmax.hpp
 *
 * minmax algorithm header:
 *   Two families:
@@ -58,7 +58,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/minmax.hpp
+* path:      /include/re_std/cpp/algorithm/minmax.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.24
 *                                                            revised: 2026.12.21

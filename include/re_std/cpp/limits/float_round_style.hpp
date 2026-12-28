@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        float_round_style.hpp
+* re_std [limits]                                          float_round_style.hpp
 *
 * the float_round_style rounding-mode enumeration:
 *   the plain (non-scoped) enumeration naming a floating-point type's rounding
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/limits/float_round_style.hpp
+* path:      /include/re_std/cpp/limits/float_round_style.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

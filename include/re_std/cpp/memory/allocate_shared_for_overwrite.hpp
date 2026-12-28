@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                            allocate_shared_for_overwrite.hpp
+* re_std [memory]                              allocate_shared_for_overwrite.hpp
 *
 * default-init allocator-aware variant:
 *   allocate_shared_for_overwrite<T>(alloc)
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/allocate_shared_for_overwrite.hpp
+* path:      /include/re_std/cpp/memory/allocate_shared_for_overwrite.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.26

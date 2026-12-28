@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                predicate.hpp
+* re_std [concepts]                                                predicate.hpp
 *
 * predicate concept header:
 *   Func is a regular_invocable returning something boolean-testable.
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/predicate.hpp
+* path:      /include/re_std/cpp/concepts/predicate.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

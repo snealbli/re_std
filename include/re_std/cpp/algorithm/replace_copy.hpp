@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             replace_copy.hpp
+* re_std [algorithm]                                            replace_copy.hpp
 *
 * replace_copy algorithm header:
 *   Out-of-place sibling of replace. Copies elements from
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/replace_copy.hpp
+* path:      /include/re_std/cpp/algorithm/replace_copy.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

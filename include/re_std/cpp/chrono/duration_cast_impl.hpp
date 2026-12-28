@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       duration_cast_impl.hpp
+* re_std [chrono]                                         duration_cast_impl.hpp
 *
 * the internal duration conversion arithmetic:
 *   The four-way dispatch that duration_cast and duration's converting
@@ -60,7 +60,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_cast_impl.hpp
+* path:      /include/re_std/cpp/chrono/duration_cast_impl.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

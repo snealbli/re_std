@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     year.hpp
+* re_std [chrono]                                                       year.hpp
 *
 * chrono::year, a year of the Gregorian calendar:
 *   A number from -32767 to 32767, whose type says what it is. The calendar is
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/year.hpp
+* path:      /include/re_std/cpp/chrono/year.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

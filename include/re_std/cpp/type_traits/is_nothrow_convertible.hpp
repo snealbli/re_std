@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   is_nothrow_convertible.hpp
+* re_std [type_traits]                                is_nothrow_convertible.hpp
 *
 * is_nothrow_convertible trait:
 *   true_type if From is implicitly convertible to To AND the conversion
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_nothrow_convertible.hpp
+* path:      /include/re_std/cpp/type_traits/is_nothrow_convertible.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.21

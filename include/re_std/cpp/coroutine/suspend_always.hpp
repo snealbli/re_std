@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           suspend_always.hpp
+* re_std [coroutine]                                          suspend_always.hpp
 *
 * suspend_always class header:
 *   co_await suspend_always() suspends, every time. As a promise's
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/suspend_always.hpp
+* path:      /include/re_std/cpp/coroutine/suspend_always.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

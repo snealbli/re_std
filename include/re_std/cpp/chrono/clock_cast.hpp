@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               clock_cast.hpp
+* re_std [chrono]                                                 clock_cast.hpp
 *
 * chrono::clock_cast, a time of one clock as a time of another:
 *   clock_cast<utc_clock>(system_clock::now()). It goes by way of system_clock
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/clock_cast.hpp
+* path:      /include/re_std/cpp/chrono/clock_cast.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         default_searcher.hpp
+* re_std [functional]                                       default_searcher.hpp
 *
 * default_searcher class header:
 *   default_searcher - the naive substring search, packaged as a searcher
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/default_searcher.hpp
+* path:      /include/re_std/cpp/functional/default_searcher.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

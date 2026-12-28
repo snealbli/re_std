@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             chrono_tests.cpp
+* re_std [chrono]                                               chrono_tests.cpp
 *
 *   re_std's <chrono> above its core of durations and clocks: the calendar over
 * the whole of its range, the time of a day, the clocks with and without leap
@@ -7,7 +7,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/chrono/chrono_tests.cpp
+* path:      /tests/cpp/chrono/chrono_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24
@@ -22,14 +22,14 @@
 #include <type_traits>  // std::is_default_constructible, std::is_same
 #include <vector>       // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/chrono/chrono"  // the module
-#include "../../../../inc/re_std/cpp/format/format"  // the formatters
-#include "../../../../inc/re_std/cpp/format/format_locale.hpp"   // a locale
-#include "../../../../inc/re_std/cpp/chrono/chrono_ostream.hpp"  // <<
-#include "../../../../inc/re_std/cpp/chrono/chrono_parse.hpp"    // parse
+#include "../../../include/re_std/cpp/chrono/chrono"  // the module
+#include "../../../include/re_std/cpp/format/format"  // the formatters
+#include "../../../include/re_std/cpp/format/format_locale.hpp"   // a locale
+#include "../../../include/re_std/cpp/chrono/chrono_ostream.hpp"  // <<
+#include "../../../include/re_std/cpp/chrono/chrono_parse.hpp"    // parse
 
 
 NS_DJINTERP

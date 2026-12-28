@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         array_tuple_size.hpp
+* re_std [array]                                            array_tuple_size.hpp
 *
 * array tuple_size specialization header:
 *   Specialises re_std::tuple_size for array<Type, Size>:
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/array/array_tuple_size.hpp
+* path:      /include/re_std/cpp/array/array_tuple_size.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          variant_compare.hpp
+* re_std [variant]                                           variant_compare.hpp
 *
 * variant comparison operators header:
 *   The six legacy relational operators for two same-type variants
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_compare.hpp
+* path:      /include/re_std/cpp/variant/variant_compare.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              ratio_equal.hpp
+* re_std [ratio]                                                 ratio_equal.hpp
 *
 * ratio_equal header:
 *   ratio_equal<R1, R2> is true_type iff the two ratios denote the
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio_equal.hpp
+* path:      /include/re_std/cpp/ratio/ratio_equal.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      set.hpp
+* re_std [set]                                                           set.hpp
 *
 * Keys in an order, each of them once:
 *   re_std::set<Key, Compare, Allocator> keeps its elements sorted, so that one
@@ -57,7 +57,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/set/set.hpp
+* path:      /include/re_std/cpp/set/set.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

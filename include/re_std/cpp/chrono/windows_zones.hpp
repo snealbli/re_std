@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            windows_zones.hpp
+* re_std [chrono]                                              windows_zones.hpp
 *
 * What Windows calls the time zones:
 *   Windows has names of its own, Eastern Standard Time for America/New_York.
@@ -7,9 +7,9 @@
 * has it.
 *
 *   THE DATA IS THE UNICODE CONSORTIUM'S, windowsZones.xml of CLDR. Its licence
-* is in docs/re_std/unicode_license_v3.txt and has to go with this file.
+* is in docs/unicode_license_v3.txt and has to go with this file.
 *
-*   WRITTEN BY scripts/re_std/gen_chrono_windows_zones.py. Change that, not
+*   WRITTEN BY scripts/gen_chrono_windows_zones.py. Change that, not
 * this.
 *
 * HOW TO USE
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/windows_zones.hpp
+* path:      /include/re_std/cpp/chrono/windows_zones.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

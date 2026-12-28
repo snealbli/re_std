@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          container_nodes.hpp
+* re_std [memory]                                            container_nodes.hpp
 *
 * The nodes of a container that gives each element a room of its own:
 *   what the lists of re_std have in common, and what a tree needs as well. A
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_nodes.hpp
+* path:      /include/re_std/cpp/memory/container_nodes.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

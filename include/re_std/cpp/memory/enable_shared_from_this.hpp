@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  enable_shared_from_this.hpp
+* re_std [memory]                                    enable_shared_from_this.hpp
 *
 * CRTP base for types that need to obtain a shared_ptr to themselves:
 *
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/enable_shared_from_this.hpp
+* path:      /include/re_std/cpp/memory/enable_shared_from_this.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

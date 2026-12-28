@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                formatter.hpp
+* re_std [format]                                                  formatter.hpp
 *
 * How a type is written:
 *   formatter<Type> reads the options of a field in parse, and writes a value by
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/formatter.hpp
+* path:      /include/re_std/cpp/format/formatter.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

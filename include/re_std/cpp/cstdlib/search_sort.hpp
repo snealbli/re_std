@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              search_sort.hpp
+* re_std [cstdlib]                                               search_sort.hpp
 *
 * qsort and bsearch (re-exports):
 *   The C type-erased sort and binary search, taking a comparison through
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/search_sort.hpp
+* path:      /include/re_std/cpp/cstdlib/search_sort.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

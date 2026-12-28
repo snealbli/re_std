@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          minimum_maximum.hpp
+* re_std [cmath]                                             minimum_maximum.hpp
 *
 * the maximum, minimum and positive difference:
 *   fmax, fmin and fdim.
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/minimum_maximum.hpp
+* path:      /include/re_std/cpp/cmath/minimum_maximum.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

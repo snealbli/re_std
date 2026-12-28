@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  map_pmr.hpp
+* re_std [map]                                                       map_pmr.hpp
 *
 * maps that ask a memory_resource:
 *   pmr::map<Key, Mapped, Compare> and pmr::multimap<Key, Mapped, Compare> are
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/map/map_pmr.hpp
+* path:      /include/re_std/cpp/map/map_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

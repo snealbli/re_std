@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                iter_move.hpp
+* re_std [iterator]                                                iter_move.hpp
 *
 * iter_move header:
 *   Provides the C++20 re_std::iter_move customisation point object
@@ -52,7 +52,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/iter_move.hpp
+* path:      /include/re_std/cpp/iterator/iter_move.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          is_sorted_until.hpp
+* re_std [algorithm]                                         is_sorted_until.hpp
 *
 * is_sorted_until algorithm header:
 *   Returns the first iterator it in [_first, _last) such that the
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/is_sorted_until.hpp
+* path:      /include/re_std/cpp/algorithm/is_sorted_until.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

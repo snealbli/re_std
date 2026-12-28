@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         complex_literals.hpp
+* re_std [complex]                                          complex_literals.hpp
 *
 * The imaginary literals:
 *   3.0i is a complex<double>, 3.0if a complex<float> and 3.0il a complex<long
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++14 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex_literals.hpp
+* path:      /include/re_std/cpp/complex/complex_literals.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

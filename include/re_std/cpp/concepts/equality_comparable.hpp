@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      equality_comparable.hpp
+* re_std [concepts]                                      equality_comparable.hpp
 *
 * equality_comparable concept header:
 *   Type supports == and != consistently.
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/equality_comparable.hpp
+* path:      /include/re_std/cpp/concepts/equality_comparable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.25

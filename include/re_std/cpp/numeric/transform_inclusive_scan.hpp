@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 transform_inclusive_scan.hpp
+* re_std [numeric]                                  transform_inclusive_scan.hpp
 *
 * like inclusive_scan but applies _unary_op to each input before
 * folding via _bin_op:
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/transform_inclusive_scan.hpp
+* path:      /include/re_std/cpp/numeric/transform_inclusive_scan.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

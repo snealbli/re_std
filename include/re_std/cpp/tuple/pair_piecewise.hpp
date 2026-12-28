@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           pair_piecewise.hpp
+* re_std [tuple]                                              pair_piecewise.hpp
 *
 * A pair that is made of tuples:
 *   re_std::pair<A, B>(re_std::piecewise_construct, one, other) makes its first
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/pair_piecewise.hpp
+* path:      /include/re_std/cpp/tuple/pair_piecewise.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          coroutine_tests.cpp
+* re_std [coroutine]                                         coroutine_tests.cpp
 *
 * Tests of re_std's <coroutine>.
 *
@@ -13,7 +13,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/coroutine/coroutine_tests.cpp
+* path:      /tests/unintegrated/cpp/coroutine/coroutine_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -22,8 +22,8 @@
 #include <cstddef>  // size_t
 #include <cstdio>   // printf
 // re_std
-#include "../../../../../inc/re_std/cpp/coroutine/coroutine"  // tested here
-#include "../../../../../inc/re_std/cpp/type_traits/is_same.hpp"  // is_same
+#include "../../../../include/re_std/cpp/coroutine/coroutine"  // tested here
+#include "../../../../include/re_std/cpp/type_traits/is_same.hpp"  // is_same
 
 #if RE_STD_HAS_COROUTINE
 

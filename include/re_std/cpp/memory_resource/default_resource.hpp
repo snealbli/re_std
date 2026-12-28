@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         default_resource.hpp
+* re_std [memory_resource]                                  default_resource.hpp
 *
 * the resource that is taken where none is named:
 *   get_default_resource() finds it, and set_default_resource() sets it. It is
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/default_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/default_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

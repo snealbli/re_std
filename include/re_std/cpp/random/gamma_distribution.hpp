@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       gamma_distribution.hpp
+* re_std [random]                                         gamma_distribution.hpp
 *
 * The class template gamma_distribution:
 *   The time to the alpha-th event where one comes every beta on average, and
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/gamma_distribution.hpp
+* path:      /include/re_std/cpp/random/gamma_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

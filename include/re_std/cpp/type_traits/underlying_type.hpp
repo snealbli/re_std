@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          underlying_type.hpp
+* re_std [type_traits]                                       underlying_type.hpp
 *
 * underlying_type trait header:
 *   Yields the underlying integral type of an enumeration. Implemented
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/underlying_type.hpp
+* path:      /include/re_std/cpp/type_traits/underlying_type.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

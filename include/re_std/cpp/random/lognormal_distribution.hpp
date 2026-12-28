@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   lognormal_distribution.hpp
+* re_std [random]                                     lognormal_distribution.hpp
 *
 * The class template lognormal_distribution:
 *   Numbers whose logarithms are normal, of mean m and standard deviation s:
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/lognormal_distribution.hpp
+* path:      /include/re_std/cpp/random/lognormal_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    ratio.hpp
+* re_std [ratio]                                                       ratio.hpp
 *
 * ratio class header:
 *   Exact rational arithmetic performed entirely in the type system.
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio.hpp
+* path:      /include/re_std/cpp/ratio/ratio.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

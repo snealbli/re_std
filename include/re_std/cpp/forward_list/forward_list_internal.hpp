@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    forward_list_internal.hpp
+* re_std [forward_list]                                forward_list_internal.hpp
 *
 * What a forward_list is made of:
 *   the link that joins an element to the one after it, and how elements go from
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/forward_list/forward_list_internal.hpp
+* path:      /include/re_std/cpp/forward_list/forward_list_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            subrange_kind.hpp
+* re_std [ranges]                                              subrange_kind.hpp
 *
 * subrange_kind enum header:
 *   Provides the two-value enumeration that distinguishes a sized
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/ranges/subrange_kind.hpp
+* path:      /include/re_std/cpp/ranges/subrange_kind.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

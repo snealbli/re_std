@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          source_location.hpp
+* re_std [source_location]                                   source_location.hpp
 *
 * class source_location:
 *   A value type capturing a point in the source — file, function, line,
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/source_location/source_location.hpp
+* path:      /include/re_std/cpp/source_location/source_location.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.05
 *                                                            revised: 2026.12.23

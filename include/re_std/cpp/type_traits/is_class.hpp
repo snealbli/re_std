@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 is_class.hpp
+* re_std [type_traits]                                              is_class.hpp
 *
 * is_class trait header:
 *   Yields true_type if Type is a class type (struct or non-union
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_class.hpp
+* path:      /include/re_std/cpp/type_traits/is_class.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

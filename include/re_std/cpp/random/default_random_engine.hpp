@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    default_random_engine.hpp
+* re_std [random]                                      default_random_engine.hpp
 *
 * The type default_random_engine:
 *   The engine for whoever has no reason to choose another. The standard leaves
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/default_random_engine.hpp
+* path:      /include/re_std/cpp/random/default_random_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

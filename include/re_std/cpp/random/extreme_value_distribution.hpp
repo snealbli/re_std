@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               extreme_value_distribution.hpp
+* re_std [random]                                 extreme_value_distribution.hpp
 *
 * The class template extreme_value_distribution:
 *   The largest of very many numbers: a year's highest flood, a day's slowest
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/extreme_value_distribution.hpp
+* path:      /include/re_std/cpp/random/extreme_value_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

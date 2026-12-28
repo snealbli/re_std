@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         duration_compare.hpp
+* re_std [chrono]                                           duration_compare.hpp
 *
 * the six legacy duration comparison operators:
 *   ==, !=, <, <=, > and >=, across mixed periods.
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_compare.hpp
+* path:      /include/re_std/cpp/chrono/duration_compare.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

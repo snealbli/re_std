@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      tie.hpp
+* re_std [tuple]                                                         tie.hpp
 *
 * tie factory header:
 *   Creates a tuple of lvalue references to its arguments. Used
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tie.hpp
+* path:      /include/re_std/cpp/tuple/tie.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           charconv_tests.cpp
+* re_std [charconv]                                           charconv_tests.cpp
 *
 * Tests of re_std's <charconv>.
 *
@@ -14,7 +14,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/charconv/charconv_tests.cpp
+* path:      /tests/unintegrated/cpp/charconv/charconv_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23
@@ -26,8 +26,8 @@
 #include <cstring>  // memcmp, memset, strlen
 #include <string>   // string
 // re_std
-#include "../../../../../inc/re_std/cpp/charconv/charconv"  // tested here
-#include "../../../../../inc/re_std/cpp/limits/limits"      // numeric_limits
+#include "../../../../include/re_std/cpp/charconv/charconv"  // tested here
+#include "../../../../include/re_std/cpp/limits/limits"      // numeric_limits
 
 
 namespace

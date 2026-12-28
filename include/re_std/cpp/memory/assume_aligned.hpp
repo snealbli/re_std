@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           assume_aligned.hpp
+* re_std [memory]                                             assume_aligned.hpp
 *
 * alignment-promise helper:
 *   assume_aligned<N>(_p) is a hint to the compiler that the pointer
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/assume_aligned.hpp
+* path:      /include/re_std/cpp/memory/assume_aligned.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.26

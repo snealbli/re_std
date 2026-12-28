@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              environment.hpp
+* re_std [cstdlib]                                               environment.hpp
 *
 * getenv and system (re-exports):
 *   The two functions that reach outside the process. Both are re-exported
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/environment.hpp
+* path:      /include/re_std/cpp/cstdlib/environment.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

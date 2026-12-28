@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                format_to.hpp
+* re_std [format]                                                  format_to.hpp
 *
 * Text made of values, written through an iterator:
 *   format_to writes to an array, to a std::back_inserter, or to any other
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_to.hpp
+* path:      /include/re_std/cpp/format/format_to.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

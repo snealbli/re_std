@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             range_size_t.hpp
+* re_std [ranges]                                               range_size_t.hpp
 *
 * range_size_t alias template header:
 *   Yields the size type of a range — the unsigned integer type
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/range_size_t.hpp
+* path:      /include/re_std/cpp/ranges/range_size_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

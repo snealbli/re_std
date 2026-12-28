@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   sample.hpp
+* re_std [algorithm]                                                  sample.hpp
 *
 * sample algorithm header:
 *   Selects _n elements from [_first, _last) uniformly at random and
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/sample.hpp
+* path:      /include/re_std/cpp/algorithm/sample.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

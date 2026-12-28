@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              max_element.hpp
+* re_std [algorithm]                                             max_element.hpp
 *
 * max_element algorithm header:
 *   Returns an iterator to the largest element in [_first, _last),
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/max_element.hpp
+* path:      /include/re_std/cpp/algorithm/max_element.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.24
 *                                                            revised: 2026.12.21

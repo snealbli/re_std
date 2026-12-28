@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          restd_any_tests.cpp
+* re_std [any]                                               restd_any_tests.cpp
 *
 * re_std any test suite implementation:
 *   Out-of-line definitions for the helper types declared in
@@ -7,7 +7,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/any/restd_any_tests.cpp
+* path:      /tests/cpp/any/restd_any_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.22
 *                                                            revised: 2026.12.21

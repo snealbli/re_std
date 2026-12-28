@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          type_index_hash.hpp
+* re_std [typeindex]                                         type_index_hash.hpp
 *
 * type_index_hash support header:
 *   hash<type_index> specialisation.
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/typeindex/type_index_hash.hpp
+* path:      /include/re_std/cpp/typeindex/type_index_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

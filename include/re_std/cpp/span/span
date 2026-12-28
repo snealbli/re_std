@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                         span
+* re_std [span]                                                             span
 *
 * umbrella header for <span>:
 *   Pulls in every granular re_std::span module. Include this for the full
@@ -21,7 +21,7 @@
 *   basic_string_view; the two modules are independent.
 *
 *
-* path:      /inc/re_std/span/span
+* path:      /include/re_std/cpp/span/span
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.25

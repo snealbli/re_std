@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             format_error.hpp
+* re_std [format]                                               format_error.hpp
 *
 * What <format> throws:
 *   format_error says that a format string, or a width or precision given as an
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_error.hpp
+* path:      /include/re_std/cpp/format/format_error.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

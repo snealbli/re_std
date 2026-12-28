@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          error_condition.hpp
+* re_std [system_error]                                      error_condition.hpp
 *
 * the error_condition portable-condition type (re-export):
 *   error_condition is the platform-independent counterpart of error_code,
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/error_condition.hpp
+* path:      /include/re_std/cpp/system_error/error_condition.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

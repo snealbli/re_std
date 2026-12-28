@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 seed_seq.hpp
+* re_std [random]                                                   seed_seq.hpp
 *
 * The class seed_seq:
 *   Any number of numbers, stirred into as many 32-bit words as an engine asks
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/seed_seq.hpp
+* path:      /include/re_std/cpp/random/seed_seq.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

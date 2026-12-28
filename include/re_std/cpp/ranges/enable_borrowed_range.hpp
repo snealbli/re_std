@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    enable_borrowed_range.hpp
+* re_std [ranges]                                      enable_borrowed_range.hpp
 *
 * enable_borrowed_range customization point header:
 *   Provides the customisation-point variable template that classifies a
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/enable_borrowed_range.hpp
+* path:      /include/re_std/cpp/ranges/enable_borrowed_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

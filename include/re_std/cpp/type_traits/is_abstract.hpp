@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              is_abstract.hpp
+* re_std [type_traits]                                           is_abstract.hpp
 *
 * is_abstract trait header:
 *   is_abstract<T>::value is true iff T is a class type with at least one
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_abstract.hpp
+* path:      /include/re_std/cpp/type_traits/is_abstract.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

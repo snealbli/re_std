@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               format_arg.hpp
+* re_std [format]                                                 format_arg.hpp
 *
 * An argument of format, whatever its type:
 *   basic_format_arg keeps a value as one of a few types: bool, a character,
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_arg.hpp
+* path:      /include/re_std/cpp/format/format_arg.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

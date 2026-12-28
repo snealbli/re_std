@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 is_final.hpp
+* re_std [type_traits]                                              is_final.hpp
 *
 * is_final trait header:
 *   is_final<T>::value is true iff T is a class type marked `final`.
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_final.hpp
+* path:      /include/re_std/cpp/type_traits/is_final.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.27
 *                                                            revised: 2026.12.21

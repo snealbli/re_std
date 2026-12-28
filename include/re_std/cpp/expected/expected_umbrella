@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            expected_umbrella
+* re_std [expected]                                            expected_umbrella
 *
 * expected umbrella header:
 *   Convenience header that #includes every granular module under
@@ -25,7 +25,7 @@
 * operator bool), so code written to it means the same at every level.
 *
 *
-* path:      /inc/re_std/expected/expected_umbrella
+* path:      /include/re_std/cpp/expected/expected_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.10.04

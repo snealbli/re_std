@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      cstdlib
+* re_std [cstdlib]                                                       cstdlib
 *
 * <cstdlib> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/cstdlib/.
+*   Aggregates the granular headers under /include/re_std/cpp/cstdlib/.
 * Mirrors the standard <cstdlib> convenience header and adds no symbols of
 * its own.
 *
@@ -59,7 +59,7 @@
 * interoperation and for porting, not as recommendations.
 *
 *
-* path:      /inc/re_std/cpp/cstdlib/cstdlib
+* path:      /include/re_std/cpp/cstdlib/cstdlib
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.25

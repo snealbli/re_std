@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            as_const_view.hpp
+* re_std [ranges]                                              as_const_view.hpp
 *
 * as_const_view header:
 *   Provides the C++23 const-projection adaptor. as_const_view<V>
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/as_const_view.hpp
+* path:      /include/re_std/cpp/ranges/as_const_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

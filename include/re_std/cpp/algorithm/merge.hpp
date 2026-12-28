@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    merge.hpp
+* re_std [algorithm]                                                   merge.hpp
 *
 * merge algorithm header:
 *   Merges two sorted input ranges into a single sorted output range.
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/merge.hpp
+* path:      /include/re_std/cpp/algorithm/merge.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

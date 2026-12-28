@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                polymorphic_allocator_fwd.hpp
+* re_std [memory_resource]                         polymorphic_allocator_fwd.hpp
 *
 * polymorphic_allocator, declared:
 *   What the names pmr::vector<T>, pmr::string and so on need of it, so that a
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/polymorphic_allocator_fwd.hpp
+* path:      /include/re_std/cpp/memory_resource/polymorphic_allocator_fwd.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

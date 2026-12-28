@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    crend.hpp
+* re_std [iterator]                                                    crend.hpp
 *
 * crend function header:
 * crend(c) — explicit const reverse iteration end. Pairs with crbegin.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/crend.hpp
+* path:      /include/re_std/cpp/iterator/crend.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

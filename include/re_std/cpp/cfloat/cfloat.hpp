@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   cfloat.hpp
+* re_std [cfloat]                                                     cfloat.hpp
 *
 * the floating-point limit macros:
 *   FLT_ / DBL_ / LDBL_ radix, precision, range and rounding constants.
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cfloat/cfloat.hpp
+* path:      /include/re_std/cpp/cfloat/cfloat.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

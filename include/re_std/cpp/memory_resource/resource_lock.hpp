@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            resource_lock.hpp
+* re_std [memory_resource]                                     resource_lock.hpp
 *
 * a lock:
 *   What synchronized_pool_resource lets one thread in with at a time. re_std
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/resource_lock.hpp
+* path:      /include/re_std/cpp/memory_resource/resource_lock.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  shuffle.hpp
+* re_std [algorithm]                                                 shuffle.hpp
 *
 * shuffle algorithm header:
 *   Permutes the elements of [_first, _last) uniformly at random using
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/shuffle.hpp
+* path:      /include/re_std/cpp/algorithm/shuffle.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

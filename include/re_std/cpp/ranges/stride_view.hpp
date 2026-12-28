@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              stride_view.hpp
+* re_std [ranges]                                                stride_view.hpp
 *
 * stride_view header:
 *   Provides the C++23 stride adaptor. stride_view<V> yields every
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/stride_view.hpp
+* path:      /include/re_std/cpp/ranges/stride_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

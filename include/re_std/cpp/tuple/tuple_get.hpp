@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                tuple_get.hpp
+* re_std [tuple]                                                   tuple_get.hpp
 *
 * tuple get<> overloads:
 *   Index-based and type-based element access for re_std::tuple.
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_get.hpp
+* path:      /include/re_std/cpp/tuple/tuple_get.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

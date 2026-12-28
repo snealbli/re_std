@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 exponential_distribution.hpp
+* re_std [random]                                   exponential_distribution.hpp
 *
 * The class template exponential_distribution:
 *   The time to the next event where lambda of them come in a unit of time on
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/exponential_distribution.hpp
+* path:      /include/re_std/cpp/random/exponential_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

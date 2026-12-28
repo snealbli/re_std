@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              print_write.hpp
+* re_std [print]                                                 print_write.hpp
 *
 * How <print> writes:
 *   a text is made whole and then given to the C library in one call, so that
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/print/print_write.hpp
+* path:      /include/re_std/cpp/print/print_write.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

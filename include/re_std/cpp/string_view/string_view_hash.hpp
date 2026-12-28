@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         string_view_hash.hpp
+* re_std [string_view]                                      string_view_hash.hpp
 *
 * string_view hash support header:
 *   re_std::hash specialisations for the five view aliases. Per the
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string_view/string_view_hash.hpp
+* path:      /include/re_std/cpp/string_view/string_view_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.21

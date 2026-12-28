@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                to_string.hpp
+* re_std [string]                                                  to_string.hpp
 *
 * Numbers written as strings:
 *   to_string writes an integer in decimal digits, and a floating-point number
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/to_string.hpp
+* path:      /include/re_std/cpp/string/to_string.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

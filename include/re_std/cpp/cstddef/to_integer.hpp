@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               to_integer.hpp
+* re_std [cstddef]                                                to_integer.hpp
 *
 * the to_integer function template:
 *   The single documented exit from byte back to the integers:
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstddef/to_integer.hpp
+* path:      /include/re_std/cpp/cstddef/to_integer.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

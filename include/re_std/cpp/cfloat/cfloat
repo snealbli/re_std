@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       cfloat
+* re_std [cfloat]                                                         cfloat
 *
 * <cfloat> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/cfloat/.
+*   Aggregates the granular headers under /include/re_std/cpp/cfloat/.
 * Mirrors the standard <cfloat> convenience header and adds no symbols of
 * its own.
 *
@@ -35,7 +35,7 @@
 * and uniform across every floating-point type.
 *
 *
-* path:      /inc/re_std/cpp/cfloat/cfloat
+* path:      /include/re_std/cpp/cfloat/cfloat
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

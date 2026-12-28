@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               hyperbolic.hpp
+* re_std [cmath]                                                  hyperbolic.hpp
 *
 * the hyperbolic functions:
 *   acosh, asinh, atanh, cosh, sinh and tanh.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/hyperbolic.hpp
+* path:      /include/re_std/cpp/cmath/hyperbolic.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              exponential.hpp
+* re_std [cmath]                                                 exponential.hpp
 *
 * the exponential and logarithmic functions:
 *   exp, exp2, expm1, log, log10, log1p and log2.
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/exponential.hpp
+* path:      /include/re_std/cpp/cmath/exponential.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

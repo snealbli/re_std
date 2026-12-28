@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      priority_queue_swap.hpp
+* re_std [queue]                                         priority_queue_swap.hpp
 *
 * The swap of two priority queues:
 *   by exchanging their containers and their orders, whatever they hold.
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/queue/priority_queue_swap.hpp
+* path:      /include/re_std/cpp/queue/priority_queue_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

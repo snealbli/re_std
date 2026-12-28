@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         coroutine_handle.hpp
+* re_std [coroutine]                                        coroutine_handle.hpp
 *
 * coroutine_handle class header:
 *   coroutine_handle<Promise> refers to a suspended coroutine, to resume it,
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/coroutine_handle.hpp
+* path:      /include/re_std/cpp/coroutine/coroutine_handle.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

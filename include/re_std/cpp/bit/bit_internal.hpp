@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             bit_internal.hpp
+* re_std [bit]                                                  bit_internal.hpp
 *
 * bit module internals header:
 *   The constraint every <bit> function shares, plus the recursive
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/bit_internal.hpp
+* path:      /include/re_std/cpp/bit/bit_internal.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

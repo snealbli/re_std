@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 list_pmr.hpp
+* re_std [list]                                                     list_pmr.hpp
 *
 * a list that asks a memory_resource:
 *   pmr::list<T> is list<T> with a polymorphic_allocator, and so of one type
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/list/list_pmr.hpp
+* path:      /include/re_std/cpp/list/list_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

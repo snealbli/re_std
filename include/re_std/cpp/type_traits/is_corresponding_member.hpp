@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  is_corresponding_member.hpp
+* re_std [type_traits]                               is_corresponding_member.hpp
 *
 * is_corresponding_member trait header:
 *   common-initial-sequence member detection:
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_corresponding_member.hpp
+* path:      /include/re_std/cpp/type_traits/is_corresponding_member.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.12
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                gives_way.hpp
+* re_std [iterator]                                                gives_way.hpp
 *
 * What makes a function of re_std's give way to std's of the same name:
 *   internal::gives_way<Type, More...> is the result of a function that ends in
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/gives_way.hpp
+* path:      /include/re_std/cpp/iterator/gives_way.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               subtract_with_carry_engine.hpp
+* re_std [random]                                 subtract_with_carry_engine.hpp
 *
 * The engine subtract_with_carry_engine, ranlux24_base and ranlux48_base:
 *   G. Marsaglia and A. Zaman's lagged Fibonacci: a ring of r words, each new
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/subtract_with_carry_engine.hpp
+* path:      /include/re_std/cpp/random/subtract_with_carry_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

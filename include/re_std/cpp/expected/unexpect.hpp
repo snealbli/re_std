@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 unexpect.hpp
+* re_std [expected]                                                 unexpect.hpp
 *
 * unexpect tag header:
 *   Provides unexpect_t and the unexpect constant — the tag-dispatch
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/unexpect.hpp
+* path:      /include/re_std/cpp/expected/unexpect.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

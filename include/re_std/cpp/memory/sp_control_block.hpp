@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         sp_control_block.hpp
+* re_std [memory]                                           sp_control_block.hpp
 *
 * sp_control_block class header:
 * shared_ptr / weak_ptr control block hierarchy and atomic counters.
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/sp_control_block.hpp
+* path:      /include/re_std/cpp/memory/sp_control_block.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.26

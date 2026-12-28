@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   any_of.hpp
+* re_std [algorithm]                                                  any_of.hpp
 *
 * any_of algorithm header:
 *   Returns true if the unary predicate _pred holds for at least one
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/any_of.hpp
+* path:      /include/re_std/cpp/algorithm/any_of.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

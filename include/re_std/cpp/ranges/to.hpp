@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       to.hpp
+* re_std [ranges]                                                         to.hpp
 *
 * A container of a range's elements:
 *   ranges::to<Container>(range, args...), C++23's, makes a Container of what is
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/to.hpp
+* path:      /include/re_std/cpp/ranges/to.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.26

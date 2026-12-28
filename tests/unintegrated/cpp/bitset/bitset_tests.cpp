@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             bitset_tests.cpp
+* re_std [bitset]                                               bitset_tests.cpp
 *
 * Tests of what re_std's <bitset> has to do with text.
 *
@@ -11,7 +11,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/bitset/bitset_tests.cpp
+* path:      /tests/unintegrated/cpp/bitset/bitset_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23
@@ -22,7 +22,7 @@
 #include <sstream>    // istringstream, ostringstream
 #include <stdexcept>  // invalid_argument, out_of_range, overflow_error
 // re_std
-#include "../../../../../inc/re_std/cpp/bitset/bitset"  // tested here
+#include "../../../../include/re_std/cpp/bitset/bitset"  // tested here
 
 
 namespace

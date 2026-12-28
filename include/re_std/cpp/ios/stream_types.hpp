@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             stream_types.hpp
+* re_std [ios]                                                  stream_types.hpp
 *
 * stream_types support header:
 *   the stream position and size types: streamoff, streamsize, fpos<StateT>,
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ios/stream_types.hpp
+* path:      /include/re_std/cpp/ios/stream_types.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

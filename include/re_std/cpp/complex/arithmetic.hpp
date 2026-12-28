@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               arithmetic.hpp
+* re_std [complex]                                                arithmetic.hpp
 *
 * The arithmetic of complex numbers:
 *   The signs + and -, and + - * / of two complex numbers or of a complex and a
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/arithmetic.hpp
+* path:      /include/re_std/cpp/complex/arithmetic.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

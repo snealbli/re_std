@@ -1,12 +1,12 @@
 /*******************************************************************************
-* djinterp [re_std]                                   algorithm_tests_modify.cpp
+* re_std [algorithm]                                  algorithm_tests_modify.cpp
 *
 * re_std's algorithms, block "modify": what copies elements, changes them, drops
 * some or puts them in another order.
 *
 *
 * requires:  C++98 <--> C++23
-* path:      /tests/re_std/cpp/algorithm/algorithm_tests_modify.cpp
+* path:      /tests/cpp/algorithm/algorithm_tests_modify.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -18,32 +18,32 @@
 #include <list>       // std::list, for an iterator that only goes forward
 #include <vector>     // std::vector<bool>, whose elements are proxies
 // re_std
-#include "../../../../inc/re_std/cpp/algorithm/copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/copy_backward.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/copy_if.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/copy_n.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/fill.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/fill_n.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/next_permutation.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/partition.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/partition_copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/prev_permutation.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/remove.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/remove_copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/remove_copy_if.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/remove_if.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/replace.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/replace_copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/replace_if.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/reverse.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/reverse_copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/rotate.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/rotate_copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/stable_partition.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/swap_ranges.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/transform.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/unique.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/unique_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/copy_backward.hpp"
+#include "../../../include/re_std/cpp/algorithm/copy_if.hpp"
+#include "../../../include/re_std/cpp/algorithm/copy_n.hpp"
+#include "../../../include/re_std/cpp/algorithm/fill.hpp"
+#include "../../../include/re_std/cpp/algorithm/fill_n.hpp"
+#include "../../../include/re_std/cpp/algorithm/next_permutation.hpp"
+#include "../../../include/re_std/cpp/algorithm/partition.hpp"
+#include "../../../include/re_std/cpp/algorithm/partition_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/prev_permutation.hpp"
+#include "../../../include/re_std/cpp/algorithm/remove.hpp"
+#include "../../../include/re_std/cpp/algorithm/remove_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/remove_copy_if.hpp"
+#include "../../../include/re_std/cpp/algorithm/remove_if.hpp"
+#include "../../../include/re_std/cpp/algorithm/replace.hpp"
+#include "../../../include/re_std/cpp/algorithm/replace_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/replace_if.hpp"
+#include "../../../include/re_std/cpp/algorithm/reverse.hpp"
+#include "../../../include/re_std/cpp/algorithm/reverse_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/rotate.hpp"
+#include "../../../include/re_std/cpp/algorithm/rotate_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/stable_partition.hpp"
+#include "../../../include/re_std/cpp/algorithm/swap_ranges.hpp"
+#include "../../../include/re_std/cpp/algorithm/transform.hpp"
+#include "../../../include/re_std/cpp/algorithm/unique.hpp"
+#include "../../../include/re_std/cpp/algorithm/unique_copy.hpp"
 
 
 NS_DJINTERP

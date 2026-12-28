@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               unexpected.hpp
+* re_std [expected]                                               unexpected.hpp
 *
 * unexpected wrapper header:
 *   Provides unexpected<E> — a typed wrapper around an error value of
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/unexpected.hpp
+* path:      /include/re_std/cpp/expected/unexpected.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.22

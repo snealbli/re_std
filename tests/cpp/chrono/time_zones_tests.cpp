@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         time_zones_tests.cpp
+* re_std [chrono]                                           time_zones_tests.cpp
 *
 *   The time zones of re_std's <chrono>: the files that they are read from, the
 * rule that goes on where a file ends, the database and its list, times on a
@@ -10,7 +10,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/chrono/time_zones_tests.cpp
+* path:      /tests/cpp/chrono/time_zones_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24
@@ -38,13 +38,13 @@
 #endif
 
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/chrono/chrono"  // the calendar, clocks
-#include "../../../../inc/re_std/cpp/chrono/time_zones.hpp"      // the module
-#include "../../../../inc/re_std/cpp/format/format"  // the formatters
-#include "../../../../inc/re_std/cpp/chrono/chrono_ostream.hpp"  // <<
+#include "../../../include/re_std/cpp/chrono/chrono"  // the calendar, clocks
+#include "../../../include/re_std/cpp/chrono/time_zones.hpp"      // the module
+#include "../../../include/re_std/cpp/format/format"  // the formatters
+#include "../../../include/re_std/cpp/chrono/chrono_ostream.hpp"  // <<
 
 
 NS_DJINTERP

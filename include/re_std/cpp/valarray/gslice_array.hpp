@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             gslice_array.hpp
+* re_std [valarray]                                             gslice_array.hpp
 *
 * The class template gslice_array:
 *   What v[gslice(...)] gives for a valarray that may change: the elements the
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/gslice_array.hpp
+* path:      /include/re_std/cpp/valarray/gslice_array.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

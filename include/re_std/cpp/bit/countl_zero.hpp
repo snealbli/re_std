@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              countl_zero.hpp
+* re_std [bit]                                                   countl_zero.hpp
 *
 * countl_zero header:
 *   Number of consecutive 0 bits starting from the most significant.
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/countl_zero.hpp
+* path:      /include/re_std/cpp/bit/countl_zero.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            resource_size.hpp
+* re_std [memory_resource]                                     resource_size.hpp
 *
 * sums of sizes that do not go wrong:
 *   What the resources of re_std's <memory_resource> reckon with. A sum that is
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/resource_size.hpp
+* path:      /include/re_std/cpp/memory_resource/resource_size.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

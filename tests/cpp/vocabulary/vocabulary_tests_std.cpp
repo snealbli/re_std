@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     vocabulary_tests_std.cpp
+* re_std [vocabulary]                                   vocabulary_tests_std.cpp
 *
 *   re_std's optional, variant and expected against std's: the same random
 * script of assignments, swaps and reads run on three of each, with a value
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++17 <--> C++26
-* path:      /tests/re_std/cpp/vocabulary/vocabulary_tests_std.cpp
+* path:      /tests/cpp/vocabulary/vocabulary_tests_std.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -25,12 +25,12 @@
     #include <expected>  // std::expected
 #endif
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/expected/expected_umbrella"
-#include "../../../../inc/re_std/cpp/optional/optional"
-#include "../../../../inc/re_std/cpp/variant/variant_umbrella"
+#include "../../../include/re_std/cpp/expected/expected_umbrella"
+#include "../../../include/re_std/cpp/optional/optional"
+#include "../../../include/re_std/cpp/variant/variant_umbrella"
 
 
 NS_DJINTERP

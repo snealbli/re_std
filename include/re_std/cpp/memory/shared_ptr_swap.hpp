@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          shared_ptr_swap.hpp
+* re_std [memory]                                            shared_ptr_swap.hpp
 *
 * shared_ptr_swap swap specialization header:
 * non-member ADL swap overload for shared_ptr. Delegates to the
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/shared_ptr_swap.hpp
+* path:      /include/re_std/cpp/memory/shared_ptr_swap.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

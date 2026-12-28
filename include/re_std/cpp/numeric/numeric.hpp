@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  numeric.hpp
+* re_std [numeric]                                                   numeric.hpp
 *
 * umbrella header for re_std's <numeric> implementation.
 *
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/numeric/numeric.hpp
+* path:      /include/re_std/cpp/numeric/numeric.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.22

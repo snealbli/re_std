@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      climits
+* re_std [climits]                                                       climits
 *
 * <climits> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/climits/.
+*   Aggregates the granular headers under /include/re_std/cpp/climits/.
 * Mirrors the standard <climits> convenience header and adds no symbols of
 * its own.
 *
@@ -31,7 +31,7 @@
 * types, which have no macro equivalent here at all.
 *
 *
-* path:      /inc/re_std/cpp/climits/climits
+* path:      /include/re_std/cpp/climits/climits
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

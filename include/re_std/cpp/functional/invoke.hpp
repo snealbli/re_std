@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   invoke.hpp
+* re_std [functional]                                                 invoke.hpp
 *
 * invoke function header:
 * function: standard INVOKE pseudo-operation.
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/invoke.hpp
+* path:      /include/re_std/cpp/functional/invoke.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.26

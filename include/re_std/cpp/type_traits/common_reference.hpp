@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         common_reference.hpp
+* re_std [type_traits]                                      common_reference.hpp
 *
 * common_reference trait:
 *   The C++20 generalization of common_type that preserves reference
@@ -65,7 +65,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/common_reference.hpp
+* path:      /include/re_std/cpp/type_traits/common_reference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.15

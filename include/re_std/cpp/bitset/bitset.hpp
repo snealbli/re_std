@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   bitset.hpp
+* re_std [bitset]                                                     bitset.hpp
 *
 * bitset header:
 *   A fixed-size sequence of N bits with the full standard operator
@@ -59,7 +59,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bitset/bitset.hpp
+* path:      /include/re_std/cpp/bitset/bitset.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.25

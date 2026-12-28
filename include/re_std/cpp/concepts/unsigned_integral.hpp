@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        unsigned_integral.hpp
+* re_std [concepts]                                        unsigned_integral.hpp
 *
 * unsigned_integral concept header:
 *   Type is an unsigned integral type.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/unsigned_integral.hpp
+* path:      /include/re_std/cpp/concepts/unsigned_integral.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

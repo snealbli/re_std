@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               shared_ptr.hpp
+* re_std [memory]                                                 shared_ptr.hpp
 *
 * shared-ownership smart pointer:
 *   shared_ptr<T> holds a strong reference to a managed object. The
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/shared_ptr.hpp
+* path:      /include/re_std/cpp/memory/shared_ptr.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

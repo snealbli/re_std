@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               from_range.hpp
+* re_std [ranges]                                                 from_range.hpp
 *
 * The tag of a constructor that takes a range:
 *   from_range_t, C++23's, tells the constructor of a container that its next
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/from_range.hpp
+* path:      /include/re_std/cpp/ranges/from_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                            boyer_moore_horspool_searcher.hpp
+* re_std [functional]                          boyer_moore_horspool_searcher.hpp
 *
 * boyer_moore_horspool_searcher class header:
 *   Boyer-Moore-Horspool: Boyer-Moore with the bad-character rule only.
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/boyer_moore_horspool_searcher.hpp
+* path:      /include/re_std/cpp/functional/boyer_moore_horspool_searcher.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

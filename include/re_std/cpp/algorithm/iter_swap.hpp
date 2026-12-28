@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                iter_swap.hpp
+* re_std [algorithm]                                               iter_swap.hpp
 *
 * iter_swap algorithm header:
 *   Swaps the values pointed to by two iterators. A user-defined swap for the
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/iter_swap.hpp
+* path:      /include/re_std/cpp/algorithm/iter_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

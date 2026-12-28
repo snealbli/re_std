@@ -1,12 +1,12 @@
 /*******************************************************************************
-* djinterp [re_std]                                           test_modifiers.cpp
+* re_std [any]                                                test_modifiers.cpp
 *
 * re_std::any modifier tests:
 *   reset(), swap(), emplace<T>(...), copy / move assignment.
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/any/test_modifiers.cpp
+* path:      /tests/cpp/any/test_modifiers.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.22
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 dangling.hpp
+* re_std [ranges]                                                   dangling.hpp
 *
 * dangling tag header:
 *   Provides the placeholder type returned in lieu of an iterator or
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/ranges/dangling.hpp
+* path:      /include/re_std/cpp/ranges/dangling.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

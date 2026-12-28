@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              upper_bound.hpp
+* re_std [algorithm]                                             upper_bound.hpp
 *
 * upper_bound algorithm header:
 *   Binary search on a partitioned/sorted range [_first, _last).
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/upper_bound.hpp
+* path:      /include/re_std/cpp/algorithm/upper_bound.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     rotl.hpp
+* re_std [bit]                                                          rotl.hpp
 *
 * rotl header:
 *   Rotates the bits of the value left by _s positions. Bits shifted
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/rotl.hpp
+* path:      /include/re_std/cpp/bit/rotl.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        string_view_tests.cpp
+* re_std [string_view]                                     string_view_tests.cpp
 *
 *   re_std::basic_string_view against std's: every member that searches,
 * compares, cuts and copies, over random texts with a null and a high byte in
@@ -7,7 +7,7 @@
 *
 *
 * requires:  C++17 <--> C++26
-* path:      /tests/re_std/cpp/string_view/string_view_tests.cpp
+* path:      /tests/cpp/string_view/string_view_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -20,10 +20,10 @@
 #include <string_view>  // std::basic_string_view
 #include <vector>       // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/string_view/string_view"
+#include "../../../include/re_std/cpp/string_view/string_view"
 
 
 NS_DJINTERP

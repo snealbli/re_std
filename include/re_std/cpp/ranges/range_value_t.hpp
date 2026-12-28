@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            range_value_t.hpp
+* re_std [ranges]                                              range_value_t.hpp
 *
 * range_value_t alias template header:
 *   Yields the value type of a range — equivalent to the value_type
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/range_value_t.hpp
+* path:      /include/re_std/cpp/ranges/range_value_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.24

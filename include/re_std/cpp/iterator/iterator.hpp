@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 iterator.hpp
+* re_std [iterator]                                                 iterator.hpp
 *
 * iterator class header:
 *   the `iterator` base class template - DEPRECATED IN C++17, shipped anyway.
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/iterator.hpp
+* path:      /include/re_std/cpp/iterator/iterator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

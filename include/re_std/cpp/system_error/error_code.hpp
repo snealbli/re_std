@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               error_code.hpp
+* re_std [system_error]                                           error_code.hpp
 *
 * the error_code value type (re-export):
 *   error_code pairs an integer value with an error_category reference. Its
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/error_code.hpp
+* path:      /include/re_std/cpp/system_error/error_code.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

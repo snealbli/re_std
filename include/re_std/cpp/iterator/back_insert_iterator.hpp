@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     back_insert_iterator.hpp
+* re_std [iterator]                                     back_insert_iterator.hpp
 *
 * output-iterator adaptor that turns assignment-through-dereference
 * into push_back on a container:
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/back_insert_iterator.hpp
+* path:      /include/re_std/cpp/iterator/back_insert_iterator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

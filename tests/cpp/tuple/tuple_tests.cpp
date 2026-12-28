@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              tuple_tests.cpp
+* re_std [tuple]                                                 tuple_tests.cpp
 *
 *   re_std's tuple: which constructors it has for which elements, and which of
 * them are explicit; what a tuple of one takes for its element; elements that
@@ -10,7 +10,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/tuple/tuple_tests.cpp
+* path:      /tests/cpp/tuple/tuple_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
@@ -23,13 +23,13 @@
 #include <type_traits>  // std::is_constructible, std::is_convertible ...
 #include <utility>      // std::declval
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/array/array_umbrella"  // array
-#include "../../../../inc/re_std/cpp/complex/complex"       // complex
-#include "../../../../inc/re_std/cpp/tuple/tuple"           // the module
-#include "../../../../inc/re_std/cpp/utility/utility.hpp"   // pair, move
+#include "../../../include/re_std/cpp/array/array_umbrella"  // array
+#include "../../../include/re_std/cpp/complex/complex"       // complex
+#include "../../../include/re_std/cpp/tuple/tuple"           // the module
+#include "../../../include/re_std/cpp/utility/utility.hpp"   // pair, move
 
 
 NS_DJINTERP

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #*******************************************************************************
-# djinterp [re_std]                                   gen_chrono_windows_zones.py
+# re_std [scripts]                                   gen_chrono_windows_zones.py
 #
 # Writes re_std's chrono/windows_zones.hpp: which time zone each of Windows's
 # own names stands for.
@@ -9,7 +9,7 @@
 # that it gives a name the one for the whole world, 001, is taken: Windows does
 # not say which country it is in.
 #
-#   usage:   python3 scripts/re_std/gen_chrono_windows_zones.py --source FILE
+#   usage:   python3 scripts/gen_chrono_windows_zones.py --source FILE
 #   options: --source FILE  windowsZones.xml
 #            --check        compare with the header and write nothing
 #            --tree DIR     the tree (default: the one this script is in)
@@ -17,7 +17,7 @@
 #            finds others; 2 when the file has none
 #
 #
-# path:      /scripts/re_std/gen_chrono_windows_zones.py
+# path:      /scripts/gen_chrono_windows_zones.py
 # link(s):   TBA
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 #                                                            revised: 2026.12.24
@@ -29,7 +29,7 @@ import sys
 
 TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
     __file__))))
-HEADER = 'inc/re_std/cpp/chrono/windows_zones.hpp'
+HEADER = 'include/re_std/cpp/chrono/windows_zones.hpp'
 ZONE = re.compile(r'<mapZone\s+other="([^"]+)"\s+territory="001"\s+'
                   r'type="([^" ]+)')
 
@@ -43,9 +43,9 @@ TOP = '''\
 * has it.
 *
 *   THE DATA IS THE UNICODE CONSORTIUM'S, windowsZones.xml of CLDR. Its licence
-* is in docs/re_std/unicode_license_v3.txt and has to go with this file.
+* is in docs/unicode_license_v3.txt and has to go with this file.
 *
-*   WRITTEN BY scripts/re_std/gen_chrono_windows_zones.py. Change that, not
+*   WRITTEN BY scripts/gen_chrono_windows_zones.py. Change that, not
 * this.
 *
 * HOW TO USE
@@ -62,7 +62,7 @@ TOP = '''\
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/windows_zones.hpp
+* path:      /include/re_std/cpp/chrono/windows_zones.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

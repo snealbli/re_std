@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            format_traits.hpp
+* re_std [format]                                              format_traits.hpp
 *
 * Which types <format> writes besides its own:
 *   ranges, pairs and tuples of what it writes, std's and re_std's alike, known
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_traits.hpp
+* path:      /include/re_std/cpp/format/format_traits.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

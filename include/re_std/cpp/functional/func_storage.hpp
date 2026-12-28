@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             func_storage.hpp
+* re_std [functional]                                           func_storage.hpp
 *
 * func_storage support header:
 *   internal storage core for move_only_function and copyable_function.
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/func_storage.hpp
+* path:      /include/re_std/cpp/functional/func_storage.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

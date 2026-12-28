@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        bad_function_call.hpp
+* re_std [functional]                                      bad_function_call.hpp
 *
 * bad_function_call exception header:
 * exception type thrown by `function::operator()` when the wrapper is
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/bad_function_call.hpp
+* path:      /include/re_std/cpp/functional/bad_function_call.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

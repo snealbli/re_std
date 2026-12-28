@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      complex
+* re_std [complex]                                                       complex
 *
 * <complex>, complete:
 *   Every header of re_std's complex module: the class template complex, its
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex
+* path:      /include/re_std/cpp/complex/complex
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

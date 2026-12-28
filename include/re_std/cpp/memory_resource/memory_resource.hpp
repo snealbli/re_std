@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          memory_resource.hpp
+* re_std [memory_resource]                                   memory_resource.hpp
 *
 * where memory comes from:
 *   A memory_resource is an object that gives memory and takes it back, by
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/memory_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/memory_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

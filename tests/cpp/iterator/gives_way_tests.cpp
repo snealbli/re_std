@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          gives_way_tests.cpp
+* re_std [iterator]                                          gives_way_tests.cpp
 *
 *   What std has too and is called without its namespace: swap, and begin, end
 * and the rest of their family. A call may find both, and must take one: for
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/iterator/gives_way_tests.cpp
+* path:      /tests/cpp/iterator/gives_way_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -23,13 +23,13 @@
 #include <utility>    // std::swap, std::pair
 #include <vector>     // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/complex/complex"  // without a swap too
-#include "../../../../inc/re_std/cpp/iterator/range_access.hpp"  // tested here
-#include "../../../../inc/re_std/cpp/utility/swap.hpp"           // and here
-#include "../../../../inc/re_std/cpp/vector/vector"  // a container
+#include "../../../include/re_std/cpp/complex/complex"  // without a swap too
+#include "../../../include/re_std/cpp/iterator/range_access.hpp"  // tested here
+#include "../../../include/re_std/cpp/utility/swap.hpp"           // and here
+#include "../../../include/re_std/cpp/vector/vector"  // a container
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std
@@ -39,8 +39,8 @@
 
 #if RE_STD_LANG_IS_CPP17_OR_HIGHER
     // re_std
-    #include "../../../../inc/re_std/cpp/chrono/duration_typedefs.hpp"  // units
-    #include "../../../../inc/re_std/cpp/span/span"  // span
+    #include "../../../include/re_std/cpp/chrono/duration_typedefs.hpp"  // units
+    #include "../../../include/re_std/cpp/span/span"  // span
 #endif
 
 

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           is_partitioned.hpp
+* re_std [algorithm]                                          is_partitioned.hpp
 *
 * is_partitioned algorithm header:
 *   Returns true if [_first, _last) is partitioned w.r.t. _pred — that
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/is_partitioned.hpp
+* path:      /include/re_std/cpp/algorithm/is_partitioned.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

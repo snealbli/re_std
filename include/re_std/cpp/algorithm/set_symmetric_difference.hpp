@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 set_symmetric_difference.hpp
+* re_std [algorithm]                                set_symmetric_difference.hpp
 *
 * set_symmetric_difference algorithm header:
 *   Multiset symmetric difference (range1 XOR range2). For each value,
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/set_symmetric_difference.hpp
+* path:      /include/re_std/cpp/algorithm/set_symmetric_difference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

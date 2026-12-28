@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   unique.hpp
+* re_std [algorithm]                                                  unique.hpp
 *
 * unique algorithm header:
 *   In-place elimination of consecutive duplicates from [_first, _last).
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/unique.hpp
+* path:      /include/re_std/cpp/algorithm/unique.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

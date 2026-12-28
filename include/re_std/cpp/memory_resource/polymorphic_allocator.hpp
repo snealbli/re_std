@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    polymorphic_allocator.hpp
+* re_std [memory_resource]                             polymorphic_allocator.hpp
 *
 * an allocator that asks a memory_resource:
 *   A container of one type, vector<int, polymorphic_allocator<int> >, which is
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/polymorphic_allocator.hpp
+* path:      /include/re_std/cpp/memory_resource/polymorphic_allocator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

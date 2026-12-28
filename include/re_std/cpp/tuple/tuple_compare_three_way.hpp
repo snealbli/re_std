@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  tuple_compare_three_way.hpp
+* re_std [tuple]                                     tuple_compare_three_way.hpp
 *
 * tuple operator<=> header:
 *   Adds the C++20 three-way comparison operator to re_std::tuple.
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_compare_three_way.hpp
+* path:      /include/re_std/cpp/tuple/tuple_compare_three_way.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.26

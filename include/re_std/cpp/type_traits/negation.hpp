@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 negation.hpp
+* re_std [type_traits]                                              negation.hpp
 *
 * negation trait header:
 *   Logical NOT of a type trait. Yields a bool integral_constant whose
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/negation.hpp
+* path:      /include/re_std/cpp/type_traits/negation.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

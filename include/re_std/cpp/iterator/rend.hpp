@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     rend.hpp
+* re_std [iterator]                                                     rend.hpp
 *
 * rend function header:
 * rend(c) — reverse-iteration end. Pairs with rbegin(c).
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/rend.hpp
+* path:      /include/re_std/cpp/iterator/rend.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

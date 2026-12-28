@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               iter_value.hpp
+* re_std [memory]                                                 iter_value.hpp
 *
 * minimal iterator-value-type helper for use inside <memory>:
 *   internal::iter_value<It>::type yields the value_type associated with
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/iter_value.hpp
+* path:      /include/re_std/cpp/memory/iter_value.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

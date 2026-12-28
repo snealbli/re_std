@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               multiplies.hpp
+* re_std [functional]                                             multiplies.hpp
 *
 * multiplies class header:
 * function object: multiplication (binary *).
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/multiplies.hpp
+* path:      /include/re_std/cpp/functional/multiplies.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

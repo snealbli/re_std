@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           convertible_to.hpp
+* re_std [concepts]                                           convertible_to.hpp
 *
 * convertible_to concept header:
 *   From converts to To both implicitly and explicitly.
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/convertible_to.hpp
+* path:      /include/re_std/cpp/concepts/convertible_to.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.25

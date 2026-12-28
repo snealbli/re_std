@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                          uninitialized_default_construct.hpp
+* re_std [memory]                            uninitialized_default_construct.hpp
 *
 * uninitialized_default_construct function header:
 * default-initialise each element in [_first, _last) — i.e. construct
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_default_construct.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_default_construct.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

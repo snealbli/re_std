@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            tuple_storage.hpp
+* re_std [tuple]                                               tuple_storage.hpp
 *
 * tuple_storage support header:
 *   Where a tuple has its elements. internal::tuple_leaf holds one of them under
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_storage.hpp
+* path:      /include/re_std/cpp/tuple/tuple_storage.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

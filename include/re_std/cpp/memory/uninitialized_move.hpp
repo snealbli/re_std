@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       uninitialized_move.hpp
+* re_std [memory]                                         uninitialized_move.hpp
 *
 * move elements from [_first, _last) into uninitialised storage at
 * _d_first, constructing each destination via move-construction:
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_move.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_move.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  complex.hpp
+* re_std [complex]                                                   complex.hpp
 *
 * The class template complex:
 *   A real and an imaginary part of one number type, with the assignments and
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex.hpp
+* path:      /include/re_std/cpp/complex/complex.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     make_error_condition.hpp
+* re_std [system_error]                                 make_error_condition.hpp
 *
 * the make_error_condition factory (re-export):
 *   builds an error_condition from an errc value, bound to
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/make_error_condition.hpp
+* path:      /include/re_std/cpp/system_error/make_error_condition.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

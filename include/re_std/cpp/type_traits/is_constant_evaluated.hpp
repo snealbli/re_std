@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    is_constant_evaluated.hpp
+* re_std [type_traits]                                 is_constant_evaluated.hpp
 *
 * is_constant_evaluated function header:
 *   is_constant_evaluated() is true while the compiler evaluates the call as
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_constant_evaluated.hpp
+* path:      /include/re_std/cpp/type_traits/is_constant_evaluated.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

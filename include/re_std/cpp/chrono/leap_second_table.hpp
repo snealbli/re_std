@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        leap_second_table.hpp
+* re_std [chrono]                                          leap_second_table.hpp
 *
 * The leap seconds that utc_clock counts:
 *   One entry for each second that was put in since 1970: the start of the day
@@ -7,10 +7,10 @@
 * left out would be -1; there has been none.
 *
 *   THE LIST IS TRUE till 2027-06-28. A second announced later is not in it:
-* scripts/re_std/gen_chrono_leap_seconds.py writes this header again, from a
+* scripts/gen_chrono_leap_seconds.py writes this header again, from a
 * newer time zone database.
 *
-*   WRITTEN BY scripts/re_std/gen_chrono_leap_seconds.py. Change that, not this.
+*   WRITTEN BY scripts/gen_chrono_leap_seconds.py. Change that, not this.
 *
 * HOW TO USE
 * ----------
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/leap_second_table.hpp
+* path:      /include/re_std/cpp/chrono/leap_second_table.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

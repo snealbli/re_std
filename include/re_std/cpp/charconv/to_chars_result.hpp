@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          to_chars_result.hpp
+* re_std [charconv]                                          to_chars_result.hpp
 *
 * The struct to_chars_result:
 *   What to_chars gives: where the text ends, and what went wrong if anything
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/to_chars_result.hpp
+* path:      /include/re_std/cpp/charconv/to_chars_result.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

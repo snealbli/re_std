@@ -1,26 +1,26 @@
 #!/usr/bin/env python3
 #*******************************************************************************
-# djinterp [re_std]                                               write_pages.py
+# re_std [scripts]                                                write_pages.py
 #
 # Writes re_std's two reference pages, re_std_modules.html and
 # re_std_compatibility.html, from what is recorded elsewhere: the catalogue
-# (docs/re_std/cpp/data/*.json) and a measurement (measure_re_std.py --json).
+# (docs/cpp/data/*.json) and a measurement (measure_re_std.py --json).
 # A page nobody writes by hand cannot fall behind the code it describes.
 #   A row's floor is the catalogue's secondary_min. What the measurement adds
 # is each umbrella's reach and the headers' count. The two are not checked
 # against each other here, since a probe covers several rows: read the
 # measurement's own output for a floor that its probes contradict.
 #
-#   usage:   python3 -I scripts/re_std/write_pages.py MEASUREMENT [options]
+#   usage:   python3 -I scripts/write_pages.py MEASUREMENT [options]
 #   options: --tree DIR   the tree (default: the one this script is in)
-#            --out DIR    where the pages go (default: docs/re_std)
+#            --out DIR    where the pages go (default: docs)
 #            --date DATE  the date the pages carry (default: today)
 #            --revision R the commit measured (default: git's, in the tree)
 #   needs:   pandoc, which made the tree's other pages
 #   exit:    0 when both pages were written; 2 when they could not be
 #
 #
-# path:      /scripts/re_std/write_pages.py
+# path:      /scripts/write_pages.py
 # link(s):   TBA
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.21
 #                                                            revised: 2026.12.21
@@ -243,7 +243,7 @@ def main():
         capture_output=True, text=True, check=False).stdout.strip()
     with open(options.measurement, encoding='utf-8') as handle:
         found = json.load(handle)
-    stamp = ('> **Generated** by `scripts/re_std/write_pages.py` on %s, from '
+    stamp = ('> **Generated** by `scripts/write_pages.py` on %s, from '
              'the catalogue and a measurement of %s. Do not edit it by hand.'
              % (options.date, revision or 'the tree'))
     catalogue = read_catalogue(os.path.join(docs, 'cpp', 'data'))

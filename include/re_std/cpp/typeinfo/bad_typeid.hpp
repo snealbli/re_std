@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               bad_typeid.hpp
+* re_std [typeinfo]                                               bad_typeid.hpp
 *
 * bad_typeid exception header:
 *   Surfaces re_std::bad_typeid as a using-declaration for
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/typeinfo/bad_typeid.hpp
+* path:      /include/re_std/cpp/typeinfo/bad_typeid.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.21

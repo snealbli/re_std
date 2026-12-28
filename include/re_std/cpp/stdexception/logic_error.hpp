@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              logic_error.hpp
+* re_std [stdexception]                                          logic_error.hpp
 *
 * logic_error:
 *   base of the "errors detectable before the program runs" branch of
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/logic_error.hpp
+* path:      /include/re_std/cpp/stdexception/logic_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /******************************************************************************
-* djinterp [test]                                   move_family_tests_runner.cpp
+* re_std [core]                                     move_family_tests_runner.cpp
 *
 *   Entry point for the restd move-family unit-test module. Defines
 * DTEST_SPEC_MODE so the suite header compiles its move_family_spec() provider,
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++20
-* path:  /build/cmake/config/testing/re_std/cpp/move_family_tests_runner.cpp
+* path:  /tests/cpp/move_family_tests_runner.cpp
 * author(s): Samuel 'teer' Neal-Blim                       created: 2026.07.10
 ******************************************************************************/
 

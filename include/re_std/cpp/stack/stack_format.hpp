@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             stack_format.hpp
+* re_std [stack]                                                stack_format.hpp
 *
 * The formatter of a stack:
 *   its elements from the bottom to the top, as a range is written, and with the
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/stack/stack_format.hpp
+* path:      /include/re_std/cpp/stack/stack_format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

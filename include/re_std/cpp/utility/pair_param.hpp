@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               pair_param.hpp
+* re_std [utility]                                                pair_param.hpp
 *
 * pair_param support header:
 *   What pair asks of the things it is made of or assigned. The standard has a
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/pair_param.hpp
+* path:      /include/re_std/cpp/utility/pair_param.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

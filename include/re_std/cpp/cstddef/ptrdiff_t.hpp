@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                ptrdiff_t.hpp
+* re_std [cstddef]                                                 ptrdiff_t.hpp
 *
 * ptrdiff_t typedef (identity-preserving re-export):
 *   ptrdiff_t is the type of the difference of two pointers. Like size_t
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cstddef/ptrdiff_t.hpp
+* path:      /include/re_std/cpp/cstddef/ptrdiff_t.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

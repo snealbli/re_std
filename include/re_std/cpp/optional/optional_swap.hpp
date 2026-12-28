@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            optional_swap.hpp
+* re_std [optional]                                            optional_swap.hpp
 *
 * optional_swap swap specialization header:
 *   non-member swap for optional<T>.
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/optional/optional_swap.hpp
+* path:      /include/re_std/cpp/optional/optional_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

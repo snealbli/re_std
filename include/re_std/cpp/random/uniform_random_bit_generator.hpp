@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                             uniform_random_bit_generator.hpp
+* re_std [random]                               uniform_random_bit_generator.hpp
 *
 * The concept uniform_random_bit_generator:
 *   What a distribution draws from: a function object whose call gives an
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/random/uniform_random_bit_generator.hpp
+* path:      /include/re_std/cpp/random/uniform_random_bit_generator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

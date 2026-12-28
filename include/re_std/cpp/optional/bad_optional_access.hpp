@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      bad_optional_access.hpp
+* re_std [optional]                                      bad_optional_access.hpp
 *
 * bad_optional_access exception class:
 *   Thrown by optional<T>::value() when called on a disengaged optional.
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/optional/bad_optional_access.hpp
+* path:      /include/re_std/cpp/optional/bad_optional_access.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

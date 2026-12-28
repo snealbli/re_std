@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #*******************************************************************************
-# djinterp [re_std]                                    gen_chrono_leap_seconds.py
+# re_std [scripts]                                    gen_chrono_leap_seconds.py
 #
 # Writes re_std's chrono/leap_second_table.hpp: the leap seconds that utc_clock
 # counts.
@@ -10,7 +10,7 @@
 # which day the list was true till, for whoever comes to renew it: a new one
 # has the same 27 lines until a second is announced.
 #
-#   usage:   python3 scripts/re_std/gen_chrono_leap_seconds.py [options]
+#   usage:   python3 scripts/gen_chrono_leap_seconds.py [options]
 #   options: --source FILE  the file to read (default: the first one found of the
 #                           package's and the system's)
 #            --check        compare with the header and write nothing
@@ -19,7 +19,7 @@
 #            finds others; 2 when there is no file to read
 #
 #
-# path:      /scripts/re_std/gen_chrono_leap_seconds.py
+# path:      /scripts/gen_chrono_leap_seconds.py
 # link(s):   TBA
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 #                                                            revised: 2026.12.24
@@ -33,7 +33,7 @@ import sys
 
 TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
     __file__))))
-HEADER = 'inc/re_std/cpp/chrono/leap_second_table.hpp'
+HEADER = 'include/re_std/cpp/chrono/leap_second_table.hpp'
 SYSTEM = '/usr/share/zoneinfo/leapseconds'
 EPOCH = datetime.date(1970, 1, 1)
 MONTHS = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct',
@@ -51,10 +51,10 @@ TOP = '''\
 * left out would be -1; there has been none.
 *
 *   THE LIST IS TRUE till %s. A second announced later is not in it:
-* scripts/re_std/gen_chrono_leap_seconds.py writes this header again, from a
+* scripts/gen_chrono_leap_seconds.py writes this header again, from a
 * newer time zone database.
 *
-*   WRITTEN BY scripts/re_std/gen_chrono_leap_seconds.py. Change that, not this.
+*   WRITTEN BY scripts/gen_chrono_leap_seconds.py. Change that, not this.
 *
 * HOW TO USE
 * ----------
@@ -70,7 +70,7 @@ TOP = '''\
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/leap_second_table.hpp
+* path:      /include/re_std/cpp/chrono/leap_second_table.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

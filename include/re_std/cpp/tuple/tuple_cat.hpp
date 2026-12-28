@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                tuple_cat.hpp
+* re_std [tuple]                                                   tuple_cat.hpp
 *
 * tuple_cat factory header:
 *   Concatenates any number of tuple-like objects into a single tuple
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_cat.hpp
+* path:      /include/re_std/cpp/tuple/tuple_cat.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

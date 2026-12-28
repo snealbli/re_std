@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             partial_sort.hpp
+* re_std [algorithm]                                            partial_sort.hpp
 *
 * partial_sort algorithm header:
 *   Rearranges [_first, _last) so that the smallest (_middle - _first)
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/partial_sort.hpp
+* path:      /include/re_std/cpp/algorithm/partial_sort.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

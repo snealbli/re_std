@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      output_iterator_tag.hpp
+* re_std [iterator]                                      output_iterator_tag.hpp
 *
 * output_iterator_tag class header:
 * tag for output iterators — single-pass, write-only iteration.
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/output_iterator_tag.hpp
+* path:      /include/re_std/cpp/iterator/output_iterator_tag.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

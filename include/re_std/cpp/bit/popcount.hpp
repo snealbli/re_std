@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 popcount.hpp
+* re_std [bit]                                                      popcount.hpp
 *
 * popcount header:
 *   Number of 1 bits in the value.
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/popcount.hpp
+* path:      /include/re_std/cpp/bit/popcount.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

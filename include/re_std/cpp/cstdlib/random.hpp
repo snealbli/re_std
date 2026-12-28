@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   random.hpp
+* re_std [cstdlib]                                                    random.hpp
 *
 * rand and srand (re-exports):
 *   The C pseudo-random generator. Re-exported rather than reimplemented
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/random.hpp
+* path:      /include/re_std/cpp/cstdlib/random.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

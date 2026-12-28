@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     tzdb.hpp
+* re_std [chrono]                                                       tzdb.hpp
 *
 * chrono::tzdb, a database of time zones:
 *   All the zones, all other names of them, and the leap seconds, each in its
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/tzdb.hpp
+* path:      /include/re_std/cpp/chrono/tzdb.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

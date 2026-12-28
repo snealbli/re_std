@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  nullopt.hpp
+* re_std [optional]                                                  nullopt.hpp
 *
 * nullopt_t / nullopt:
 *   The disengaged-optional tag. `nullopt` is the value used to denote
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/optional/nullopt.hpp
+* path:      /include/re_std/cpp/optional/nullopt.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

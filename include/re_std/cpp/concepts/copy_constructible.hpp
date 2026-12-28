@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       copy_constructible.hpp
+* re_std [concepts]                                       copy_constructible.hpp
 *
 * copy_constructible concept header:
 *   Type is copy-constructible from every cv/value-category spelling.
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/copy_constructible.hpp
+* path:      /include/re_std/cpp/concepts/copy_constructible.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

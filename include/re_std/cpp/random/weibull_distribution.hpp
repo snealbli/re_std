@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     weibull_distribution.hpp
+* re_std [random]                                       weibull_distribution.hpp
 *
 * The class template weibull_distribution:
 *   How long a part lasts whose chance of failing grows or falls with its age as
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/weibull_distribution.hpp
+* path:      /include/re_std/cpp/random/weibull_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   tuple_common_reference.hpp
+* re_std [tuple]                                      tuple_common_reference.hpp
 *
 * what two tuples have in common:
 *   common_type of two tuples is the tuple of their elements' common types, and
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++23 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_common_reference.hpp
+* path:      /include/re_std/cpp/tuple/tuple_common_reference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

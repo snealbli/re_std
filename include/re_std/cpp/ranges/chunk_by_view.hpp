@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            chunk_by_view.hpp
+* re_std [ranges]                                              chunk_by_view.hpp
 *
 * chunk_by_view header:
 *   Provides the C++23 predicate-driven chunking adaptor.
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/chunk_by_view.hpp
+* path:      /include/re_std/cpp/ranges/chunk_by_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

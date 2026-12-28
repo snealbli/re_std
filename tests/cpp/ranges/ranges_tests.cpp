@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             ranges_tests.cpp
+* re_std [ranges]                                               ranges_tests.cpp
 *
 *   re_std's views over random vectors, lists and forward lists, each held to
 * the same thing worked out by a plain loop: forward, back wherever the elements
@@ -8,14 +8,14 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/ranges/ranges_tests.cpp
+* path:      /tests/cpp/ranges/ranges_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
 *******************************************************************************/
 #include "./ranges_tests.hpp"
 // re_std
-#include "../../../../inc/re_std/cpp/array/array_umbrella"
+#include "../../../include/re_std/cpp/array/array_umbrella"
 
 
 NS_DJINTERP

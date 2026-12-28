@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     basic_const_iterator.hpp
+* re_std [ranges]                                       basic_const_iterator.hpp
 *
 * forwarding header:
 *   basic_const_iterator and iter_const_reference are defined once, in
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/ranges/basic_const_iterator.hpp
+* path:      /include/re_std/cpp/ranges/basic_const_iterator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

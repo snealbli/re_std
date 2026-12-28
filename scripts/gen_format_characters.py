@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #*******************************************************************************
-# djinterp [re_std]                                     gen_format_characters.py
+# re_std [scripts]                                      gen_format_characters.py
 #
 # Writes re_std's format/format_characters.hpp: what <format> needs to know of
 # each Unicode character, to count the columns a text takes and to write a
@@ -20,14 +20,14 @@
 # unicodedata2 for the widths and the categories. A version of either brings the
 # Unicode version it brings; the script stops where the two have not the same.
 #
-#   usage:   python3 scripts/re_std/gen_format_characters.py [options]
+#   usage:   python3 scripts/gen_format_characters.py [options]
 #   options: --check    compare with the header and write nothing
 #            --tree DIR the tree (default: the one this script is in)
 #   exit:    0 when written, or when --check finds no difference; 1 when it
 #            finds one; 2 when a package is missing or the two disagree
 #
 #
-# path:      /scripts/re_std/gen_format_characters.py
+# path:      /scripts/gen_format_characters.py
 # link(s):   TBA
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 #                                                            revised: 2026.12.23
@@ -38,7 +38,7 @@ import sys
 
 TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
     __file__))))
-HEADER = 'inc/re_std/cpp/format/format_characters.hpp'
+HEADER = 'include/re_std/cpp/format/format_characters.hpp'
 COUNT = 0x110000
 
 # the classes of Grapheme_Cluster_Break, by number; 0 is any other
@@ -66,9 +66,9 @@ TOP = '''\
 *   Unicode %s, %d entries.
 *
 *   THE DATA IS THE UNICODE CONSORTIUM'S, the Unicode Character Database. Its
-* licence is in docs/re_std/unicode_license_v3.txt and has to go with this file.
+* licence is in docs/unicode_license_v3.txt and has to go with this file.
 *
-*   WRITTEN BY scripts/re_std/gen_format_characters.py. Change that, not this.
+*   WRITTEN BY scripts/gen_format_characters.py. Change that, not this.
 *
 * HOW TO USE
 * ----------
@@ -84,7 +84,7 @@ TOP = '''\
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_characters.hpp
+* path:      /include/re_std/cpp/format/format_characters.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.24

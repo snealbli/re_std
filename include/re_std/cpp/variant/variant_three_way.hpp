@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        variant_three_way.hpp
+* re_std [variant]                                         variant_three_way.hpp
 *
 * variant_three_way support header:
 *   operator<=> for variant.
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_three_way.hpp
+* path:      /include/re_std/cpp/variant/variant_three_way.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

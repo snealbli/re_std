@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             zone_pointer.hpp
+* re_std [chrono]                                               zone_pointer.hpp
 *
 * A pointer that several threads may set:
 *   The database of time zones is read when it is first asked for, and a zone
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zone_pointer.hpp
+* path:      /include/re_std/cpp/chrono/zone_pointer.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.26

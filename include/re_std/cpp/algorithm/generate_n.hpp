@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               generate_n.hpp
+* re_std [algorithm]                                              generate_n.hpp
 *
 * generate_n algorithm header:
 *   Assigns the result of successive _g() calls to the first _n
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/generate_n.hpp
+* path:      /include/re_std/cpp/algorithm/generate_n.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

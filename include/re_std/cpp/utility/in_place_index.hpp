@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           in_place_index.hpp
+* re_std [utility]                                            in_place_index.hpp
 *
 * in_place_index tag type and variable:
 *   Disambiguating tag for index-tagged in-place construction in
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/in_place_index.hpp
+* path:      /include/re_std/cpp/utility/in_place_index.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

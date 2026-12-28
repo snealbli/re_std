@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                array_get.hpp
+* re_std [array]                                                   array_get.hpp
 *
 * array get header:
 *   Provides the four value-category overloads of re_std::get<I>(array):
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/array/array_get.hpp
+* path:      /include/re_std/cpp/array/array_get.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

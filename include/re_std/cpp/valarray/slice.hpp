@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    slice.hpp
+* re_std [valarray]                                                    slice.hpp
 *
 * The class slice:
 *   Which elements of a valarray: so many, from one on, each so many after the
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/slice.hpp
+* path:      /include/re_std/cpp/valarray/slice.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

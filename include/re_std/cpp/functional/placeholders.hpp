@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             placeholders.hpp
+* re_std [functional]                                           placeholders.hpp
 *
 * placeholders support header:
 *   placeholders::_1 ... _10, and the argument-resolution machinery that bind
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/placeholders.hpp
+* path:      /include/re_std/cpp/functional/placeholders.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

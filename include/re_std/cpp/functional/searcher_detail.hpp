@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          searcher_detail.hpp
+* re_std [functional]                                        searcher_detail.hpp
 *
 * searcher_detail exception header:
 *   internal support for the Boyer-Moore searchers.
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/searcher_detail.hpp
+* path:      /include/re_std/cpp/functional/searcher_detail.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

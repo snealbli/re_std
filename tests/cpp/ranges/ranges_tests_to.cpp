@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          ranges_tests_to.cpp
+* re_std [ranges]                                            ranges_tests_to.cpp
 *
 *   re_std::ranges::to: which of a container's constructors it takes, and in
 * what order; containers of re_std's and of std's from ranges of either; what is
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/ranges/ranges_tests_to.cpp
+* path:      /tests/cpp/ranges/ranges_tests_to.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -29,12 +29,12 @@
 #include <utility>       // std::declval, std::move, std::pair
 #include <vector>        // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/ranges/ranges"  // tested here
-#include "../../../../inc/re_std/cpp/string/string"  // a container of re_std's
-#include "../../../../inc/re_std/cpp/vector/vector"  // another
+#include "../../../include/re_std/cpp/ranges/ranges"  // tested here
+#include "../../../include/re_std/cpp/string/string"  // a container of re_std's
+#include "../../../include/re_std/cpp/vector/vector"  // another
 
 #if RE_STD_LANG_IS_CPP20_OR_HIGHER
     // std

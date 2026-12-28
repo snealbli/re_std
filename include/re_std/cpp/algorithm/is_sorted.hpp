@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                is_sorted.hpp
+* re_std [algorithm]                                               is_sorted.hpp
 *
 * is_sorted algorithm header:
 *   Returns true if [_first, _last) is sorted in non-descending order
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/is_sorted.hpp
+* path:      /include/re_std/cpp/algorithm/is_sorted.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

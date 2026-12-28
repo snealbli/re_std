@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 search_n.hpp
+* re_std [algorithm]                                                search_n.hpp
 *
 * search_n algorithm header:
 *   Returns an iterator to the first element of the first run of
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/search_n.hpp
+* path:      /include/re_std/cpp/algorithm/search_n.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

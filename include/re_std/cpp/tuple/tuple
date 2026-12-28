@@ -1,9 +1,9 @@
 /*******************************************************************************
-* djinterp [re_std]                                                        tuple
+* re_std [tuple]                                                           tuple
 *
 * tuple umbrella header (extension-less, mirrors std's <tuple>):
 *   Aggregates the granular per-symbol headers under
-* /inc/re_std/tuple/.
+* /include/re_std/cpp/tuple/.
 *
 *   GRANULARITY:
 *   Every public symbol lives in its own .hpp file under this directory.
@@ -14,7 +14,7 @@
 * references (C++11+). On C++98/03, this header expands to nothing.
 *
 *
-* path:      /inc/re_std/cpp/tuple/tuple
+* path:      /include/re_std/cpp/tuple/tuple
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.25

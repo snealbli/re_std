@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   nonexistent_local_time.hpp
+* re_std [chrono]                                     nonexistent_local_time.hpp
 *
 * chrono::nonexistent_local_time, a time that the clocks skip:
 *   What zoned_time and time_zone::to_sys throw of a time on a wall that is not
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/nonexistent_local_time.hpp
+* path:      /include/re_std/cpp/chrono/nonexistent_local_time.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

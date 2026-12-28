@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    distribution_internal.hpp
+* re_std [random]                                      distribution_internal.hpp
 *
 * What <random>'s distributions are written with:
 *   The parameters of one number and of two, the members every distribution has,
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/distribution_internal.hpp
+* path:      /include/re_std/cpp/random/distribution_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

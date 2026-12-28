@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    non_propagating_cache.hpp
+* re_std [ranges]                                      non_propagating_cache.hpp
 *
 * non_propagating_cache header:
 *   Provides the C++20 exposition-only "non-propagating-cache"
@@ -48,7 +48,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/non_propagating_cache.hpp
+* path:      /include/re_std/cpp/ranges/non_propagating_cache.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

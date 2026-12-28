@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          container_pairs.hpp
+* re_std [memory]                                            container_pairs.hpp
 *
 * What the containers that find something by a key have in common:
 *   internal::ordered_pairs is an ordered container whose elements are pairs of
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_pairs.hpp
+* path:      /include/re_std/cpp/memory/container_pairs.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

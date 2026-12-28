@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              leap_second.hpp
+* re_std [chrono]                                                leap_second.hpp
 *
 * chrono::leap_second, a second that was put in:
 *   When it was, and 1; a second that is left out would be -1. A tzdb has them
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/leap_second.hpp
+* path:      /include/re_std/cpp/chrono/leap_second.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

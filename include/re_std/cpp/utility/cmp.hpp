@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      cmp.hpp
+* re_std [utility]                                                       cmp.hpp
 *
 * forwarding header:
 *   The sign-safe integer comparisons - cmp_equal, cmp_not_equal,
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/utility/cmp.hpp
+* path:      /include/re_std/cpp/utility/cmp.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

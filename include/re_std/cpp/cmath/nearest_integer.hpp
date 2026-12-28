@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          nearest_integer.hpp
+* re_std [cmath]                                             nearest_integer.hpp
 *
 * the nearest-integer functions:
 *   ceil, floor, round, trunc, lround and llround, whose direction is fixed, and
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/nearest_integer.hpp
+* path:      /include/re_std/cpp/cmath/nearest_integer.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

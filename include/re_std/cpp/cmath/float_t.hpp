@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  float_t.hpp
+* re_std [cmath]                                                     float_t.hpp
 *
 * <cmath>'s types and macros:
 *   float_t and double_t are the types a float and a double are computed in:
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/float_t.hpp
+* path:      /include/re_std/cpp/cmath/float_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

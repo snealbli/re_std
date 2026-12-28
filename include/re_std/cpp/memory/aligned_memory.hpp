@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           aligned_memory.hpp
+* re_std [memory]                                             aligned_memory.hpp
 *
 * room at any alignment:
 *   What allocator, make_shared and pmr's new_delete_resource ask operator new
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/aligned_memory.hpp
+* path:      /include/re_std/cpp/memory/aligned_memory.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

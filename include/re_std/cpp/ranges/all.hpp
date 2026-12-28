@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      all.hpp
+* re_std [ranges]                                                        all.hpp
 *
 * views::all + all_t header:
 *   Provides the C++20 views::all customisation-point-object entry
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/all.hpp
+* path:      /include/re_std/cpp/ranges/all.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

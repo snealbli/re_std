@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  destroy.hpp
+* re_std [memory]                                                    destroy.hpp
 *
 * range destruction:
 *   re_std::destroy(_first, _last) calls destroy_at on each element of
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/destroy.hpp
+* path:      /include/re_std/cpp/memory/destroy.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

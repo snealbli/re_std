@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         vocabulary_tests.cpp
+* re_std [vocabulary]                                       vocabulary_tests.cpp
 *
 *   What re_std's optional, variant, expected, tuple and pair are held to one
 * by one: what each can be made from and what it cannot, which alternative a
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/vocabulary/vocabulary_tests.cpp
+* path:      /tests/cpp/vocabulary/vocabulary_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.25
@@ -18,19 +18,19 @@
 #include <string>  // std::string
 #include <vector>  // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/expected/expected_umbrella"
-#include "../../../../inc/re_std/cpp/utility/pair.hpp"
+#include "../../../include/re_std/cpp/expected/expected_umbrella"
+#include "../../../include/re_std/cpp/utility/pair.hpp"
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std
     #include <memory>       // std::unique_ptr
     #include <type_traits>  // std::is_copy_constructible
     // re_std
-    #include "../../../../inc/re_std/cpp/optional/optional"
-    #include "../../../../inc/re_std/cpp/tuple/tuple"
-    #include "../../../../inc/re_std/cpp/variant/variant_umbrella"
+    #include "../../../include/re_std/cpp/optional/optional"
+    #include "../../../include/re_std/cpp/tuple/tuple"
+    #include "../../../include/re_std/cpp/variant/variant_umbrella"
 #endif
 
 

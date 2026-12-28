@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   reduce.hpp
+* re_std [numeric]                                                    reduce.hpp
 *
 * reduce algorithm header:
 * reduce([first, last [, init [, op]]]) is a generalised fold over a
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/reduce.hpp
+* path:      /include/re_std/cpp/numeric/reduce.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       uninitialized_copy.hpp
+* re_std [memory]                                         uninitialized_copy.hpp
 *
 * uninitialized_copy function header:
 * copy elements from [first, last) into raw uninitialized storage at
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_copy.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_copy.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

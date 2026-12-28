@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         reverse_iterator.hpp
+* re_std [iterator]                                         reverse_iterator.hpp
 *
 * reverse_iterator class header:
 * iterator adaptor that wraps a bidirectional (or random-access)
@@ -57,7 +57,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/reverse_iterator.hpp
+* path:      /include/re_std/cpp/iterator/reverse_iterator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.26

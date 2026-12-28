@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       move_constructible.hpp
+* re_std [concepts]                                       move_constructible.hpp
 *
 * move_constructible concept header:
 *   Type is constructible from, and convertible from, an rvalue of itself.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/move_constructible.hpp
+* path:      /include/re_std/cpp/concepts/move_constructible.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

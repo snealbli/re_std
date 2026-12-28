@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     ambiguous_local_time.hpp
+* re_std [chrono]                                       ambiguous_local_time.hpp
 *
 * chrono::ambiguous_local_time, a time that is there twice:
 *   What zoned_time and time_zone::to_sys throw of a time on a wall that is
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/ambiguous_local_time.hpp
+* path:      /include/re_std/cpp/chrono/ambiguous_local_time.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

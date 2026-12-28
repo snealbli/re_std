@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            philox_engine.hpp
+* re_std [random]                                              philox_engine.hpp
 *
 * The engine philox_engine, philox4x32 and philox4x64:
 *   J. K. Salmon and others' counter-based engine, C++26's: the numbers are a
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/random/philox_engine.hpp
+* path:      /include/re_std/cpp/random/philox_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

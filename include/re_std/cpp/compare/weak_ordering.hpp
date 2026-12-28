@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            weak_ordering.hpp
+* re_std [compare]                                             weak_ordering.hpp
 *
 * weak_ordering class header:
 *   The middle C++20 comparison category. Represents a total ordering
@@ -52,7 +52,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/compare/weak_ordering.hpp
+* path:      /include/re_std/cpp/compare/weak_ordering.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.22

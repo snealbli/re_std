@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              string_hash.hpp
+* re_std [string]                                                string_hash.hpp
 *
 * Strings hashed:
 *   hash of a string gives what hash of a view of it gives, as the standard
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_hash.hpp
+* path:      /include/re_std/cpp/string/string_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

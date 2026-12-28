@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               array_umbrella
+* re_std [array]                                                  array_umbrella
 *
 * array umbrella header:
 *   Convenience header that #includes every granular module under
@@ -23,7 +23,7 @@
 * from C++11 (iterator/range_access.hpp).
 *
 *
-* path:      /inc/re_std/cpp/array/array_umbrella
+* path:      /include/re_std/cpp/array/array_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.25

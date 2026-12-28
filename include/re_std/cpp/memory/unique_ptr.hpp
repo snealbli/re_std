@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               unique_ptr.hpp
+* re_std [memory]                                                 unique_ptr.hpp
 *
 * exclusive-ownership smart pointer:
 *   unique_ptr<T, D>      single object
@@ -65,7 +65,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/unique_ptr.hpp
+* path:      /include/re_std/cpp/memory/unique_ptr.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

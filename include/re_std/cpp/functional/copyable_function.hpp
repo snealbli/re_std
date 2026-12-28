@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        copyable_function.hpp
+* re_std [functional]                                      copyable_function.hpp
 *
 * copyable_function class header:
 *   copyable_function - an OWNING type-erased callable, copyable, honouring the signature's qualifiers.
@@ -49,7 +49,7 @@ qualifiers are honoured rather than ignored.
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/copyable_function.hpp
+* path:      /include/re_std/cpp/functional/copyable_function.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

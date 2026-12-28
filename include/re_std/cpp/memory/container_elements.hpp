@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       container_elements.hpp
+* re_std [memory]                                         container_elements.hpp
 *
 * What a container does with its elements, where many lie side by side:
 *   they are made in room that has none, moved to other room, given values and
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_elements.hpp
+* path:      /include/re_std/cpp/memory/container_elements.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

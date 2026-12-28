@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              range_error.hpp
+* re_std [stdexception]                                          range_error.hpp
 *
 * range_error:
 *   <stdexcept> class derived from runtime_error; reported when a computed result is outside the representable range. Runtime-provided,
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/range_error.hpp
+* path:      /include/re_std/cpp/stdexception/range_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

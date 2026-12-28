@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 zip_view.hpp
+* re_std [ranges]                                                   zip_view.hpp
 *
 * zip_view view header:
 *   zip_view - walks N ranges in lockstep, yielding a tuple of references.
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/zip_view.hpp
+* path:      /include/re_std/cpp/ranges/zip_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.22

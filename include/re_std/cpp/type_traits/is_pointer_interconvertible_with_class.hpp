@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                   is_pointer_interconvertible_with_class.hpp
+* re_std [type_traits]                is_pointer_interconvertible_with_class.hpp
 *
 * is_pointer_interconvertible_with_class trait header:
 *   pointer-interconvertible member detection:
@@ -48,7 +48,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_pointer_interconvertible_with_class.hpp
+* path:      /include/re_std/cpp/type_traits/is_pointer_interconvertible_with_class.hpp
 *                                  is_pointer_interconvertible_with_class.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.12

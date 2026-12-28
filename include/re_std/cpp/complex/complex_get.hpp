@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              complex_get.hpp
+* re_std [complex]                                               complex_get.hpp
 *
 * get for complex:
 *   get<0>(z) is the real part and get<1>(z) the imaginary one, by reference,
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/complex_get.hpp
+* path:      /include/re_std/cpp/complex/complex_get.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          time_point_cast.hpp
+* re_std [chrono]                                            time_point_cast.hpp
 *
 * the time_point_cast function template:
 *   Changes a time_point's precision, keeping its clock:
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_point_cast.hpp
+* path:      /include/re_std/cpp/chrono/time_point_cast.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            chrono_fields.hpp
+* re_std [chrono]                                              chrono_fields.hpp
 *
 * A time or a date, taken apart into numbers:
 *   What a conversion writes is one of these numbers. A type of <chrono> has a
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_fields.hpp
+* path:      /include/re_std/cpp/chrono/chrono_fields.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

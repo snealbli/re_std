@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              vector_bits.hpp
+* re_std [vector]                                                vector_bits.hpp
 *
 * What a vector<bool> is made of:
 *   bits, kept in words, of which many are read, written and copied at once; a
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_bits.hpp
+* path:      /include/re_std/cpp/vector/vector_bits.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

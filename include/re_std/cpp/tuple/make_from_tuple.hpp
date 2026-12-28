@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          make_from_tuple.hpp
+* re_std [tuple]                                             make_from_tuple.hpp
 *
 * make_from_tuple function header:
 *   Constructs an object of type T using the elements of a tuple-like
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/make_from_tuple.hpp
+* path:      /include/re_std/cpp/tuple/make_from_tuple.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

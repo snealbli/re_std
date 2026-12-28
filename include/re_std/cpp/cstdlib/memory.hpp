@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   memory.hpp
+* re_std [cstdlib]                                                    memory.hpp
 *
 * the C allocation functions (re-exports):
 *   malloc / calloc / realloc / free, plus aligned_alloc where the
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/memory.hpp
+* path:      /include/re_std/cpp/cstdlib/memory.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.25

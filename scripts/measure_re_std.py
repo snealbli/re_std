@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #*******************************************************************************
-# djinterp [re_std]                                            measure_re_std.py
+# re_std [scripts]                                             measure_re_std.py
 #
 # Measures re_std as it is built, so that its documents can say what is true
 # rather than what was meant. It answers four questions:
@@ -13,13 +13,13 @@
 #               measure_probes.txt is compiled and run at every level, which
 #               gives the first level it works at, and whether it still works
 #               at the ones above.
-#   includes    does anything under inc/re_std include a file outside it?
+#   includes    does anything under include/re_std include a file outside it?
 #   A header that compiles can still hold a template that no use of it can
 # instantiate, so the probes are the part that finds most of what is wrong.
 # --against-std runs the same probes on the compiler's own standard library,
 # which is how a wrong probe is told from a wrong facility.
 #
-#   usage:   python3 -I scripts/re_std/measure_re_std.py [options]
+#   usage:   python3 -I scripts/measure_re_std.py [options]
 #   options: --only LIST          headers,umbrellas,probes,includes (default
 #                                 all four)
 #            --cxx LIST           compilers (default g++,clang++)
@@ -36,7 +36,7 @@
 #            facilities re_std does not have yet.
 #
 #
-# path:      /scripts/re_std/measure_re_std.py
+# path:      /scripts/measure_re_std.py
 # link(s):   TBA
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.21
 #                                                            revised: 2026.12.21
@@ -122,7 +122,7 @@ def level_flags(level):
 
 
 def all_files(root):
-    """Every file under inc/re_std's C++ tree, and its two config headers."""
+    """Every file under include/re_std's C++ tree, and its two config headers."""
     found = [os.path.join(root, 'config.h'), os.path.join(root, 'config.hpp')]
     for folder, _, names in os.walk(os.path.join(root, 'cpp')):
         found.extend(os.path.join(folder, name) for name in names)
@@ -365,7 +365,7 @@ def main():
     root = os.path.join(os.path.abspath(options.tree), 'inc', 're_std')
 
     if not options.cxx or not os.path.isdir(root) or set(parts) - set(PARTS):
-        print('measure_re_std: no compiler, no inc/re_std, or an unknown '
+        print('measure_re_std: no compiler, no include/re_std, or an unknown '
               'part', file=sys.stderr)
 
         return 2

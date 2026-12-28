@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                          uninitialized_value_construct_n.hpp
+* re_std [memory]                            uninitialized_value_construct_n.hpp
 *
 * uninitialized_value_construct_n function header:
 * sized variant of uninitialized_value_construct.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_value_construct_n.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_value_construct_n.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

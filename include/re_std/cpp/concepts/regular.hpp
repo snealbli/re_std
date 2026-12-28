@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  regular.hpp
+* re_std [concepts]                                                  regular.hpp
 *
 * regular concept header:
 *   Type is semiregular and equality-comparable.
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/regular.hpp
+* path:      /include/re_std/cpp/concepts/regular.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

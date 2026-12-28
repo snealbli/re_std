@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                gps_clock.hpp
+* re_std [chrono]                                                  gps_clock.hpp
 *
 * chrono::gps_clock, the time that GPS satellites send:
 *   The seconds since 1980-01-06 00:00:00 UTC. No second has been put in since,
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/gps_clock.hpp
+* path:      /include/re_std/cpp/chrono/gps_clock.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

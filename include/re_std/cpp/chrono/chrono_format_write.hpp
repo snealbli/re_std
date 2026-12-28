@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      chrono_format_write.hpp
+* re_std [chrono]                                        chrono_format_write.hpp
 *
 * Writes a time by its conversions:
 *   A chrono_writer has the numbers of a time and writes them, one conversion
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_format_write.hpp
+* path:      /include/re_std/cpp/chrono/chrono_format_write.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

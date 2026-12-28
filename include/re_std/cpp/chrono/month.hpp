@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    month.hpp
+* re_std [chrono]                                                      month.hpp
 *
 * chrono::month, a month of a year, and the names of the twelve:
 *   A number from 1 to 12, whose type says what it is. It holds any number from
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/month.hpp
+* path:      /include/re_std/cpp/chrono/month.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

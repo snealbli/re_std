@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    coroutine
+* re_std [coroutine]                                                   coroutine
 *
 * coroutine umbrella header:
-*   Aggregates the headers under /inc/re_std/cpp/coroutine/. Mirrors the
+*   Aggregates the headers under /include/re_std/cpp/coroutine/. Mirrors the
 * standard <coroutine> and adds no symbols of its own.
 *
 *   THE LIBRARY HALF OF A LANGUAGE FEATURE. The compiler builds the coroutine,
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/coroutine
+* path:      /include/re_std/cpp/coroutine/coroutine
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

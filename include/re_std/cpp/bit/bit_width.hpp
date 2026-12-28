@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                bit_width.hpp
+* re_std [bit]                                                     bit_width.hpp
 *
 * bit_width header:
 *   The number of bits needed to represent the value: 0 for zero,
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/bit_width.hpp
+* path:      /include/re_std/cpp/bit/bit_width.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

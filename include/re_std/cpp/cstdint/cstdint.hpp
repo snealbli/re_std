@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  cstdint.hpp
+* re_std [cstdint]                                                   cstdint.hpp
 *
 * the fixed-width integer typedefs (identity-preserving re-exports):
 *   int8_t through uint64_t, the _least and _fast families, intmax_t /
@@ -63,7 +63,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cstdint/cstdint.hpp
+* path:      /include/re_std/cpp/cstdint/cstdint.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.15

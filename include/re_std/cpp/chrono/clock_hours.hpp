@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              clock_hours.hpp
+* re_std [chrono]                                                clock_hours.hpp
 *
 * chrono::is_am, is_pm, make12 and make24:
 *   From the 24 hours of a day to the 12 of a clock face, and back.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/clock_hours.hpp
+* path:      /include/re_std/cpp/chrono/clock_hours.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

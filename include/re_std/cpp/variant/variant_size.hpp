@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             variant_size.hpp
+* re_std [variant]                                              variant_size.hpp
 *
 * variant_size trait header:
 *   variant_size<V> yields the number of alternatives in V as a
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_size.hpp
+* path:      /include/re_std/cpp/variant/variant_size.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               is_trivial.hpp
+* re_std [type_traits]                                            is_trivial.hpp
 *
 * is_trivial trait header:
 *   is_trivial<T>::value is true iff T is trivially default constructible
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_trivial.hpp
+* path:      /include/re_std/cpp/type_traits/is_trivial.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

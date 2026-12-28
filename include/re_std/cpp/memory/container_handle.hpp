@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         container_handle.hpp
+* re_std [memory]                                           container_handle.hpp
 *
 * An element between two containers:
 *   the node handle, which extract gives and insert takes, and what insert says
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_handle.hpp
+* path:      /include/re_std/cpp/memory/container_handle.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

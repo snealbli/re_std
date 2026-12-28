@@ -2,7 +2,7 @@
   {
     "priority": 0,
     "header": "<stdint.h>",
-    "summary": "SHIPPED as dstdint.h (2026.09.29, revised 2026.10.23), now at inc/re_std/c/cstdint/dstdint.h. Every C99 name -- types, limits, constants -- on two backends: the platform's headers, completed where they fall short, or the header's own definitions from the compiler's predefined macros, with a <limits.h> fallback. Identity-preserving; absent rather than approximated. Verified by dstdint.c and t_dstdint.c: 184/184 checks at C99, C11, C17 and C2x on both backends, and at gnu89 (169/169 on the own backend, which leaves the 8-bit scanf formats out below C99). REMAINING: C23's *_WIDTH macros -- the type widths and PTRDIFF / SIZE / SIG_ATOMIC / WCHAR / WINT widths -- fixed facts the own backend already knows, so a cheap, risk-free back-port to C99. __STDC_VERSION_STDINT_H__ is left to the platform on purpose.",
+    "summary": "SHIPPED as dstdint.h (2026.09.29, revised 2026.10.23), now at include/re_std/c/cstdint/dstdint.h. Every C99 name -- types, limits, constants -- on two backends: the platform's headers, completed where they fall short, or the header's own definitions from the compiler's predefined macros, with a <limits.h> fallback. Identity-preserving; absent rather than approximated. Verified by dstdint.c and t_dstdint.c: 184/184 checks at C99, C11, C17 and C2x on both backends, and at gnu89 (169/169 on the own backend, which leaves the 8-bit scanf formats out below C99). REMAINING: C23's *_WIDTH macros -- the type widths and PTRDIFF / SIZE / SIG_ATOMIC / WCHAR / WINT widths -- fixed facts the own backend already knows, so a cheap, risk-free back-port to C99. __STDC_VERSION_STDINT_H__ is left to the platform on purpose.",
     "blockers": "—",
     "est_min": "C99 / C23"
   },

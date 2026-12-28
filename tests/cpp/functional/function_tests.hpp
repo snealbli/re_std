@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           function_tests.hpp
+* re_std [functional]                                         function_tests.hpp
 *
 * re_std::function's suite in DTest's C face (modules/test/c/test_suite.h):
 * the sixteen cases of the smoke test it replaces, a test each, in one block.
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/functional/function_tests.hpp
+* path:      /tests/cpp/functional/function_tests.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.11.11
 *                                                            revised: 2026.12.21
@@ -29,13 +29,13 @@ TABLE OF CONTENTS
 #define DJINTERP_TESTS_RE_STD_CPP_FUNCTIONAL_FUNCTION_TESTS_HPP 1
 
 // djinterp
-#include "djinterp/cpp/djinterp.hpp"                    // framework root
-#include "djinterp/modules/test/c/test_suite.h"         // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>                    // framework root
+#include <djinterp/modules/test/c/test_suite.h>         // D_TEST_*
 // re_std
 #ifndef DTEST_SPEC_MODE
-    #include "re_std/cpp/functional/function.hpp"           // under test
-    #include "re_std/cpp/functional/reference_wrapper.hpp"  // ref's result
-    #include "re_std/cpp/functional/ref.hpp"                // re_std::ref
+    #include "../../../include/re_std/cpp/functional/function.hpp"           // under test
+    #include "../../../include/re_std/cpp/functional/reference_wrapper.hpp"  // ref's result
+    #include "../../../include/re_std/cpp/functional/ref.hpp"                // re_std::ref
 #endif  // !DTEST_SPEC_MODE
 
 

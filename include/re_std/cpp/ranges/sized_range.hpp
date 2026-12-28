@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              sized_range.hpp
+* re_std [ranges]                                                sized_range.hpp
 *
 * sized_range concept-trait header:
 *   Provides the C++20 sized_range concept as a SFINAE-detection
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/sized_range.hpp
+* path:      /include/re_std/cpp/ranges/sized_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

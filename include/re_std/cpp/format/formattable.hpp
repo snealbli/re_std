@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              formattable.hpp
+* re_std [format]                                                formattable.hpp
 *
 * Whether a type can be written, as a concept (C++20):
 *   formattable<Type, CharT> holds where re_std::formatter is there for Type and
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/format/formattable.hpp
+* path:      /include/re_std/cpp/format/formattable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

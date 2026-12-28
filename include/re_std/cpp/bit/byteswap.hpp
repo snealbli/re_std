@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 byteswap.hpp
+* re_std [bit]                                                      byteswap.hpp
 *
 * byteswap header:
 *   Reverses the order of the bytes in the object representation.
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/byteswap.hpp
+* path:      /include/re_std/cpp/bit/byteswap.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

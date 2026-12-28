@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           partition_copy.hpp
+* re_std [algorithm]                                          partition_copy.hpp
 *
 * partition_copy algorithm header:
 *   Copies each element of [_first, _last) into one of two output
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/partition_copy.hpp
+* path:      /include/re_std/cpp/algorithm/partition_copy.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

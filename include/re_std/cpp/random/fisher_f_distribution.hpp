@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    fisher_f_distribution.hpp
+* re_std [random]                                      fisher_f_distribution.hpp
 *
 * The class template fisher_f_distribution:
 *   R. A. Fisher's F: the ratio of two chi-squared numbers, each over its
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/fisher_f_distribution.hpp
+* path:      /include/re_std/cpp/random/fisher_f_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

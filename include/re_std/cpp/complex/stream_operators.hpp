@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         stream_operators.hpp
+* re_std [complex]                                          stream_operators.hpp
 *
 * Complex numbers and streams:
 *   operator<< writes (real,imag) and operator>> reads u, (u) or (u,v). The
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/stream_operators.hpp
+* path:      /include/re_std/cpp/complex/stream_operators.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

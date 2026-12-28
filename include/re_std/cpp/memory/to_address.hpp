@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               to_address.hpp
+* re_std [memory]                                                 to_address.hpp
 *
 * obtain the raw address represented by a (possibly fancy) pointer.
 *
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/to_address.hpp
+* path:      /include/re_std/cpp/memory/to_address.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            bitset_stream.hpp
+* re_std [bitset]                                              bitset_stream.hpp
 *
 * Bitsets and streams:
 *   operator<< writes a bitset as its to_string() is, and operator>> reads one.
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bitset/bitset_stream.hpp
+* path:      /include/re_std/cpp/bitset/bitset_stream.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

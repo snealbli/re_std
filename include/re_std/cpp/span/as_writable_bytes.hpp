@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        as_writable_bytes.hpp
+* re_std [span]                                            as_writable_bytes.hpp
 *
 * free function as_writable_bytes:
 *   Reinterprets a span over non-const elements as a writable span of
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++17 <--> C++26
-* path:      /inc/re_std/cpp/span/as_writable_bytes.hpp
+* path:      /include/re_std/cpp/span/as_writable_bytes.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

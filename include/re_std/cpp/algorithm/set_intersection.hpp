@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         set_intersection.hpp
+* re_std [algorithm]                                        set_intersection.hpp
 *
 * set_intersection algorithm header:
 *   Multiset intersection of two sorted ranges. For each value, the
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/set_intersection.hpp
+* path:      /include/re_std/cpp/algorithm/set_intersection.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

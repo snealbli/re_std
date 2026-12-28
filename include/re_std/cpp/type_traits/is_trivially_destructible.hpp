@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                is_trivially_destructible.hpp
+* re_std [type_traits]                             is_trivially_destructible.hpp
 *
 * is_trivially_destructible trait header:
 *   Yields true_type if Type is destructible AND its destructor is
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_trivially_destructible.hpp
+* path:      /include/re_std/cpp/type_traits/is_trivially_destructible.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

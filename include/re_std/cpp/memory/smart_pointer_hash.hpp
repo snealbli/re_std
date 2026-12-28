@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       smart_pointer_hash.hpp
+* re_std [memory]                                         smart_pointer_hash.hpp
 *
 * smart_pointer_hash support header:
 *   hash<shared_ptr<T>> and hash<unique_ptr<T, D>>, each defined once in its
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/smart_pointer_hash.hpp
+* path:      /include/re_std/cpp/memory/smart_pointer_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

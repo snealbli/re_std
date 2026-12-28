@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    range_adaptor_closure.hpp
+* re_std [ranges]                                      range_adaptor_closure.hpp
 *
 * range_adaptor_closure header:
 *   Provides the C++23 range-adaptor-closure CRTP base and the
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/range_adaptor_closure.hpp
+* path:      /include/re_std/cpp/ranges/range_adaptor_closure.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

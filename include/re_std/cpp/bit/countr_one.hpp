@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               countr_one.hpp
+* re_std [bit]                                                    countr_one.hpp
 *
 * countr_one header:
 *   Number of consecutive 1 bits starting from the least significant.
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/countr_one.hpp
+* path:      /include/re_std/cpp/bit/countr_one.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

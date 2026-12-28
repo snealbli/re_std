@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             forward_like.hpp
+* re_std [utility]                                              forward_like.hpp
 *
 * forwarding cast that follows another type's category:
 *   forward_like<T>(x) returns x with a value category and constness
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/forward_like.hpp
+* path:      /include/re_std/cpp/utility/forward_like.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

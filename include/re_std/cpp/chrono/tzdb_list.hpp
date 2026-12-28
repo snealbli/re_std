@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                tzdb_list.hpp
+* re_std [chrono]                                                  tzdb_list.hpp
 *
 * chrono::tzdb_list, and the functions that ask it:
 *   The database is read when it is first asked for. reload_tzdb looks whether
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/tzdb_list.hpp
+* path:      /include/re_std/cpp/chrono/tzdb_list.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

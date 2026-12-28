@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     cend.hpp
+* re_std [iterator]                                                     cend.hpp
 *
 * cend function header:
 * cend(c) — explicit const-iteration end. Pairs with cbegin(c).
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/cend.hpp
+* path:      /include/re_std/cpp/iterator/cend.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

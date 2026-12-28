@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           string_compare.hpp
+* re_std [string]                                             string_compare.hpp
 *
 * Strings compared:
 *   the operators ==, !=, <, <=, > and >= of two strings and of a string and a
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_compare.hpp
+* path:      /include/re_std/cpp/string/string_compare.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

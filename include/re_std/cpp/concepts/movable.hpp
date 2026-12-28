@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  movable.hpp
+* re_std [concepts]                                                  movable.hpp
 *
 * movable concept header:
 *   Type is an object type that can be moved and swapped.
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/movable.hpp
+* path:      /include/re_std/cpp/concepts/movable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

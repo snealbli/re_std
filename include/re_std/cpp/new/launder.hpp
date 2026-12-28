@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  launder.hpp
+* re_std [new]                                                       launder.hpp
 *
 * std::launder back-port:
 *   Per [ptr.launder], launder(p) is the standard's way of obtaining
@@ -54,7 +54,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/launder.hpp
+* path:      /include/re_std/cpp/new/launder.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

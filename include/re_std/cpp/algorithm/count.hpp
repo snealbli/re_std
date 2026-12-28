@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    count.hpp
+* re_std [algorithm]                                                   count.hpp
 *
 * count algorithm header:
 *   Returns the number of elements in [_first, _last) that compare equal
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/count.hpp
+* path:      /include/re_std/cpp/algorithm/count.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

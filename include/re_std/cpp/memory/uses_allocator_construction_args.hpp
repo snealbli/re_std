@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                         uses_allocator_construction_args.hpp
+* re_std [memory]                           uses_allocator_construction_args.hpp
 *
 * what an object is made of where it is to have an allocator:
 *   uses_allocator_construction_args<T>(allocator, args...) is the tuple of
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uses_allocator_construction_args.hpp
+* path:      /include/re_std/cpp/memory/uses_allocator_construction_args.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

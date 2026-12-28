@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #*******************************************************************************
-# djinterp [re_std]                                       gen_charconv_powers.py
+# re_std [scripts]                                        gen_charconv_powers.py
 #
 # Writes re_std's charconv/charconv_powers.hpp: the powers of ten that
 # <charconv>'s fast paths multiply by, each to 128 bits.
@@ -13,14 +13,14 @@
 #   An entry is written as four 32-bit halves, because C++98 has no 64-bit
 # literal.
 #
-#   usage:   python3 scripts/re_std/gen_charconv_powers.py [options]
+#   usage:   python3 scripts/gen_charconv_powers.py [options]
 #   options: --check    compare with the header and write nothing
 #            --tree DIR the tree (default: the one this script is in)
 #   exit:    0 when written, or when --check finds no difference; 1 when it
 #            finds one
 #
 #
-# path:      /scripts/re_std/gen_charconv_powers.py
+# path:      /scripts/gen_charconv_powers.py
 # link(s):   TBA
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 #                                                            revised: 2026.12.23
@@ -31,7 +31,7 @@ import sys
 
 TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
     __file__))))
-HEADER = 'inc/re_std/cpp/charconv/charconv_powers.hpp'
+HEADER = 'include/re_std/cpp/charconv/charconv_powers.hpp'
 LEAST = -342
 MOST = 324
 BITS = 128
@@ -46,7 +46,7 @@ TOP = '''\
 * cut and not rounded, so the true value is never below it and less than one
 * unit above; from n = 0 to 55 it is exact.
 *
-*   WRITTEN BY scripts/re_std/gen_charconv_powers.py. Change that, not this.
+*   WRITTEN BY scripts/gen_charconv_powers.py. Change that, not this.
 *
 * HOW TO USE
 * ----------
@@ -62,7 +62,7 @@ TOP = '''\
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/charconv_powers.hpp
+* path:      /include/re_std/cpp/charconv/charconv_powers.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

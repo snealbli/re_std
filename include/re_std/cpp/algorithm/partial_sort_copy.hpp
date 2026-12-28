@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        partial_sort_copy.hpp
+* re_std [algorithm]                                       partial_sort_copy.hpp
 *
 * partial_sort_copy algorithm header:
 *   Copies the smallest min(N, M) elements of [_first, _last) into
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/partial_sort_copy.hpp
+* path:      /include/re_std/cpp/algorithm/partial_sort_copy.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

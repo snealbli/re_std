@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             forward_list.hpp
+* re_std [forward_list]                                         forward_list.hpp
 *
 * Elements in a row that stay where they are, and that know only the next one:
 *   re_std::forward_list<Type, Allocator> keeps each element in a room of its
@@ -58,7 +58,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/forward_list/forward_list.hpp
+* path:      /include/re_std/cpp/forward_list/forward_list.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

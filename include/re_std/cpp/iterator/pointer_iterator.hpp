@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         pointer_iterator.hpp
+* re_std [iterator]                                         pointer_iterator.hpp
 *
 * An iterator that holds a pointer:
 *   internal::pointer_iterator<Pointer, Container> walks the elements of a
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/pointer_iterator.hpp
+* path:      /include/re_std/cpp/iterator/pointer_iterator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

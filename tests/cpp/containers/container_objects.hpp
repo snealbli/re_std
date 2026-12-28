@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        container_objects.hpp
+* re_std [containers]                                      container_objects.hpp
 *
 *   What the suites of re_std's containers put into them: objects that are
 * counted and that may throw, allocators that know what they gave and that may
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/containers/container_objects.hpp
+* path:      /tests/cpp/containers/container_objects.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -38,12 +38,12 @@ TABLE OF CONTENTS
 #include <new>       // placement new
 #include <string>    // std::string
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
+#include <djinterp/cpp/djinterp.hpp>  // framework root
 // re_std
-#include "../../../../inc/re_std/config.hpp"  // RE_STD_* configuration
-#include "../../../../inc/re_std/cpp/memory/allocator.hpp"  // allocator
-#include "../../../../inc/re_std/cpp/type_traits/false_type.hpp"  // the type
-#include "../../../../inc/re_std/cpp/type_traits/integral_constant.hpp"  // it
+#include "../../../include/re_std/config.hpp"  // RE_STD_* configuration
+#include "../../../include/re_std/cpp/memory/allocator.hpp"  // allocator
+#include "../../../include/re_std/cpp/type_traits/false_type.hpp"  // the type
+#include "../../../include/re_std/cpp/type_traits/integral_constant.hpp"  // it
 
 
 NS_DJINTERP

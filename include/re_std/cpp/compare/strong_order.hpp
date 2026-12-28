@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             strong_order.hpp
+* re_std [compare]                                              strong_order.hpp
 *
 * strong_order customisation point object header:
 *   Per [cmp.alg]: a niebloid that produces a strong_ordering result
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/compare/strong_order.hpp
+* path:      /include/re_std/cpp/compare/strong_order.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

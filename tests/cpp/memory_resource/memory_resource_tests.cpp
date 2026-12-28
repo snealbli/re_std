@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    memory_resource_tests.cpp
+* re_std [memory_resource]                             memory_resource_tests.cpp
 *
 *   re_std's <memory_resource>: what a resource is asked for and gives back; the
 * resource that asks operator new, at every alignment, the one that has none
@@ -11,7 +11,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/memory_resource/memory_resource_tests.cpp
+* path:      /tests/cpp/memory_resource/memory_resource_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
@@ -21,26 +21,26 @@
 #include <cstring>  // std::memset
 #include <new>      // std::bad_alloc
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/deque/deque"                // deque
-#include "../../../../inc/re_std/cpp/forward_list/forward_list"  // forward_list
-#include "../../../../inc/re_std/cpp/list/list"                  // list
-#include "../../../../inc/re_std/cpp/map/map"                    // map
-#include "../../../../inc/re_std/cpp/memory_resource/memory_resource"  // the module
-#include "../../../../inc/re_std/cpp/set/set"                    // set
-#include "../../../../inc/re_std/cpp/string/string"              // string
-#include "../../../../inc/re_std/cpp/vector/vector"              // vector
+#include "../../../include/re_std/cpp/deque/deque"                // deque
+#include "../../../include/re_std/cpp/forward_list/forward_list"  // forward_list
+#include "../../../include/re_std/cpp/list/list"                  // list
+#include "../../../include/re_std/cpp/map/map"                    // map
+#include "../../../include/re_std/cpp/memory_resource/memory_resource"  // the module
+#include "../../../include/re_std/cpp/set/set"                    // set
+#include "../../../include/re_std/cpp/string/string"              // string
+#include "../../../include/re_std/cpp/vector/vector"              // vector
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std
     #include <thread>       // std::thread
     #include <type_traits>  // std::is_same, std::is_copy_constructible
     // re_std
-    #include "../../../../inc/re_std/cpp/memory/memory.hpp"    // make_shared
-    #include "../../../../inc/re_std/cpp/tuple/tuple"          // tuple
-    #include "../../../../inc/re_std/cpp/utility/utility.hpp"  // pair
+    #include "../../../include/re_std/cpp/memory/memory.hpp"    // make_shared
+    #include "../../../include/re_std/cpp/tuple/tuple"          // tuple
+    #include "../../../include/re_std/cpp/utility/utility.hpp"  // pair
 #endif
 
 

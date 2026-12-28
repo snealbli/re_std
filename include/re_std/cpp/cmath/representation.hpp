@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           representation.hpp
+* re_std [cmath]                                              representation.hpp
 *
 * the functions that take a number apart and put it together:
 *   frexp, ilogb, ldexp, logb, modf, scalbln and scalbn. C counts them among the
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/representation.hpp
+* path:      /include/re_std/cpp/cmath/representation.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

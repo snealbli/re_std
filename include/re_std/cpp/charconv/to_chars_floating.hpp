@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        to_chars_floating.hpp
+* re_std [charconv]                                        to_chars_floating.hpp
 *
 * to_chars of a floating-point value:
 *   With no precision, the fewest characters that from_chars reads back as the
@@ -52,7 +52,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/to_chars_floating.hpp
+* path:      /include/re_std/cpp/charconv/to_chars_floating.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

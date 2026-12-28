@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               replace_if.hpp
+* re_std [algorithm]                                              replace_if.hpp
 *
 * replace_if algorithm header:
 *   Walks [_first, _last) and replaces every element for which _pred
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/replace_if.hpp
+* path:      /include/re_std/cpp/algorithm/replace_if.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

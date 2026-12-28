@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 pop_heap.hpp
+* re_std [algorithm]                                                pop_heap.hpp
 *
 * pop_heap algorithm header:
 *   Swaps the root (*_first) with the last element (*(_last - 1)) of
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/pop_heap.hpp
+* path:      /include/re_std/cpp/algorithm/pop_heap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

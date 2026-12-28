@@ -1,9 +1,9 @@
 /*******************************************************************************
-* djinterp [re_std]                                                        cmath
+* re_std [cmath]                                                           cmath
 *
 * cmath umbrella header:
-*   Aggregates the headers under /inc/re_std/cpp/cmath/. Mirrors the standard
-* <cmath> and adds no symbols of its own.
+*   Aggregates the headers under /include/re_std/cpp/cmath/. Mirrors the
+* standard <cmath> and adds no symbols of its own.
 *
 *   TWO HALVES TO A FUNCTION. At run time it is the C library's, usually one
 * instruction. In a constant expression, where no library can be called, it is
@@ -57,7 +57,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/cmath
+* path:      /include/re_std/cpp/cmath/cmath
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

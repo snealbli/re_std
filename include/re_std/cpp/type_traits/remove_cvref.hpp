@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             remove_cvref.hpp
+* re_std [type_traits]                                          remove_cvref.hpp
 *
 * remove_cvref trait header:
 *   Strips top-level reference, then top-level const and volatile.
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/remove_cvref.hpp
+* path:      /include/re_std/cpp/type_traits/remove_cvref.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

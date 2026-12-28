@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             random_tests.cpp
+* re_std [random]                                               random_tests.cpp
 *
 * Tests of re_std's <random>.
 *
@@ -18,7 +18,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/random/random_tests.cpp
+* path:      /tests/unintegrated/cpp/random/random_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23
@@ -40,8 +40,8 @@
 #define interface struct
 
 // re_std
-#include "../../../../../inc/re_std/cpp/cmath/cmath"    // fabs, sqrt
-#include "../../../../../inc/re_std/cpp/random/random"  // tested here
+#include "../../../../include/re_std/cpp/cmath/cmath"    // fabs, sqrt
+#include "../../../../include/re_std/cpp/random/random"  // tested here
 
 #undef near
 #undef far

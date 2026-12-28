@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            string_stream.hpp
+* re_std [string]                                              string_stream.hpp
 *
 * Strings and streams:
 *   operator<< writes a string, operator>> reads a word, and getline a line. The
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_stream.hpp
+* path:      /include/re_std/cpp/string/string_stream.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

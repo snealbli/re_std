@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             chars_format.hpp
+* re_std [charconv]                                             chars_format.hpp
 *
 * The enumeration chars_format:
 *   Which notation a floating-point number is written in or read from. general
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/chars_format.hpp
+* path:      /include/re_std/cpp/charconv/chars_format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

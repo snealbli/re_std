@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                        print
+* re_std [print]                                                           print
 *
 * print umbrella header:
 *   Every facility of re_std's <print>: print and println, to stdout and to a
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/print/print
+* path:      /include/re_std/cpp/print/print
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

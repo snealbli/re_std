@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     next.hpp
+* re_std [iterator]                                                     next.hpp
 *
 * next function header:
 * next(_it, _n=1) returns a copy of _it advanced by _n positions.
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/next.hpp
+* path:      /include/re_std/cpp/iterator/next.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                zone_rule.hpp
+* re_std [chrono]                                                  zone_rule.hpp
 *
 * The rule that a time zone follows from now on:
 *   A zone file has the changes of the past one by one, and at its end a line
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zone_rule.hpp
+* path:      /include/re_std/cpp/chrono/zone_rule.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

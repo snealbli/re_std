@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 pair_get.hpp
+* re_std [tuple]                                                    pair_get.hpp
 *
 * pair get<> overloads:
 *   Index-based and type-based element access for re_std::pair, mirroring
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/pair_get.hpp
+* path:      /include/re_std/cpp/tuple/pair_get.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.26

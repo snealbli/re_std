@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               local_info.hpp
+* re_std [chrono]                                                 local_info.hpp
 *
 * chrono::local_info, what a time on a wall is in a time zone:
 *   A time between 02:00 and 03:00 may be there once, not at all, or twice, as
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/local_info.hpp
+* path:      /include/re_std/cpp/chrono/local_info.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

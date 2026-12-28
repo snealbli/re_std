@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            variant_visit.hpp
+* re_std [variant]                                             variant_visit.hpp
 *
 * variant_visit support header:
 *   visit<R>(vis, v...) and MULTI-VARIANT visit(vis, v1, v2, ...).
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_visit.hpp
+* path:      /include/re_std/cpp/variant/variant_visit.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

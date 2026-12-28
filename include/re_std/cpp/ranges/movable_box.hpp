@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              movable_box.hpp
+* re_std [ranges]                                                movable_box.hpp
 *
 * movable_box header:
 *   Provides the C++20/23 exposition-only "movable-box" utility.
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/movable_box.hpp
+* path:      /include/re_std/cpp/ranges/movable_box.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

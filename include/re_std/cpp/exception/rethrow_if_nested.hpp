@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        rethrow_if_nested.hpp
+* re_std [exception]                                       rethrow_if_nested.hpp
 *
 * rethrow_if_nested:
 *   if the argument's dynamic type has an accessible, unambiguous
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/exception/rethrow_if_nested.hpp
+* path:      /include/re_std/cpp/exception/rethrow_if_nested.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

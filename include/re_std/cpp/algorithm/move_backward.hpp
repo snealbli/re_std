@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            move_backward.hpp
+* re_std [algorithm]                                           move_backward.hpp
 *
 * move_backward algorithm header:
 *   Moves elements from [_first, _last) into the range ending at
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/move_backward.hpp
+* path:      /include/re_std/cpp/algorithm/move_backward.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

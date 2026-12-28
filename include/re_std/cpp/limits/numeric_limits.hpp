@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           numeric_limits.hpp
+* re_std [limits]                                             numeric_limits.hpp
 *
 * the numeric_limits<T> trait for every fundamental arithmetic type:
 *   a self-contained numeric_limits with per-type specialisations for bool, the
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/limits/numeric_limits.hpp
+* path:      /include/re_std/cpp/limits/numeric_limits.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.22

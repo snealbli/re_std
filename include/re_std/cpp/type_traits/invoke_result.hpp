@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            invoke_result.hpp
+* re_std [type_traits]                                         invoke_result.hpp
 *
 * invoke_result trait + INVOKE dispatcher machinery:
 *   Yields `type` as the return type of INVOKE(F, Args...) when the call is
@@ -83,7 +83,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/invoke_result.hpp
+* path:      /include/re_std/cpp/type_traits/invoke_result.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.15

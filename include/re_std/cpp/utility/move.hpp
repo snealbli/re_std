@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     move.hpp
+* re_std [utility]                                                      move.hpp
 *
 * rvalue cast utility:
 *   Provides re_std::move, the canonical cast-to-rvalue-reference used
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/move.hpp
+* path:      /include/re_std/cpp/utility/move.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.04.30
 *                                                            revised: 2026.12.21

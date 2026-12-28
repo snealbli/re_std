@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               format_fwd.hpp
+* re_std [format]                                                 format_fwd.hpp
 *
 * What the headers of <format> know of each other:
 *   the declarations of formatter, of the arguments and of the contexts, for the
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_fwd.hpp
+* path:      /include/re_std/cpp/format/format_fwd.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                drop_view.hpp
+* re_std [ranges]                                                  drop_view.hpp
 *
 * drop_view header:
 *   Provides the C++20 suffix adaptor. drop_view<V> skips the first N
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/drop_view.hpp
+* path:      /include/re_std/cpp/ranges/drop_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

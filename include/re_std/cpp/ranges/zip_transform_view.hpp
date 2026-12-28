@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       zip_transform_view.hpp
+* re_std [ranges]                                         zip_transform_view.hpp
 *
 * zip_transform_view view header:
 *   zip_transform_view - walks N ranges in lockstep and yields f(a, b, ...)
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/zip_transform_view.hpp
+* path:      /include/re_std/cpp/ranges/zip_transform_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 chi_squared_distribution.hpp
+* re_std [random]                                   chi_squared_distribution.hpp
 *
 * The class template chi_squared_distribution:
 *   The sum of the squares of n standard normal numbers, and what that becomes
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/chi_squared_distribution.hpp
+* path:      /include/re_std/cpp/random/chi_squared_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

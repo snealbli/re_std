@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    begin.hpp
+* re_std [initializer_list]                                            begin.hpp
 *
 * non-member begin for initializer_list:
 *   returns a pointer to the first element of an initializer_list. std
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/initializer_list/begin.hpp
+* path:      /include/re_std/cpp/initializer_list/begin.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         partial_ordering.hpp
+* re_std [compare]                                          partial_ordering.hpp
 *
 * partial_ordering class header:
 *   The weakest of the three C++20 comparison categories. Represents
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/compare/partial_ordering.hpp
+* path:      /include/re_std/cpp/compare/partial_ordering.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.22

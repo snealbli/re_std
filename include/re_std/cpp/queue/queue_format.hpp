@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             queue_format.hpp
+* re_std [queue]                                                queue_format.hpp
 *
 * The formatters of a queue and of a priority queue:
 *   the elements of a queue from the front to the back, and those of a priority
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/queue/queue_format.hpp
+* path:      /include/re_std/cpp/queue/queue_format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

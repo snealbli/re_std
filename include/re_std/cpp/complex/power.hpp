@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    power.hpp
+* re_std [complex]                                                     power.hpp
 *
 * The power and the square root:
 *   pow(z, w) and sqrt(z), a complex number to a complex or a real power, or a
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/power.hpp
+* path:      /include/re_std/cpp/complex/power.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

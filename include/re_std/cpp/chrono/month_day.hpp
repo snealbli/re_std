@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                month_day.hpp
+* re_std [chrono]                                                  month_day.hpp
 *
 * chrono::month_day, a day of a month, of no year:
 *   December/25. It is ok() when some year has it, so that February/29 is.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/month_day.hpp
+* path:      /include/re_std/cpp/chrono/month_day.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

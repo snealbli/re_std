@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               chunk_view.hpp
+* re_std [ranges]                                                 chunk_view.hpp
 *
 * chunk_view header:
 *   Provides the C++23 chunk adaptor. chunk_view<V> partitions an
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/chunk_view.hpp
+* path:      /include/re_std/cpp/ranges/chunk_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

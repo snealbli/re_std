@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             vector_erase.hpp
+* re_std [vector]                                               vector_erase.hpp
 *
 * erase and erase_if of a vector:
 *   every element that is equal to a value, or that a test is true of, goes, and
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_erase.hpp
+* path:      /include/re_std/cpp/vector/vector_erase.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

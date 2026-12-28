@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               year_month.hpp
+* re_std [chrono]                                                 year_month.hpp
 *
 * chrono::year_month, a month of a year:
 *   2026y/December. It goes on by months, from December into the next year, and
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/year_month.hpp
+* path:      /include/re_std/cpp/chrono/year_month.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

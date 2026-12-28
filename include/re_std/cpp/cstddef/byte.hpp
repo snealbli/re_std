@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     byte.hpp
+* re_std [cstddef]                                                      byte.hpp
 *
 * the byte type:
 *   A distinct type for raw storage. It is neither a character type nor an
@@ -66,7 +66,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstddef/byte.hpp
+* path:      /include/re_std/cpp/cstddef/byte.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.15

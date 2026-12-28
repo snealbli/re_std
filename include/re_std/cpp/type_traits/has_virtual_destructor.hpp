@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   has_virtual_destructor.hpp
+* re_std [type_traits]                                has_virtual_destructor.hpp
 *
 * has_virtual_destructor trait header:
 *   has_virtual_destructor<T>::value is true iff T has a virtual
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/has_virtual_destructor.hpp
+* path:      /include/re_std/cpp/type_traits/has_virtual_destructor.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

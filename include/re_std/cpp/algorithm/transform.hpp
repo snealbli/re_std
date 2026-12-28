@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                transform.hpp
+* re_std [algorithm]                                               transform.hpp
 *
 * transform algorithm header:
 *   Applies an operation to one or two ranges and writes the results
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/transform.hpp
+* path:      /include/re_std/cpp/algorithm/transform.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

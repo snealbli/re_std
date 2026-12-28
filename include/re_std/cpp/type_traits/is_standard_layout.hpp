@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       is_standard_layout.hpp
+* re_std [type_traits]                                    is_standard_layout.hpp
 *
 * is_standard_layout trait header:
 *   is_standard_layout<T>::value is true iff T has a layout a C compiler
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_standard_layout.hpp
+* path:      /include/re_std/cpp/type_traits/is_standard_layout.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      cauchy_distribution.hpp
+* re_std [random]                                        cauchy_distribution.hpp
 *
 * The class template cauchy_distribution:
 *   Where a ray at an angle picked evenly meets a line: numbers about a, b wide,
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/cauchy_distribution.hpp
+* path:      /include/re_std/cpp/random/cauchy_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

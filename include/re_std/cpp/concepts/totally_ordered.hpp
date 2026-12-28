@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          totally_ordered.hpp
+* re_std [concepts]                                          totally_ordered.hpp
 *
 * totally_ordered concept header:
 *   Type is equality-comparable and totally ordered by <, >, <=, >=.
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/totally_ordered.hpp
+* path:      /include/re_std/cpp/concepts/totally_ordered.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              error_gamma.hpp
+* re_std [cmath]                                                 error_gamma.hpp
 *
 * the error and gamma functions:
 *   erf, erfc, lgamma and tgamma.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/error_gamma.hpp
+* path:      /include/re_std/cpp/cmath/error_gamma.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

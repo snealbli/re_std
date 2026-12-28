@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        range_reference_t.hpp
+* re_std [ranges]                                          range_reference_t.hpp
 *
 * range_reference_t alias template header:
 *   Yields the reference type of a range — the type of *it for an
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/range_reference_t.hpp
+* path:      /include/re_std/cpp/ranges/range_reference_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.25

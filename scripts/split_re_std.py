@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-split_re_std.py -- split inc/re_std/ into inc/re_std/c/ and inc/re_std/cpp/.
+split_re_std.py -- split include/re_std/ into include/re_std/c/ and include/re_std/cpp/.
 
 A file's language decides its tree: .h and .c go to c/, everything else
 (.hpp, .cpp, the extensionless umbrellas) to cpp/. config.h and config.hpp
@@ -11,7 +11,7 @@ stay at re_std's root. Then every spelling of a moved path is updated:
      inc/) and rewritten only if the file it names moved, or if the file
      doing the including moved. A relative include stays relative and one
      written from inc/ stays written from inc/. Text that merely looks like
-     a re_std path (tests/re_std/cpp/any/..., src/re_std/c/cstdint/...) is never
+     a re_std path (tests/cpp/any/..., src/c/cstdint/...) is never
      touched, because it does not resolve to a moved file.
   2. Templates (*.in) resolve relative to the file they generate, not to
      themselves, so their includes are rewritten by suffix: the part from
@@ -100,7 +100,7 @@ def plan_moves(root):
             continue
         if os.path.isfile(p):
             if name not in ROOT_KEEP:
-                print(f"  note: root file left where it is: inc/re_std/{name}")
+                print(f"  note: root file left where it is: include/re_std/{name}")
             continue
         for dp, dn, fn in os.walk(p):
             dn.sort()
@@ -322,7 +322,7 @@ def run(root, apply, use_git):
     rs = os.path.join(inc_root, "re_std")
     moves = plan_moves(root)
     if not moves:
-        print("inc/re_std is already split: nothing to do.")
+        print("include/re_std is already split: nothing to do.")
         return 0
     moved_to = dict(moves)
     stats = Counter()

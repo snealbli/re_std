@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               zoned_time.hpp
+* re_std [chrono]                                                 zoned_time.hpp
 *
 * chrono::zoned_time, a time in a time zone:
 *   A time of UTC, and a pointer to the zone that it is to be read in:
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zoned_time.hpp
+* path:      /include/re_std/cpp/chrono/zoned_time.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

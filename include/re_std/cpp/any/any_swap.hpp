@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 any_swap.hpp
+* re_std [any]                                                      any_swap.hpp
 *
 * any swap specialization header:
 *   Provides a non-member swap overload for re_std::any. This is the
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/any/any_swap.hpp
+* path:      /include/re_std/cpp/any/any_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.10
 *                                                            revised: 2026.12.21

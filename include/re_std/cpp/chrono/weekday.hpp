@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  weekday.hpp
+* re_std [chrono]                                                    weekday.hpp
 *
 * chrono::weekday, and which one of a month:
 *   weekday is a day of the week. Friday[2] is a weekday_indexed, the second
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/weekday.hpp
+* path:      /include/re_std/cpp/chrono/weekday.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

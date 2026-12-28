@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            exception_ptr.hpp
+* re_std [exception]                                           exception_ptr.hpp
 *
 * the exception_ptr facility:
 *   exception_ptr (an opaque, shared-ownership handle to a captured
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/exception/exception_ptr.hpp
+* path:      /include/re_std/cpp/exception/exception_ptr.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

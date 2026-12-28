@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          test_std_compat.cpp
+* re_std [any]                                               test_std_compat.cpp
 *
 * re_std::any vs std::any compatibility tests:
 *   For every operation, verify that re_std::any and std::any behave
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/any/test_std_compat.cpp
+* path:      /tests/cpp/any/test_std_compat.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.22
 *                                                            revised: 2026.12.21

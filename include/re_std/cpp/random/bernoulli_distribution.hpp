@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   bernoulli_distribution.hpp
+* re_std [random]                                     bernoulli_distribution.hpp
 *
 * The class bernoulli_distribution:
 *   true with probability p, else false: a coin, fair or not. p is met to 2^-53;
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/bernoulli_distribution.hpp
+* path:      /include/re_std/cpp/random/bernoulli_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

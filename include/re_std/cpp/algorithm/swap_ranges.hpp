@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              swap_ranges.hpp
+* re_std [algorithm]                                             swap_ranges.hpp
 *
 * swap_ranges algorithm header:
 *   Exchanges elements in [_first1, _last1) with the parallel range
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/swap_ranges.hpp
+* path:      /include/re_std/cpp/algorithm/swap_ranges.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             multiply_add.hpp
+* re_std [cmath]                                                multiply_add.hpp
 *
 * fma, multiplication and addition with one rounding:
 *   fma(x, y, z) IS x * y + z ROUNDED ONCE, as if the product were held in full.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/multiply_add.hpp
+* path:      /include/re_std/cpp/cmath/multiply_add.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

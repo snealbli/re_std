@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                exception.hpp
+* re_std [exception]                                               exception.hpp
 *
 * the exception base class:
 *   re_std::exception is the root of the standard exception hierarchy.
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/exception/exception.hpp
+* path:      /include/re_std/cpp/exception/exception.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               iterator_t.hpp
+* re_std [ranges]                                                 iterator_t.hpp
 *
 * iterator_t alias template header:
 *   Yields the iterator type of a range: the return type of begin()
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/iterator_t.hpp
+* path:      /include/re_std/cpp/ranges/iterator_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

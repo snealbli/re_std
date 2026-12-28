@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   mem_fn.hpp
+* re_std [functional]                                                 mem_fn.hpp
 *
 * mem_fn class header:
 * function: wraps a pointer-to-member into a uniform callable object.
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/mem_fn.hpp
+* path:      /include/re_std/cpp/functional/mem_fn.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

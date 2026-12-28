@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               local_time.hpp
+* re_std [chrono]                                                 local_time.hpp
 *
 * chrono::local_time, a time of a clock on a wall:
 *   A local_time is a time that no zone goes with: so many seconds since
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/local_time.hpp
+* path:      /include/re_std/cpp/chrono/local_time.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

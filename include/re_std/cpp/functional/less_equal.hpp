@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               less_equal.hpp
+* re_std [functional]                                             less_equal.hpp
 *
 * less_equal class header:
 * function object: less-or-equal test (<=).
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/less_equal.hpp
+* path:      /include/re_std/cpp/functional/less_equal.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

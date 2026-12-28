@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     pair.hpp
+* re_std [utility]                                                      pair.hpp
 *
 * heterogeneous two-value aggregate:
 *   Provides re_std::pair<T1, T2>, the canonical heterogeneous pair: two public
@@ -53,7 +53,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/utility/pair.hpp
+* path:      /include/re_std/cpp/utility/pair.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.04.30
 *                                                            revised: 2026.12.26

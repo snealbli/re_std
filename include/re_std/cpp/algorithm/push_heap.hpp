@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                push_heap.hpp
+* re_std [algorithm]                                               push_heap.hpp
 *
 * push_heap algorithm header:
 *   Treats [_first, _last - 1) as a max-heap and inserts *(_last - 1)
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/push_heap.hpp
+* path:      /include/re_std/cpp/algorithm/push_heap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

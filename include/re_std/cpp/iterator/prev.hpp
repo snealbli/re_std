@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     prev.hpp
+* re_std [iterator]                                                     prev.hpp
 *
 * prev function header:
 * prev(_it, _n=1) returns a copy of _it stepped backward by _n
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/prev.hpp
+* path:      /include/re_std/cpp/iterator/prev.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

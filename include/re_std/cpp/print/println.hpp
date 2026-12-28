@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  println.hpp
+* re_std [print]                                                     println.hpp
 *
 * A line made of values, printed:
 *   println("{} is {:.2f}", name, value) writes what print would, and ends the
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/print/println.hpp
+* path:      /include/re_std/cpp/print/println.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

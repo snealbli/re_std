@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           is_placeholder.hpp
+* re_std [functional]                                         is_placeholder.hpp
 *
 * is_placeholder trait header:
 * trait: detects bind placeholder types.
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/is_placeholder.hpp
+* path:      /include/re_std/cpp/functional/is_placeholder.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

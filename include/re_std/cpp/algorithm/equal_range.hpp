@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              equal_range.hpp
+* re_std [algorithm]                                             equal_range.hpp
 *
 * equal_range algorithm header:
 *   Returns a pair (lower_bound, upper_bound) bounding the subrange of
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/equal_range.hpp
+* path:      /include/re_std/cpp/algorithm/equal_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

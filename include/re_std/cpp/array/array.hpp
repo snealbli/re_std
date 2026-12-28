@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    array.hpp
+* re_std [array]                                                       array.hpp
 *
 * array class header:
 *   Fixed-size, contiguous, aggregate sequence container — re_std's
@@ -69,7 +69,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/array/array.hpp
+* path:      /include/re_std/cpp/array/array.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.26

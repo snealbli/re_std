@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            elements_view.hpp
+* re_std [ranges]                                              elements_view.hpp
 *
 * elements_view view header:
 *   elements_view<V, N> - projects each tuple-like element onto its N'th
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/elements_view.hpp
+* path:      /include/re_std/cpp/ranges/elements_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.22

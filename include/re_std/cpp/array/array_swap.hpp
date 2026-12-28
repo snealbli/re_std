@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               array_swap.hpp
+* re_std [array]                                                  array_swap.hpp
 *
 * array swap specialization header:
 *   Provides a non-member swap overload for re_std::array. ADL-friendly;
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/array/array_swap.hpp
+* path:      /include/re_std/cpp/array/array_swap.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.22

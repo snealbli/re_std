@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                tai_clock.hpp
+* re_std [chrono]                                                  tai_clock.hpp
 *
 * chrono::tai_clock, the time that atomic clocks count:
 *   The seconds since 1958-01-01 00:00:00 TAI. No second is ever put in or left
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/tai_clock.hpp
+* path:      /include/re_std/cpp/chrono/tai_clock.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

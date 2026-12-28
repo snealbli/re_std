@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      abs.hpp
+* re_std [chrono]                                                        abs.hpp
 *
 * chrono::abs for durations:
 *   The magnitude of a duration, as a duration of the same type.
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/abs.hpp
+* path:      /include/re_std/cpp/chrono/abs.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

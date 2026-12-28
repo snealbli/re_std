@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          common_iterator.hpp
+* re_std [iterator]                                          common_iterator.hpp
 *
 * common_iterator class header:
 *   common_iterator - erases an iterator/sentinel pair into a single type.
@@ -52,7 +52,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/common_iterator.hpp
+* path:      /include/re_std/cpp/iterator/common_iterator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

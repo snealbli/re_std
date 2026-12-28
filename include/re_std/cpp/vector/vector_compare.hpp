@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           vector_compare.hpp
+* re_std [vector]                                             vector_compare.hpp
 *
 * The comparisons of vectors:
 *   two are equal when they have as many elements, each equal to its fellow, and
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_compare.hpp
+* path:      /include/re_std/cpp/vector/vector_compare.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

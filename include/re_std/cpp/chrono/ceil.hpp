@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     ceil.hpp
+* re_std [chrono]                                                       ceil.hpp
 *
 * chrono::ceil for durations and time_points:
 *   Converts to a coarser precision, always rounding TOWARD POSITIVE
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/ceil.hpp
+* path:      /include/re_std/cpp/chrono/ceil.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

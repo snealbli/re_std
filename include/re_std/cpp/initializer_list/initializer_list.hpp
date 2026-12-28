@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         initializer_list.hpp
+* re_std [initializer_list]                                 initializer_list.hpp
 *
 * the initializer_list class template (compiler-magic re-export):
 *   std::initializer_list is the only type a brace-init-list ( { ... } )
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/initializer_list/initializer_list.hpp
+* path:      /include/re_std/cpp/initializer_list/initializer_list.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

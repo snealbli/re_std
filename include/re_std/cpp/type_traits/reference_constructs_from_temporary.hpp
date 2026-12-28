@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                      reference_constructs_from_temporary.hpp
+* re_std [type_traits]                   reference_constructs_from_temporary.hpp
 *
 * reference_constructs_from_temporary trait header:
 *   dangling-reference detection (direct-initialization form):
@@ -78,7 +78,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/reference_constructs_from_temporary.hpp
+* path:      /include/re_std/cpp/type_traits/reference_constructs_from_temporary.hpp
 *                                    reference_constructs_from_temporary.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13

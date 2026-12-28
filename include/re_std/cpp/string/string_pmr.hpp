@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               string_pmr.hpp
+* re_std [string]                                                 string_pmr.hpp
 *
 * strings that ask a memory_resource:
 *   pmr::basic_string<CharT, Traits> is basic_string<CharT, Traits> with a
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_pmr.hpp
+* path:      /include/re_std/cpp/string/string_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

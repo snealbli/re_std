@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     tuple_uses_allocator.hpp
+* re_std [tuple]                                        tuple_uses_allocator.hpp
 *
 * tuple_uses_allocator support header:
 *   uses_allocator<tuple<Ts...>, Alloc> specialisation.
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_uses_allocator.hpp
+* path:      /include/re_std/cpp/tuple/tuple_uses_allocator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     basic_const_iterator.hpp
+* re_std [iterator]                                     basic_const_iterator.hpp
 *
 * basic_const_iterator header:
 *   Provides the C++23 re_std::basic_const_iterator<I> class. Wraps
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/basic_const_iterator.hpp
+* path:      /include/re_std/cpp/iterator/basic_const_iterator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

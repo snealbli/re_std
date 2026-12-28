@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            copy_backward.hpp
+* re_std [algorithm]                                           copy_backward.hpp
 *
 * copy_backward algorithm header:
 *   Copies elements from [_first, _last) into the range ending at
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/copy_backward.hpp
+* path:      /include/re_std/cpp/algorithm/copy_backward.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

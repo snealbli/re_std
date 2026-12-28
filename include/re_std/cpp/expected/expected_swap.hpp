@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            expected_swap.hpp
+* re_std [expected]                                            expected_swap.hpp
 *
 * expected swap specialization header:
 *   Provides non-member swap overloads for re_std::expected and
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/expected_swap.hpp
+* path:      /include/re_std/cpp/expected/expected_swap.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

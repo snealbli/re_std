@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   time_point_common_type.hpp
+* re_std [chrono]                                     time_point_common_type.hpp
 *
 * the common_type specialisation for two time_points:
 *   Two points on the SAME clock with different duration precisions have
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_point_common_type.hpp
+* path:      /include/re_std/cpp/chrono/time_point_common_type.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

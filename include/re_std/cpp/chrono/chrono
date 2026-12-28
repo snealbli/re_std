@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       chrono
+* re_std [chrono]                                                         chrono
 *
 * <chrono> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/chrono/.
+*   Aggregates the granular headers under /include/re_std/cpp/chrono/.
 * Mirrors the standard <chrono> convenience header and adds no symbols of
 * its own.
 *
@@ -64,7 +64,7 @@
 * source, where implementations otherwise differ.
 *
 *
-* path:      /inc/re_std/cpp/chrono/chrono
+* path:      /include/re_std/cpp/chrono/chrono
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.24

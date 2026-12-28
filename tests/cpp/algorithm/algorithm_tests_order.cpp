@@ -1,12 +1,12 @@
 /*******************************************************************************
-* djinterp [re_std]                                    algorithm_tests_order.cpp
+* re_std [algorithm]                                   algorithm_tests_order.cpp
 *
 * re_std's algorithms, block "order": what sorts, what keeps a heap, what merges
 * two sorted ranges, and what gives the least and the greatest.
 *
 *
 * requires:  C++98 <--> C++23
-* path:      /tests/re_std/cpp/algorithm/algorithm_tests_order.cpp
+* path:      /tests/cpp/algorithm/algorithm_tests_order.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -17,31 +17,31 @@
 #include <algorithm>  // what each is compared with
 #include <complex>    // std::complex, a std type with no swap of its own
 // re_std
-#include "../../../../inc/re_std/cpp/algorithm/includes.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/inplace_merge.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/is_heap.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/is_heap_until.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/lexicographical_compare.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/make_heap.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/max.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/max_element.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/merge.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/min.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/min_element.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/minmax.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/minmax_element.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/nth_element.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/partial_sort.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/partial_sort_copy.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/pop_heap.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/push_heap.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/set_difference.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/set_intersection.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/set_symmetric_difference.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/set_union.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/sort.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/sort_heap.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/stable_sort.hpp"
+#include "../../../include/re_std/cpp/algorithm/includes.hpp"
+#include "../../../include/re_std/cpp/algorithm/inplace_merge.hpp"
+#include "../../../include/re_std/cpp/algorithm/is_heap.hpp"
+#include "../../../include/re_std/cpp/algorithm/is_heap_until.hpp"
+#include "../../../include/re_std/cpp/algorithm/lexicographical_compare.hpp"
+#include "../../../include/re_std/cpp/algorithm/make_heap.hpp"
+#include "../../../include/re_std/cpp/algorithm/max.hpp"
+#include "../../../include/re_std/cpp/algorithm/max_element.hpp"
+#include "../../../include/re_std/cpp/algorithm/merge.hpp"
+#include "../../../include/re_std/cpp/algorithm/min.hpp"
+#include "../../../include/re_std/cpp/algorithm/min_element.hpp"
+#include "../../../include/re_std/cpp/algorithm/minmax.hpp"
+#include "../../../include/re_std/cpp/algorithm/minmax_element.hpp"
+#include "../../../include/re_std/cpp/algorithm/nth_element.hpp"
+#include "../../../include/re_std/cpp/algorithm/partial_sort.hpp"
+#include "../../../include/re_std/cpp/algorithm/partial_sort_copy.hpp"
+#include "../../../include/re_std/cpp/algorithm/pop_heap.hpp"
+#include "../../../include/re_std/cpp/algorithm/push_heap.hpp"
+#include "../../../include/re_std/cpp/algorithm/set_difference.hpp"
+#include "../../../include/re_std/cpp/algorithm/set_intersection.hpp"
+#include "../../../include/re_std/cpp/algorithm/set_symmetric_difference.hpp"
+#include "../../../include/re_std/cpp/algorithm/set_union.hpp"
+#include "../../../include/re_std/cpp/algorithm/sort.hpp"
+#include "../../../include/re_std/cpp/algorithm/sort_heap.hpp"
+#include "../../../include/re_std/cpp/algorithm/stable_sort.hpp"
 
 
 NS_DJINTERP

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           format_context.hpp
+* re_std [format]                                             format_context.hpp
 *
 * What a formatter writes to:
 *   basic_format_context has the iterator to write through, out(), which a
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_context.hpp
+* path:      /include/re_std/cpp/format/format_context.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

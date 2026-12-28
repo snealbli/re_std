@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             variant_hash.hpp
+* re_std [variant]                                              variant_hash.hpp
 *
 * variant_hash support header:
 *   hash<variant<Ts...>>.
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_hash.hpp
+* path:      /include/re_std/cpp/variant/variant_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

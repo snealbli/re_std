@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        is_swappable_with.hpp
+* re_std [type_traits]                                     is_swappable_with.hpp
 *
 * is_swappable_with trait:
 *   true_type if swap(declval<T>(), declval<U>()) and the reverse call are
@@ -20,8 +20,8 @@
 * fallback.
 *
 *   DEPENDENCIES:
-*   re_std::swap from /inc/re_std/cpp/utility/swap.hpp and re_std::declval
-* from /inc/re_std/cpp/utility/declval.hpp must be declared before this
+*   re_std::swap from /include/re_std/cpp/utility/swap.hpp and re_std::declval
+* from /include/re_std/cpp/utility/declval.hpp must be declared before this
 * header is included. If the utility headers are not yet present in the
 * tree, this file will fail to compile at the using-declaration on the line
 * `using re_std::swap;`.
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_swappable_with.hpp
+* path:      /include/re_std/cpp/type_traits/is_swappable_with.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.25

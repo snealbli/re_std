@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             steady_clock.hpp
+* re_std [chrono]                                               steady_clock.hpp
 *
 * the steady_clock class:
 *   The clock for measuring intervals. Its epoch is unspecified - often
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/steady_clock.hpp
+* path:      /include/re_std/cpp/chrono/steady_clock.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

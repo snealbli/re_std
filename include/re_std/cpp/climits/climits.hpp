@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  climits.hpp
+* re_std [climits]                                                   climits.hpp
 *
 * the integer limit macros:
 *   CHAR_BIT, the SCHAR / UCHAR / CHAR / SHRT / INT / LONG / LLONG limits
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/climits/climits.hpp
+* path:      /include/re_std/cpp/climits/climits.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

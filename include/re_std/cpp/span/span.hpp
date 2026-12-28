@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     span.hpp
+* re_std [span]                                                         span.hpp
 *
 * class template span:
 *   Non-owning view over a contiguous sequence of objects. Mirrors
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/span/span.hpp
+* path:      /include/re_std/cpp/span/span.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.22

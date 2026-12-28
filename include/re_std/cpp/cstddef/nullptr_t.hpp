@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                nullptr_t.hpp
+* re_std [cstddef]                                                 nullptr_t.hpp
 *
 * nullptr_t typedef (identity-preserving re-export):
 *   nullptr_t is `decltype(nullptr)` - a type the compiler synthesises,
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstddef/nullptr_t.hpp
+* path:      /include/re_std/cpp/cstddef/nullptr_t.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

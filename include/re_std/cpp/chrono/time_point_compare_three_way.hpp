@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                             time_point_compare_three_way.hpp
+* re_std [chrono]                               time_point_compare_three_way.hpp
 *
 * the time_point three-way comparison:
 *   operator<=> between two points on the same clock. C++20 only - the
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_point_compare_three_way.hpp
+* path:      /include/re_std/cpp/chrono/time_point_compare_three_way.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               hyperbolic.hpp
+* re_std [complex]                                                hyperbolic.hpp
 *
 * The hyperbolic functions of a complex number, and their inverses:
 *   sinh, cosh and tanh; asinh, acosh and atanh. The inverses are C++11's in std
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/hyperbolic.hpp
+* path:      /include/re_std/cpp/complex/hyperbolic.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

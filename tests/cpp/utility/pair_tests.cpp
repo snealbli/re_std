@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               pair_tests.cpp
+* re_std [utility]                                                pair_tests.cpp
 *
 *   re_std's pair, beyond what utility_tests.cpp asks of it: which constructors
 * it has for which members, and which of them are explicit; what is moved, what
@@ -10,7 +10,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/utility/pair_tests.cpp
+* path:      /tests/cpp/utility/pair_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
@@ -18,19 +18,19 @@
 // std
 #include <string>  // std::string
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/utility/utility.hpp"  // the module
+#include "../../../include/re_std/cpp/utility/utility.hpp"  // the module
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std
     #include <memory>       // std::unique_ptr
     #include <type_traits>  // std::is_constructible, std::is_convertible ...
     // re_std
-    #include "../../../../inc/re_std/cpp/array/array_umbrella"  // array
-    #include "../../../../inc/re_std/cpp/complex/complex"       // complex
-    #include "../../../../inc/re_std/cpp/tuple/tuple"           // tuple
+    #include "../../../include/re_std/cpp/array/array_umbrella"  // array
+    #include "../../../include/re_std/cpp/complex/complex"       // complex
+    #include "../../../include/re_std/cpp/tuple/tuple"           // tuple
 #endif
 
 

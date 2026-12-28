@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                zone_data.hpp
+* re_std [chrono]                                                  zone_data.hpp
 *
 * A zone file, read:
 *   The changes of a zone's clocks, as RFC 9636 has them in a file: when each
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zone_data.hpp
+* path:      /include/re_std/cpp/chrono/zone_data.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

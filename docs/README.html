@@ -248,7 +248,7 @@ fa5de1993 with <code>&lt;random&gt;</code>,
 <code>ranges::to</code> added and
 <code>&lt;chrono&gt;</code> extended, with GCC 13.3 and Clang 18.1. The
 numbers here and on the two generated pages come from
-<code>scripts/re_std/measure_re_std.py</code>.</p>
+<code>scripts/measure_re_std.py</code>.</p>
 </blockquote>
 <h2 id="using-it">Using it</h2>
 <p>Put <code>inc/</code> on the include path, and include one facility's
@@ -310,7 +310,7 @@ beside std's. <code>&lt;cmath&gt;</code>,
 <code>&lt;complex&gt;</code>, <code>&lt;random&gt;</code>,
 <code>&lt;valarray&gt;</code>, <code>&lt;charconv&gt;</code>,
 <code>&lt;string&gt;</code> and <code>&lt;bitset&gt;</code> have
-standalone ones in <code>tests/unintegrated/re_std/cpp/</code>, passing
+standalone ones in <code>tests/unintegrated/cpp/</code>, passing
 at every level, and <code>macro_names_tests.cpp</code> there reads every
 umbrella after Microsoft's <code>min</code> and <code>max</code>. These,
 and the suites of <code>&lt;utility&gt;</code>,
@@ -463,17 +463,17 @@ what it would take to go further.</p>
 <h2 id="testing-and-measuring">Testing and measuring</h2>
 <div class="sourceCode" id="cb2"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># every header, umbrella and probe: about an hour on two processors</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/measure_re_std.py</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/measure_re_std.py</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;cmath&gt;&#39;s and &lt;complex&gt;&#39;s kernels against djinterp&#39;s math module, which they</span></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># are copied from</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/port_math_kernels.py <span class="at">--check</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/port_math_kernels.py <span class="at">--check</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;charconv&gt;&#39;s powers of ten against the script that writes them</span></span>
-<span id="cb2-7b"><a href="#cb2-7b" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/gen_charconv_powers.py <span class="at">--check</span></span>
+<span id="cb2-7b"><a href="#cb2-7b" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/gen_charconv_powers.py <span class="at">--check</span></span>
 <span id="cb2-7d"><a href="#cb2-7d" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;format&gt;&#39;s characters against Unicode&#39;s (pip install regex unicodedata2)</span></span>
-<span id="cb2-7e"><a href="#cb2-7e" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/gen_format_characters.py <span class="at">--check</span></span>
+<span id="cb2-7e"><a href="#cb2-7e" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/gen_format_characters.py <span class="at">--check</span></span>
 <span id="cb2-7f"><a href="#cb2-7f" aria-hidden="true" tabindex="-1"></a><span class="co"># utc_clock&#39;s leap seconds against the time zone database&#39;s</span></span>
-<span id="cb2-7g"><a href="#cb2-7g" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/gen_chrono_leap_seconds.py <span class="at">--check</span></span>
+<span id="cb2-7g"><a href="#cb2-7g" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/gen_chrono_leap_seconds.py <span class="at">--check</span></span>
 <span id="cb2-7c"><a href="#cb2-7c" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co"># the suites</span></span>
 <span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> build/cmake/config <span class="at">-B</span> /tmp/build</span>

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                  uninitialized_construct_using_allocator.hpp
+* re_std [memory]                    uninitialized_construct_using_allocator.hpp
 *
 * an object that has an allocator, made in room that is there:
 *   uninitialized_construct_using_allocator(p, allocator, args...) is
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_construct_using_allocator.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_construct_using_allocator.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

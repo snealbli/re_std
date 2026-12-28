@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               accumulate.hpp
+* re_std [numeric]                                                accumulate.hpp
 *
 * accumulate algorithm header:
 * accumulate(_first, _last, _init [, _op]) folds [_first, _last) into
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/numeric/accumulate.hpp
+* path:      /include/re_std/cpp/numeric/accumulate.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

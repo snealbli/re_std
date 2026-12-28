@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  treat_as_floating_point.hpp
+* re_std [chrono]                                    treat_as_floating_point.hpp
 *
 * the treat_as_floating_point trait:
 *   Answers one question: may a duration with this representation convert
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/treat_as_floating_point.hpp
+* path:      /include/re_std/cpp/chrono/treat_as_floating_point.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   endian.hpp
+* re_std [bit]                                                        endian.hpp
 *
 * endian header:
 *   The three-value scoped enum describing byte order:
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/endian.hpp
+* path:      /include/re_std/cpp/bit/endian.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

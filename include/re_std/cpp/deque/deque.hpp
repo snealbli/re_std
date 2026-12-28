@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    deque.hpp
+* re_std [deque]                                                       deque.hpp
 *
 * An array that grows at both ends:
 *   re_std::deque<Type, Allocator> keeps its elements in blocks, and a map of
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/deque/deque.hpp
+* path:      /include/re_std/cpp/deque/deque.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

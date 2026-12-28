@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    dstdint.c
+* re_std [cstdint]                                                     dstdint.c
 *
 * Compile-time verification of dstdint.h.
 *   The header declares only types and macros, which need no definitions, so
@@ -32,24 +32,24 @@
 *
 *   Check (from the repo root):
 *     cc  -std=c99   -pedantic-errors -fsyntax-only                           \
-*         src/re_std/c/cstdint/dstdint.c
+*         src/c/cstdint/dstdint.c
 *     c++ -std=c++98 -pedantic-errors -fsyntax-only -DRE_STD_CFG_ISO_STRICT=1  \
-*         -x c++ src/re_std/c/cstdint/dstdint.c
+*         -x c++ src/c/cstdint/dstdint.c
 *
 *
 * requires:  C99 <--> C23
-* path:      /src/re_std/c/cstdint/dstdint.c
+* path:      /src/c/cstdint/dstdint.c
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.09.29
 *                                                            revised: 2026.12.21
 *******************************************************************************/
-#include "../../../../inc/re_std/c/cstdint/dstdint.h"  // the header verified
+#include "../../../include/re_std/c/cstdint/dstdint.h"  // the header verified
 // re_std
-#include "../../../../inc/re_std/config.h"  // RE_STD_LANG_IS_CPP,
-                                            // RE_STD_LANG_IS_CPP11_OR_HIGHER,
-                                            // RE_STD_COMPILER_GCC,
-                                            // RE_STD_COMPILER_VERSION_AT_LEAST,
-                                            // RE_STD_POINTER_BITS
+#include "../../../include/re_std/config.h"  // RE_STD_LANG_IS_CPP,
+                                             // RE_STD_LANG_IS_CPP11_OR_HIGHER,
+                                             // RE_STD_COMPILER_GCC,
+                                             // RE_STD_COMPILER_VERSION_AT_LEAST,
+                                             // RE_STD_POINTER_BITS
 // std
 #include <limits.h>  // CHAR_BIT, LONG_MAX, ULONG_MAX
 #include <stddef.h>  // size_t, ptrdiff_t, wchar_t
@@ -1541,9 +1541,9 @@ only: a build that configures the architecture by hand may describe a target
 that is not the compiler's.
 */
 // djinterp
-#include "../../../../inc/djinterp/env/env.h"  // D_ENV_ARCH_POINTER_BITS,
-                                               // D_CFG_IS_ON,
-                                               // D_CFG_ENV_ARCH_ENABLED
+#include <djinterp/env/env.h>  // D_ENV_ARCH_POINTER_BITS,
+                               // D_CFG_IS_ON,
+                               // D_CFG_ENV_ARCH_ENABLED
 
 #if ( (D_CFG_IS_ON(D_CFG_ENV_ARCH_ENABLED)) &&                                \
       (D_ENV_ARCH_POINTER_BITS != 0) )

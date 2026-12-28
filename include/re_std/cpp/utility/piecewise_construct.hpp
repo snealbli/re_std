@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      piecewise_construct.hpp
+* re_std [utility]                                       piecewise_construct.hpp
 *
 * piecewise_construct support header:
 *   piecewise pair construction tag:
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/piecewise_construct.hpp
+* path:      /include/re_std/cpp/utility/piecewise_construct.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.25

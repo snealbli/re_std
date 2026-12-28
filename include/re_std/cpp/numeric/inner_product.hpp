@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            inner_product.hpp
+* re_std [numeric]                                             inner_product.hpp
 *
 * inner_product(_first1, _last1, _first2, _init [, _op1, _op2])
 * computes the generalized inner product of two ranges:
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/numeric/inner_product.hpp
+* path:      /include/re_std/cpp/numeric/inner_product.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

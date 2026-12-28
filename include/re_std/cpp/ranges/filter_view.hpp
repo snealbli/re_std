@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              filter_view.hpp
+* re_std [ranges]                                                filter_view.hpp
 *
 * filter_view header:
 *   Provides the C++20 lazy-filtering adaptor. filter_view<V, Pred>
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/filter_view.hpp
+* path:      /include/re_std/cpp/ranges/filter_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

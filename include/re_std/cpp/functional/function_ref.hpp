@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             function_ref.hpp
+* re_std [functional]                                           function_ref.hpp
 *
 * function_ref class header:
 *   function_ref - a NON-OWNING reference to a callable.
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/function_ref.hpp
+* path:      /include/re_std/cpp/functional/function_ref.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

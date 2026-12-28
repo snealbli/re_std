@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          lazy_split_view.hpp
+* re_std [ranges]                                            lazy_split_view.hpp
 *
 * lazy_split_view header:
 *   Provides the C++20 lazy_split_view adaptor. lazy_split_view<V, T>
@@ -56,7 +56,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/lazy_split_view.hpp
+* path:      /include/re_std/cpp/ranges/lazy_split_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

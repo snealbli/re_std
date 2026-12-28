@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            adjacent_view.hpp
+* re_std [ranges]                                              adjacent_view.hpp
 *
 * adjacent_view view header:
 *   adjacent_view<V, N> - every window of N consecutive elements of ONE range.
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/adjacent_view.hpp
+* path:      /include/re_std/cpp/ranges/adjacent_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.22

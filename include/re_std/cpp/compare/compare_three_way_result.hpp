@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 compare_three_way_result.hpp
+* re_std [compare]                                  compare_three_way_result.hpp
 *
 * compare_three_way_result trait header:
 *   Per [cmp.result]: yields the type of `t <=> u` where t and u are
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/compare/compare_three_way_result.hpp
+* path:      /include/re_std/cpp/compare/compare_three_way_result.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

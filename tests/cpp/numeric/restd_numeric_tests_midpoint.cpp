@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                             restd_numeric_tests_midpoint.cpp
+* re_std [numeric]                              restd_numeric_tests_midpoint.cpp
 *
 * re_std::midpoint's block, and the suite's module. Its constant expressions
 * hold the integers at their limits, where a distance taken in the signed type
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++11
-* path:      /tests/re_std/cpp/numeric/restd_numeric_tests_midpoint.cpp
+* path:      /tests/cpp/numeric/restd_numeric_tests_midpoint.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -19,7 +19,7 @@
 // std
 #include <climits>  // INT_MAX, INT_MIN, LLONG_MAX, LLONG_MIN, SHRT_MAX
 // re_std
-#include "re_std/cpp/numeric/midpoint.hpp"  // re_std::midpoint
+#include "../../../include/re_std/cpp/numeric/midpoint.hpp"  // re_std::midpoint
 
 
 // the constant expressions

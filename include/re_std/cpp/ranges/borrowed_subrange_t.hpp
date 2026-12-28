@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      borrowed_subrange_t.hpp
+* re_std [ranges]                                        borrowed_subrange_t.hpp
 *
 * borrowed_subrange_t alias template header:
 *   Yields subrange<iterator_t<Range>> when Range is a
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/borrowed_subrange_t.hpp
+* path:      /include/re_std/cpp/ranges/borrowed_subrange_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

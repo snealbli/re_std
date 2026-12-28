@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    hypot.hpp
+* re_std [cmath]                                                       hypot.hpp
 *
 * hypot, the length of a vector:
 *   hypot(x, y) and hypot(x, y, z).
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/hypot.hpp
+* path:      /include/re_std/cpp/cmath/hypot.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

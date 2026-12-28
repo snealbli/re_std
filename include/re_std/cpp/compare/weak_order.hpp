@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               weak_order.hpp
+* re_std [compare]                                                weak_order.hpp
 *
 * weak_order customisation point object header:
 *   Per [cmp.alg]: a niebloid that produces a weak_ordering result
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/compare/weak_order.hpp
+* path:      /include/re_std/cpp/compare/weak_order.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

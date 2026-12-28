@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   student_t_distribution.hpp
+* re_std [random]                                     student_t_distribution.hpp
 *
 * The class template student_t_distribution:
 *   W. S. Gosset's t: a mean over its error where the error too is estimated,
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/student_t_distribution.hpp
+* path:      /include/re_std/cpp/random/student_t_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

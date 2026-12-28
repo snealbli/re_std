@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       float_denorm_style.hpp
+* re_std [limits]                                         float_denorm_style.hpp
 *
 * the float_denorm_style subnormal-support enumeration:
 *   the plain enumeration naming a floating-point type's subnormal (denormal)
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/limits/float_denorm_style.hpp
+* path:      /include/re_std/cpp/limits/float_denorm_style.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

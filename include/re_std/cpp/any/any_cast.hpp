@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 any_cast.hpp
+* re_std [any]                                                      any_cast.hpp
 *
 * any_cast header:
 *   Provides type-safe access to the value stored in a re_std::any.
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/any/any_cast.hpp
+* path:      /include/re_std/cpp/any/any_cast.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.10
 *                                                            revised: 2026.12.21

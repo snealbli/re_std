@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     shuffle_order_engine.hpp
+* re_std [random]                                       shuffle_order_engine.hpp
 *
 * The adaptor shuffle_order_engine, and knuth_b:
 *   An engine's numbers in another order: a table of k of them, from which the
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/shuffle_order_engine.hpp
+* path:      /include/re_std/cpp/random/shuffle_order_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

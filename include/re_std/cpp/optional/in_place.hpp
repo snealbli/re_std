@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 in_place.hpp
+* re_std [optional]                                                 in_place.hpp
 *
 * in_place_t / in_place:
 *   Disambiguating tag type and instance used by optional, variant, any,
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/optional/in_place.hpp
+* path:      /include/re_std/cpp/optional/in_place.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

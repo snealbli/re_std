@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      restd_numeric_tests.hpp
+* re_std [numeric]                                       restd_numeric_tests.hpp
 *
 * re_std numeric test suite header:
 *   Declarations for the re_std <numeric> unit test suite, which runs on
@@ -16,7 +16,7 @@
 *
 *
 * requires:  C++11
-* path:      /tests/re_std/cpp/numeric/restd_numeric_tests.hpp
+* path:      /tests/cpp/numeric/restd_numeric_tests.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -26,7 +26,7 @@
 #define RESTD_NUMERIC_TESTS_ 1
 
 // djinterp
-#include "djinterp/modules/test/c/test_suite.h"  // D_TEST_EXPECT, specs
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_EXPECT, specs
 
 
 // the blocks' providers, one a file

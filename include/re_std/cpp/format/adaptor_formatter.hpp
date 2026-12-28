@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        adaptor_formatter.hpp
+* re_std [format]                                          adaptor_formatter.hpp
 *
 * How a container adaptor is written:
 *   a stack, a queue or a priority queue as the elements of its container, in
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/adaptor_formatter.hpp
+* path:      /include/re_std/cpp/format/adaptor_formatter.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

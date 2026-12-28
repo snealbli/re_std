@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        test_construction.cpp
+* re_std [any]                                             test_construction.cpp
 *
 * re_std::any construction tests:
 *   Exercises every constructor path on every C++ standard, plus
@@ -18,7 +18,7 @@
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/any/test_construction.cpp
+* path:      /tests/cpp/any/test_construction.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.22
 *                                                            revised: 2026.12.21

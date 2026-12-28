@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 bit_ceil.hpp
+* re_std [bit]                                                      bit_ceil.hpp
 *
 * bit_ceil header:
 *   The smallest power of two not less than the value. bit_ceil(0) and
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/bit_ceil.hpp
+* path:      /include/re_std/cpp/bit/bit_ceil.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

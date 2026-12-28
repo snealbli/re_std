@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           error_category.hpp
+* re_std [system_error]                                       error_category.hpp
 *
 * the error_category abstract base (re-export):
 *   error_category is an abstract polymorphic base whose concrete instances
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/error_category.hpp
+* path:      /include/re_std/cpp/system_error/error_category.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

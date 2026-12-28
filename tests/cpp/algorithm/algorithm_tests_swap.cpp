@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     algorithm_tests_swap.cpp
+* re_std [algorithm]                                    algorithm_tests_swap.cpp
 *
 * re_std's way to exchange two values. For a type of namespace std that has no
 * swap of its own, std's generic swap and re_std's are equally good, and a call
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++98 <--> C++23
-* path:      /tests/re_std/cpp/algorithm/algorithm_tests_swap.cpp
+* path:      /tests/cpp/algorithm/algorithm_tests_swap.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -25,22 +25,22 @@
     #include <type_traits>  // std::is_swappable, from C++17
 #endif
 // re_std
-#include "../../../../inc/re_std/cpp/algorithm/iter_swap.hpp"
-#include "../../../../inc/re_std/cpp/utility/pair.hpp"
-#include "../../../../inc/re_std/cpp/utility/swap.hpp"
+#include "../../../include/re_std/cpp/algorithm/iter_swap.hpp"
+#include "../../../include/re_std/cpp/utility/pair.hpp"
+#include "../../../include/re_std/cpp/utility/swap.hpp"
 #if D_ENV_LANG_IS_CPP11_OR_HIGHER
-    #include "../../../../inc/re_std/cpp/array/array.hpp"
-    #include "../../../../inc/re_std/cpp/array/array_swap.hpp"
-    #include "../../../../inc/re_std/cpp/expected/expected.hpp"
-    #include "../../../../inc/re_std/cpp/optional/optional.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple_get.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple_swap.hpp"
-    #include "../../../../inc/re_std/cpp/type_traits/is_nothrow_swappable.hpp"
-    #include "../../../../inc/re_std/cpp/type_traits/is_swappable.hpp"
-    #include "../../../../inc/re_std/cpp/type_traits/is_swappable_with.hpp"
-    #include "../../../../inc/re_std/cpp/variant/variant.hpp"
-    #include "../../../../inc/re_std/cpp/variant/variant_get.hpp"
+    #include "../../../include/re_std/cpp/array/array.hpp"
+    #include "../../../include/re_std/cpp/array/array_swap.hpp"
+    #include "../../../include/re_std/cpp/expected/expected.hpp"
+    #include "../../../include/re_std/cpp/optional/optional.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple_get.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple_swap.hpp"
+    #include "../../../include/re_std/cpp/type_traits/is_nothrow_swappable.hpp"
+    #include "../../../include/re_std/cpp/type_traits/is_swappable.hpp"
+    #include "../../../include/re_std/cpp/type_traits/is_swappable_with.hpp"
+    #include "../../../include/re_std/cpp/variant/variant.hpp"
+    #include "../../../include/re_std/cpp/variant/variant_get.hpp"
 #endif
 
 

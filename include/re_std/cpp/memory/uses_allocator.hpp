@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           uses_allocator.hpp
+* re_std [memory]                                             uses_allocator.hpp
 *
 * trait detecting allocator-aware types:
 *   uses_allocator<T, Alloc>::value is true iff T defines a nested
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uses_allocator.hpp
+* path:      /include/re_std/cpp/memory/uses_allocator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

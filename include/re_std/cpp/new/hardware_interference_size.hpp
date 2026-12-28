@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               hardware_interference_size.hpp
+* re_std [new]                                    hardware_interference_size.hpp
 *
 * hardware_destructive_interference_size /
 * hardware_constructive_interference_size header:
@@ -54,7 +54,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/hardware_interference_size.hpp
+* path:      /include/re_std/cpp/new/hardware_interference_size.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

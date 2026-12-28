@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          allocate_shared.hpp
+* re_std [memory]                                            allocate_shared.hpp
 *
 * allocator-aware single-allocation factory for shared_ptr.
 *
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/allocate_shared.hpp
+* path:      /include/re_std/cpp/memory/allocate_shared.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          make_error_code.hpp
+* re_std [system_error]                                      make_error_code.hpp
 *
 * the make_error_code factory (re-export):
 *   builds an error_code from an errc value (and, where their headers are
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/make_error_code.hpp
+* path:      /include/re_std/cpp/system_error/make_error_code.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

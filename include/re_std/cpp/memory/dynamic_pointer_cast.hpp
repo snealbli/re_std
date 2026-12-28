@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     dynamic_pointer_cast.hpp
+* re_std [memory]                                       dynamic_pointer_cast.hpp
 *
 * dynamic_pointer_cast function header:
 * shared_ptr cast that uses dynamic_cast on the underlying pointer.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/dynamic_pointer_cast.hpp
+* path:      /include/re_std/cpp/memory/dynamic_pointer_cast.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

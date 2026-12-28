@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      end.hpp
+* re_std [initializer_list]                                              end.hpp
 *
 * non-member end for initializer_list:
 *   returns a pointer one past the last element of an initializer_list.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/initializer_list/end.hpp
+* path:      /include/re_std/cpp/initializer_list/end.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.25

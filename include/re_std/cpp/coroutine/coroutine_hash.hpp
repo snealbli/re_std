@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           coroutine_hash.hpp
+* re_std [coroutine]                                          coroutine_hash.hpp
 *
 * hash<coroutine_handle<Promise>> header:
 *   Lets a coroutine_handle be a key of a hashed container. Two handles to one
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/coroutine_hash.hpp
+* path:      /include/re_std/cpp/coroutine/coroutine_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

@@ -1,12 +1,12 @@
 /*******************************************************************************
-* djinterp [re_std]                                     numeric_tests_runner.cpp
+* re_std [numeric]                                      numeric_tests_runner.cpp
 *
 * The runner for re_std's <numeric> suite: one module spec, the suite's own,
 * run by DTest's C face.
 *
 *
 * requires:  C++11
-* path:      /build/cmake/config/testing/re_std/cpp/numeric/numeric_tests_runner.cpp
+* path:      /tests/cpp/numeric/numeric_tests_runner.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

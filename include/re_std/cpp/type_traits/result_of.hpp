@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                result_of.hpp
+* re_std [type_traits]                                             result_of.hpp
 *
 * result_of trait:
 *   The function-call-syntax variant of invoke_result. result_of<F(Args...)>
@@ -48,7 +48,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/result_of.hpp
+* path:      /include/re_std/cpp/type_traits/result_of.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             range_access.hpp
+* re_std [iterator]                                             range_access.hpp
 *
 * What the header of every container brings of <iterator>:
 *   begin, end, cbegin, cend, rbegin, rend, crbegin, crend, size, ssize, empty
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/range_access.hpp
+* path:      /include/re_std/cpp/iterator/range_access.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

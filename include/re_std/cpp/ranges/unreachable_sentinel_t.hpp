@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   unreachable_sentinel_t.hpp
+* re_std [ranges]                                     unreachable_sentinel_t.hpp
 *
 * unreachable_sentinel_t header:
 *   Provides the C++20 never-equal sentinel. unreachable_sentinel_t
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/unreachable_sentinel_t.hpp
+* path:      /include/re_std/cpp/ranges/unreachable_sentinel_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    make_integer_sequence.hpp
+* re_std [utility]                                     make_integer_sequence.hpp
 *
 * integer_sequence generator and helpers:
 *   Three aliases that build integer_sequence values:
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/make_integer_sequence.hpp
+* path:      /include/re_std/cpp/utility/make_integer_sequence.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.23

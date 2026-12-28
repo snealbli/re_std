@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      cstddef
+* re_std [cstddef]                                                       cstddef
 *
 * <cstddef> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/cstddef/.
+*   Aggregates the granular headers under /include/re_std/cpp/cstddef/.
 * Mirrors the standard <cstddef> convenience header and adds no symbols of
 * its own.
 *
@@ -32,7 +32,7 @@
 *     - offsetof is only defined behaviour on standard-layout types.
 *
 *
-* path:      /inc/re_std/cpp/cstddef/cstddef
+* path:      /include/re_std/cpp/cstddef/cstddef
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

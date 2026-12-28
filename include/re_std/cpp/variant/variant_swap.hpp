@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             variant_swap.hpp
+* re_std [variant]                                              variant_swap.hpp
 *
 * variant swap header:
 *   ADL-friendly non-member swap delegating to the member swap.
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_swap.hpp
+* path:      /include/re_std/cpp/variant/variant_swap.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

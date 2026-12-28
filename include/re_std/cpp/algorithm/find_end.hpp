@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 find_end.hpp
+* re_std [algorithm]                                                find_end.hpp
 *
 * find_end algorithm header:
 *   Returns an iterator to the beginning of the LAST occurrence of
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/find_end.hpp
+* path:      /include/re_std/cpp/algorithm/find_end.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

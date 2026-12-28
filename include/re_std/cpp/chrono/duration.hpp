@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 duration.hpp
+* re_std [chrono]                                                   duration.hpp
 *
 * the duration class template:
 *   A count of ticks together with the compile-time length of one tick:
@@ -59,7 +59,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration.hpp
+* path:      /include/re_std/cpp/chrono/duration.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.22

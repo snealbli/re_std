@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            chrono_format.hpp
+* re_std [chrono]                                              chrono_format.hpp
 *
 * The formatters of <chrono>:
 *   format("{:%F %T}", system_clock::now()), and the same for every duration,
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_format.hpp
+* path:      /include/re_std/cpp/chrono/chrono_format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 equal_to.hpp
+* re_std [functional]                                               equal_to.hpp
 *
 * equal_to class header:
 * function object: equality test (==).
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/equal_to.hpp
+* path:      /include/re_std/cpp/functional/equal_to.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

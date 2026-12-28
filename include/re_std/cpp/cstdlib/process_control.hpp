@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          process_control.hpp
+* re_std [cstdlib]                                           process_control.hpp
 *
 * the process-termination functions (re-exports):
 *   abort / exit / _Exit / atexit, plus quick_exit / at_quick_exit where
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/process_control.hpp
+* path:      /include/re_std/cpp/cstdlib/process_control.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.25

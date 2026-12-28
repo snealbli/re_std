@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               ratio_less.hpp
+* re_std [ratio]                                                  ratio_less.hpp
 *
 * ratio_less header:
 *   ratio_less<R1, R2> is true_type iff R1 < R2 as rationals.
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio_less.hpp
+* path:      /include/re_std/cpp/ratio/ratio_less.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

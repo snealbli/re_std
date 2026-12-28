@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             list_compare.hpp
+* re_std [list]                                                 list_compare.hpp
 *
 * The comparisons of lists:
 *   two are equal when they have as many elements, each equal to its fellow, and
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/list/list_compare.hpp
+* path:      /include/re_std/cpp/list/list_compare.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

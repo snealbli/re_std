@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    high_resolution_clock.hpp
+* re_std [chrono]                                      high_resolution_clock.hpp
 *
 * the high_resolution_clock typedef:
 *   The standard permits this name to be an alias for system_clock, an
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/high_resolution_clock.hpp
+* path:      /include/re_std/cpp/chrono/high_resolution_clock.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

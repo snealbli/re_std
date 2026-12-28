@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         saturation_arith.hpp
+* re_std [numeric]                                          saturation_arith.hpp
 *
 * saturation_arith algorithm header:
 *   C++26 saturation arithmetic:
@@ -59,7 +59,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/saturation_arith.hpp
+* path:      /include/re_std/cpp/numeric/saturation_arith.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

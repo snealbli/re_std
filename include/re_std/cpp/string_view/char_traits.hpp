@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              char_traits.hpp
+* re_std [string_view]                                           char_traits.hpp
 *
 * character traits header:
 *   Provides re_std::char_traits<CharT> — the generic primary template
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string_view/char_traits.hpp
+* path:      /include/re_std/cpp/string_view/char_traits.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.23

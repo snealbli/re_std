@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  crbegin.hpp
+* re_std [iterator]                                                  crbegin.hpp
 *
 * crbegin function header:
 * crbegin(c) — explicit const reverse iteration. Forces the const
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/crbegin.hpp
+* path:      /include/re_std/cpp/iterator/crbegin.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

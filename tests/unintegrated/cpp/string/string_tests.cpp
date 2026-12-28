@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             string_tests.cpp
+* re_std [string]                                               string_tests.cpp
 *
 * Tests of re_std's <string>.
 *
@@ -14,7 +14,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/string/string_tests.cpp
+* path:      /tests/unintegrated/cpp/string/string_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.24
@@ -31,7 +31,7 @@
 #include <stdexcept>  // out_of_range, length_error, invalid_argument
 #include <string>     // string
 // re_std
-#include "../../../../../inc/re_std/cpp/string/string"  // tested here
+#include "../../../../include/re_std/cpp/string/string"  // tested here
 
 #if RE_STD_LANG_IS_CPP20_OR_HIGHER
     // std

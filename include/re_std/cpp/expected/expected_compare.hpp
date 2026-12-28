@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         expected_compare.hpp
+* re_std [expected]                                         expected_compare.hpp
 *
 * expected comparison header:
 *   Provides operator== overloads for expected. Three flavours mirror
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/expected_compare.hpp
+* path:      /include/re_std/cpp/expected/expected_compare.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

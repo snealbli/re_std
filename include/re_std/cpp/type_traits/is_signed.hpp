@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                is_signed.hpp
+* re_std [type_traits]                                             is_signed.hpp
 *
 * is_signed trait header:
 *   Detects whether a type, ignoring cv-qualifiers, is a signed
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_signed.hpp
+* path:      /include/re_std/cpp/type_traits/is_signed.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

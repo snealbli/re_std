@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           is_scoped_enum.hpp
+* re_std [type_traits]                                        is_scoped_enum.hpp
 *
 * is_scoped_enum trait header:
 *   is_scoped_enum<T>::value is true iff T is a scoped enumeration -
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_scoped_enum.hpp
+* path:      /include/re_std/cpp/type_traits/is_scoped_enum.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

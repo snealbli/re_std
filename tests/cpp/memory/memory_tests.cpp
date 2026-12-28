@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             memory_tests.cpp
+* re_std [memory]                                               memory_tests.cpp
 *
 *   re_std's smart pointers against std's: the same random script of makings,
 * assignments, swaps, casts and looks run on three shared pointers, two weak
@@ -9,7 +9,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /tests/re_std/cpp/memory/memory_tests.cpp
+* path:      /tests/cpp/memory/memory_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -20,10 +20,10 @@
 #include <utility>  // std::move, std::forward
 #include <vector>   // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/memory/memory.hpp"
+#include "../../../include/re_std/cpp/memory/memory.hpp"
 
 
 NS_DJINTERP

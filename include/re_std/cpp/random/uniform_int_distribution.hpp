@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 uniform_int_distribution.hpp
+* re_std [random]                                   uniform_int_distribution.hpp
 *
 * The class template uniform_int_distribution:
 *   Whole numbers from a to b, both among them, each exactly as likely as
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/uniform_int_distribution.hpp
+* path:      /include/re_std/cpp/random/uniform_int_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

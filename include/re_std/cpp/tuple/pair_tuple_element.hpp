@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       pair_tuple_element.hpp
+* re_std [tuple]                                          pair_tuple_element.hpp
 *
 * tuple_element<I, pair> specialisation header:
 *   Specialises re_std::tuple_element so that:
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/pair_tuple_element.hpp
+* path:      /include/re_std/cpp/tuple/pair_tuple_element.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

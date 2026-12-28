@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                        has_unique_object_representations.hpp
+* re_std [type_traits]                     has_unique_object_representations.hpp
 *
 * has_unique_object_representations trait header:
 *   has_unique_object_representations<T>::value is true iff T is trivially
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/has_unique_object_representations.hpp
+* path:      /include/re_std/cpp/type_traits/has_unique_object_representations.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

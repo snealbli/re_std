@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            suspend_never.hpp
+* re_std [coroutine]                                           suspend_never.hpp
 *
 * suspend_never class header:
 *   co_await suspend_never() goes straight on. As a promise's initial_suspend it
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/coroutine/suspend_never.hpp
+* path:      /include/re_std/cpp/coroutine/suspend_never.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

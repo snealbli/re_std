@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 to_chars.hpp
+* re_std [charconv]                                                 to_chars.hpp
 *
 * to_chars of an integer:
 *   Its digits in a base from 2 to 36, a minus sign before those of a negative
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/to_chars.hpp
+* path:      /include/re_std/cpp/charconv/to_chars.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

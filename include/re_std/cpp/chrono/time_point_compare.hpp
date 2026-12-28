@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       time_point_compare.hpp
+* re_std [chrono]                                         time_point_compare.hpp
 *
 * the six legacy time_point comparison operators:
 *   ==, !=, <, <=, > and >= between two points on the SAME clock, at
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_point_compare.hpp
+* path:      /include/re_std/cpp/chrono/time_point_compare.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

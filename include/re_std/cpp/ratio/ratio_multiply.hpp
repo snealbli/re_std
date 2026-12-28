@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           ratio_multiply.hpp
+* re_std [ratio]                                              ratio_multiply.hpp
 *
 * ratio_multiply header:
 *   ratio_multiply<R1, R2> is the reduced product R1 * R2.
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio_multiply.hpp
+* path:      /include/re_std/cpp/ratio/ratio_multiply.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

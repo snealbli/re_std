@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              source_location
+* re_std [source_location]                                       source_location
 *
 * source_location umbrella header:
 *   Aggregates the <source_location> surface. Include this to pull in
@@ -7,7 +7,7 @@
 * directly to narrow the compile-time dependency.
 *
 *
-* path:      /inc/re_std/source_location/source_location
+* path:      /include/re_std/cpp/source_location/source_location
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.25
 *                                                            revised: 2026.10.01

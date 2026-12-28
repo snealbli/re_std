@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          charconv_powers.hpp
+* re_std [charconv]                                          charconv_powers.hpp
 *
 * The powers of ten <charconv>'s fast paths multiply by, to 128 bits:
 *   Row n - charconv_least_power is 5^n with a power of two taken out, as an
@@ -7,7 +7,7 @@
 * cut and not rounded, so the true value is never below it and less than one
 * unit above; from n = 0 to 55 it is exact.
 *
-*   WRITTEN BY scripts/re_std/gen_charconv_powers.py. Change that, not this.
+*   WRITTEN BY scripts/gen_charconv_powers.py. Change that, not this.
 *
 * HOW TO USE
 * ----------
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/charconv_powers.hpp
+* path:      /include/re_std/cpp/charconv/charconv_powers.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

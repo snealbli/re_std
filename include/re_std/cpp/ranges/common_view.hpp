@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              common_view.hpp
+* re_std [ranges]                                                common_view.hpp
 *
 * common_view view header:
 *   common_view - presents a range whose sentinel type differs from its
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/common_view.hpp
+* path:      /include/re_std/cpp/ranges/common_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.22

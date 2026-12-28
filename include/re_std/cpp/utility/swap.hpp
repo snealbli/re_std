@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     swap.hpp
+* re_std [utility]                                                      swap.hpp
 *
 * generic swap algorithm:
 *   Exchanges the values of two objects of the same type. Provides
@@ -51,7 +51,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/utility/swap.hpp
+* path:      /include/re_std/cpp/utility/swap.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.04.30
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           container_tree.hpp
+* re_std [memory]                                             container_tree.hpp
 *
 * What a container that keeps an order is made of:
 *   the links that join its elements to a tree, and how the tree stays in
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_tree.hpp
+* path:      /include/re_std/cpp/memory/container_tree.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

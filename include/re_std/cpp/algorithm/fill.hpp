@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     fill.hpp
+* re_std [algorithm]                                                    fill.hpp
 *
 * fill algorithm header:
 *   Assigns _value to every element in [_first, _last).
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/fill.hpp
+* path:      /include/re_std/cpp/algorithm/fill.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

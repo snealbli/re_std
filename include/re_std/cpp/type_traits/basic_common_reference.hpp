@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   basic_common_reference.hpp
+* re_std [type_traits]                                basic_common_reference.hpp
 *
 * basic_common_reference customization-point trait:
 *   The user-extensible hook used by common_reference at bullet 2 of its
@@ -64,7 +64,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/basic_common_reference.hpp
+* path:      /include/re_std/cpp/type_traits/basic_common_reference.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

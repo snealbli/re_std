@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             out_of_range.hpp
+* re_std [stdexception]                                         out_of_range.hpp
 *
 * out_of_range:
 *   <stdexcept> class derived from logic_error; reported for an argument outside the valid range (e.g. at() bounds checks). Runtime-provided,
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/out_of_range.hpp
+* path:      /include/re_std/cpp/stdexception/out_of_range.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

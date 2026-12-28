@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          ratio_not_equal.hpp
+* re_std [ratio]                                             ratio_not_equal.hpp
 *
 * ratio_not_equal header:
 *   The negation of ratio_equal.
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ratio/ratio_not_equal.hpp
+* path:      /include/re_std/cpp/ratio/ratio_not_equal.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

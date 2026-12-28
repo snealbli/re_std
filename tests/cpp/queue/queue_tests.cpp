@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              queue_tests.cpp
+* re_std [queue]                                                 queue_tests.cpp
 *
 *   re_std's <queue>: long runs of random operations beside std's own queue and
 * priority queue, on re_std's containers and on std's; the ways to make them;
@@ -11,7 +11,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/queue/queue_tests.cpp
+* path:      /tests/cpp/queue/queue_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -25,11 +25,11 @@
 #include <string>      // std::string
 #include <vector>      // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 #include "../containers/container_objects.hpp"  // counted, numbered, dice ...
 
-#include "../../../../inc/re_std/config.hpp"  // RE_STD_* configuration
+#include "../../../include/re_std/config.hpp"  // RE_STD_* configuration
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std
@@ -37,7 +37,7 @@
     #include <type_traits>  // std::is_constructible, std::is_same
     #include <utility>      // std::declval
     // re_std
-    #include "../../../../inc/re_std/cpp/format/format"  // before the module
+    #include "../../../include/re_std/cpp/format/format"  // before the module
 #endif
 
 #if RE_STD_LANG_IS_CPP20_OR_HIGHER
@@ -46,8 +46,8 @@
 #endif
 
 // re_std
-#include "../../../../inc/re_std/cpp/list/list"    // list
-#include "../../../../inc/re_std/cpp/queue/queue"  // the module
+#include "../../../include/re_std/cpp/list/list"    // list
+#include "../../../include/re_std/cpp/queue/queue"  // the module
 
 
 NS_DJINTERP

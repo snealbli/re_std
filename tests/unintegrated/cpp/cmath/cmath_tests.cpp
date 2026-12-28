@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              cmath_tests.cpp
+* re_std [cmath]                                                 cmath_tests.cpp
 *
 * Tests of re_std's <cmath>.
 *
@@ -15,7 +15,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/cmath/cmath_tests.cpp
+* path:      /tests/unintegrated/cpp/cmath/cmath_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -25,9 +25,9 @@
 #include <cstdio>   // printf
 #include <math.h>   // the C library's names in the global namespace
 // re_std
-#include "../../../../../inc/re_std/cpp/cmath/cmath"  // <cmath>, tested
-#include "../../../../../inc/re_std/cpp/limits/limits"  // numeric_limits
-#include "../../../../../inc/re_std/cpp/type_traits/is_same.hpp"  // is_same
+#include "../../../../include/re_std/cpp/cmath/cmath"  // <cmath>, tested
+#include "../../../../include/re_std/cpp/limits/limits"  // numeric_limits
+#include "../../../../include/re_std/cpp/type_traits/is_same.hpp"  // is_same
 
 
 // RE_STD_TEST_CONSTANT

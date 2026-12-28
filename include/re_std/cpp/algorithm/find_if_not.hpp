@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              find_if_not.hpp
+* re_std [algorithm]                                             find_if_not.hpp
 *
 * find_if_not algorithm header:
 *   Linear search for the first element in [_first, _last) for which
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/find_if_not.hpp
+* path:      /include/re_std/cpp/algorithm/find_if_not.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

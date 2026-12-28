@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           charconv_exact.hpp
+* re_std [charconv]                                           charconv_exact.hpp
 *
 * The exact conversions of <charconv>, by big numbers:
 *   The first digits of a value, as many as are asked for and rounded once; its
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/charconv_exact.hpp
+* path:      /include/re_std/cpp/charconv/charconv_exact.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

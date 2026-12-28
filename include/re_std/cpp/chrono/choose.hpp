@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   choose.hpp
+* re_std [chrono]                                                     choose.hpp
 *
 * chrono::choose, which of two times is meant:
 *   A time on a wall that is there twice is two times of UTC.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/choose.hpp
+* path:      /include/re_std/cpp/chrono/choose.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

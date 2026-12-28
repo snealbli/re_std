@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  mersenne_twister_engine.hpp
+* re_std [random]                                    mersenne_twister_engine.hpp
 *
 * The engine mersenne_twister_engine, mt19937 and mt19937_64:
 *   M. Matsumoto and T. Nishimura's Mersenne twister: a ring of n words, each
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/mersenne_twister_engine.hpp
+* path:      /include/re_std/cpp/random/mersenne_twister_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

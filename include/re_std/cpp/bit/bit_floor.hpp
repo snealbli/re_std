@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                bit_floor.hpp
+* re_std [bit]                                                     bit_floor.hpp
 *
 * bit_floor header:
 *   The largest power of two not greater than the value; 0 for a zero
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/bit_floor.hpp
+* path:      /include/re_std/cpp/bit/bit_floor.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

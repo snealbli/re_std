@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       ranges
+* re_std [ranges]                                                         ranges
 *
 * ranges umbrella header:
 *   Pulls in every public symbol of the <ranges> module that is
@@ -96,7 +96,7 @@
 * concat_view (needs variant); generator (needs coroutine).
 *
 *
-* path:      /inc/re_std/cpp/ranges/ranges
+* path:      /include/re_std/cpp/ranges/ranges
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.25

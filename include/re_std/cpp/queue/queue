@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                        queue
+* re_std [queue]                                                           queue
 *
 * The umbrella of re_std's <queue>:
 *   queue<Type, Container>, which gives back first what was put in first, and
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/queue/queue
+* path:      /include/re_std/cpp/queue/queue
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

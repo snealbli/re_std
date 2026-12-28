@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       is_unbounded_array.hpp
+* re_std [type_traits]                                    is_unbounded_array.hpp
 *
 * is_unbounded_array trait header:
 *   is_unbounded_array<T>::value is true iff T is an array type of UNKNOWN
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_unbounded_array.hpp
+* path:      /include/re_std/cpp/type_traits/is_unbounded_array.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.27
 *                                                            revised: 2026.12.21

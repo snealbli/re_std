@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      any.hpp
+* re_std [any]                                                           any.hpp
 *
 * any class header:
 *   Constexpr-friendly type-erased value container. A portable alternative
@@ -68,7 +68,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/any/any.hpp
+* path:      /include/re_std/cpp/any/any.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.06
 *                                                            revised: 2026.12.22

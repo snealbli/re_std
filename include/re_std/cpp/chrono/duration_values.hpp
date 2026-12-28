@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          duration_values.hpp
+* re_std [chrono]                                            duration_values.hpp
 *
 * the duration_values trait:
 *   Supplies the three special values - zero, min and max - for a
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_values.hpp
+* path:      /include/re_std/cpp/chrono/duration_values.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             bad_weak_ptr.hpp
+* re_std [memory]                                               bad_weak_ptr.hpp
 *
 * exception type thrown by the shared_ptr(weak_ptr) constructor when
 * the weak_ptr has already expired:
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/bad_weak_ptr.hpp
+* path:      /include/re_std/cpp/memory/bad_weak_ptr.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

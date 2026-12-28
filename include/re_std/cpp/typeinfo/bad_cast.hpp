@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 bad_cast.hpp
+* re_std [typeinfo]                                                 bad_cast.hpp
 *
 * bad_cast exception header:
 *   Surfaces re_std::bad_cast as a using-declaration for std::bad_cast —
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/typeinfo/bad_cast.hpp
+* path:      /include/re_std/cpp/typeinfo/bad_cast.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  forward.hpp
+* re_std [utility]                                                   forward.hpp
 *
 * perfect-forwarding cast utility:
 *   Provides re_std::forward, the canonical cast used in forwarding
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/forward.hpp
+* path:      /include/re_std/cpp/utility/forward.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.04.30
 *                                                            revised: 2026.12.21

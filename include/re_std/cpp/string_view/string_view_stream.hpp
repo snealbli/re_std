@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       string_view_stream.hpp
+* re_std [string_view]                                    string_view_stream.hpp
 *
 * string_view stream operator header:
 *   operator<< writes a view to a stream, in the stream's width and with its
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string_view/string_view_stream.hpp
+* path:      /include/re_std/cpp/string_view/string_view_stream.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      day.hpp
+* re_std [chrono]                                                        day.hpp
 *
 * chrono::day, a day of a month:
 *   A number from 1 to 31, whose type says what it is. It holds any number from
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/day.hpp
+* path:      /include/re_std/cpp/chrono/day.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              zone_format.hpp
+* re_std [chrono]                                                zone_format.hpp
 *
 * The formatters of time zones:
 *   That of a zoned_time, which is that of its time on a wall with the zone's
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zone_format.hpp
+* path:      /include/re_std/cpp/chrono/zone_format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

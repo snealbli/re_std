@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             domain_error.hpp
+* re_std [stdexception]                                         domain_error.hpp
 *
 * domain_error:
 *   <stdexcept> class derived from logic_error; reported when an argument is outside the domain on which an operation is defined. Runtime-provided,
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/domain_error.hpp
+* path:      /include/re_std/cpp/stdexception/domain_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

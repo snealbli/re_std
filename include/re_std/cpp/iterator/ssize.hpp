@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    ssize.hpp
+* re_std [iterator]                                                    ssize.hpp
 *
 * The size of a container or an array, as a number that can be negative:
 *   re_std::ssize(c) is c.size() in a signed type, ptrdiff_t or one that holds
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/ssize.hpp
+* path:      /include/re_std/cpp/iterator/ssize.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                allocator.hpp
+* re_std [memory]                                                  allocator.hpp
 *
 * the canonical default allocator:
 *   re_std::allocator<T> allocates raw memory via ::operator new and
@@ -76,7 +76,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/allocator.hpp
+* path:      /include/re_std/cpp/memory/allocator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.26

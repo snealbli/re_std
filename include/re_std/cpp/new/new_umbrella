@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 new_umbrella
+* re_std [new]                                                      new_umbrella
 *
 * new umbrella header:
 *   Convenience header that #includes every granular module under
@@ -35,7 +35,7 @@
 * should `#include <new>` directly.
 *
 *
-* path:      /inc/re_std/new/new_umbrella
+* path:      /include/re_std/cpp/new/new_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.10.01

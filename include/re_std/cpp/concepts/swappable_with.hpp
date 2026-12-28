@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           swappable_with.hpp
+* re_std [concepts]                                           swappable_with.hpp
 *
 * swappable_with concept header:
 *   TypeA and TypeB are mutually swappable.
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/swappable_with.hpp
+* path:      /include/re_std/cpp/concepts/swappable_with.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

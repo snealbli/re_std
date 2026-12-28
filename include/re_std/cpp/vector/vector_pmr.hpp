@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               vector_pmr.hpp
+* re_std [vector]                                                 vector_pmr.hpp
 *
 * a vector that asks a memory_resource:
 *   pmr::vector<T> is vector<T> with a polymorphic_allocator, and so of one type
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_pmr.hpp
+* path:      /include/re_std/cpp/vector/vector_pmr.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

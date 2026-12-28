@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          transcendentals.hpp
+* re_std [valarray]                                          transcendentals.hpp
 *
 * The functions of a valarray:
 *   abs, the trigonometric and hyperbolic functions, exp, log, log10, pow, sqrt
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/transcendentals.hpp
+* path:      /include/re_std/cpp/valarray/transcendentals.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

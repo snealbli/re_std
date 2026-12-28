@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                monostate.hpp
+* re_std [variant]                                                 monostate.hpp
 *
 * monostate header:
 *   Empty trivial unit type. Used as the first alternative in a
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/monostate.hpp
+* path:      /include/re_std/cpp/variant/monostate.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

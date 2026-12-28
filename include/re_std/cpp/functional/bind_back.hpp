@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                bind_back.hpp
+* re_std [functional]                                              bind_back.hpp
 *
 * bind_back class header:
 *   bind_back(f, args...) - partial application with the bound arguments placed
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/bind_back.hpp
+* path:      /include/re_std/cpp/functional/bind_back.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

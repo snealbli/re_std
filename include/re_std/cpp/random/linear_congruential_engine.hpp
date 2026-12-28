@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               linear_congruential_engine.hpp
+* re_std [random]                                 linear_congruential_engine.hpp
 *
 * The engine linear_congruential_engine, minstd_rand0 and minstd_rand:
 *   One number of state, x, whose next is a x + c to the modulus m. Small and
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/linear_congruential_engine.hpp
+* path:      /include/re_std/cpp/random/linear_congruential_engine.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

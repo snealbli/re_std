@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  nothrow.hpp
+* re_std [new]                                                       nothrow.hpp
 *
 * nothrow tag + constant header:
 *   re_std::nothrow_t (tag type) and re_std::nothrow (constant) are
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/nothrow.hpp
+* path:      /include/re_std/cpp/new/nothrow.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

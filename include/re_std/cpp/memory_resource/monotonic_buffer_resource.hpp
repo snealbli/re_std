@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                monotonic_buffer_resource.hpp
+* re_std [memory_resource]                         monotonic_buffer_resource.hpp
 *
 * memory that is only given, and taken back all at once:
 *   It gives one piece after the other from a buffer, and takes none back until
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/monotonic_buffer_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/monotonic_buffer_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

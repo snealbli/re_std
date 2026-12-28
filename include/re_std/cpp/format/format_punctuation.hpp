@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       format_punctuation.hpp
+* re_std [format]                                         format_punctuation.hpp
 *
 * How a locale writes a number, for the option L:
 *   its point, what parts its figures into groups, how large they are, and its
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_punctuation.hpp
+* path:      /include/re_std/cpp/format/format_punctuation.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

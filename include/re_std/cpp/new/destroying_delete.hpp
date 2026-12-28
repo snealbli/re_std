@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        destroying_delete.hpp
+* re_std [new]                                             destroying_delete.hpp
 *
 * destroying_delete_t tag header:
 *   C++20 destroying_delete_t is a tag type used to mark class-scope
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/destroying_delete.hpp
+* path:      /include/re_std/cpp/new/destroying_delete.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

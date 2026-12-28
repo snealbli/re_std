@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        charconv_internal.hpp
+* re_std [charconv]                                        charconv_internal.hpp
 *
 * What the headers of <charconv> share:
 *   The integer types they compute in, the digits of a base, and a
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/charconv_internal.hpp
+* path:      /include/re_std/cpp/charconv/charconv_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

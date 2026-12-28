@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            month_weekday.hpp
+* re_std [chrono]                                              month_weekday.hpp
 *
 * chrono::month_weekday, the first, second ... of a weekday in a month:
 *   May/Sunday[2], the second Sunday of May.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/month_weekday.hpp
+* path:      /include/re_std/cpp/chrono/month_weekday.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

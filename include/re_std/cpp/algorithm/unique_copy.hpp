@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              unique_copy.hpp
+* re_std [algorithm]                                             unique_copy.hpp
 *
 * unique_copy algorithm header:
 *   Out-of-place sibling of unique. Copies elements from
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/unique_copy.hpp
+* path:      /include/re_std/cpp/algorithm/unique_copy.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               deque_swap.hpp
+* re_std [deque]                                                  deque_swap.hpp
 *
 * The swap of two deques:
 *   by exchanging what they hold, whatever they hold.
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/deque/deque_swap.hpp
+* path:      /include/re_std/cpp/deque/deque_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

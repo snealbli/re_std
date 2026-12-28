@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        string_to_integer.hpp
+* re_std [string]                                          string_to_integer.hpp
 *
 * Integers read from strings:
 *   stoi, stol, stoul, stoll and stoull read the number that a string begins
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_to_integer.hpp
+* path:      /include/re_std/cpp/string/string_to_integer.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

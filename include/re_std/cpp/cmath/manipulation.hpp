@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             manipulation.hpp
+* re_std [cmath]                                                manipulation.hpp
 *
 * the manipulation functions:
 *   copysign, nan, nextafter and nexttoward.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/manipulation.hpp
+* path:      /include/re_std/cpp/cmath/manipulation.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

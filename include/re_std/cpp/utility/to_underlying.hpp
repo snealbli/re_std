@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            to_underlying.hpp
+* re_std [utility]                                             to_underlying.hpp
 *
 * enum-to-underlying-type cast:
 *   Yields the underlying integral value of an enumeration. Equivalent
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/to_underlying.hpp
+* path:      /include/re_std/cpp/utility/to_underlying.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

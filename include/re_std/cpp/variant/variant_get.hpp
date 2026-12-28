@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              variant_get.hpp
+* re_std [variant]                                               variant_get.hpp
 *
 * variant get<I>/get<T> header:
 *   Type-safe access to a variant's active alternative. Throws
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/variant/variant_get.hpp
+* path:      /include/re_std/cpp/variant/variant_get.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

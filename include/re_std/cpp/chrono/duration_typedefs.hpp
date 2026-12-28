@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        duration_typedefs.hpp
+* re_std [chrono]                                          duration_typedefs.hpp
 *
 * the predefined duration typedefs:
 *   nanoseconds through hours (C++11), plus days, weeks, months and years
@@ -54,7 +54,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_typedefs.hpp
+* path:      /include/re_std/cpp/chrono/duration_typedefs.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

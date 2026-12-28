@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           optional_equal.hpp
+* re_std [optional]                                           optional_equal.hpp
 *
 * optional_equal support header:
 *   operator== for optional<T>, in all three overload families.
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/optional/optional_equal.hpp
+* path:      /include/re_std/cpp/optional/optional_equal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

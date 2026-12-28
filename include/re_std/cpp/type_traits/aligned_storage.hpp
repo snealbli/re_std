@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          aligned_storage.hpp
+* re_std [type_traits]                                       aligned_storage.hpp
 *
 * aligned_storage trait:
 *   Yields `type` as a POD type suitable for use as uninitialized storage
@@ -54,7 +54,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/aligned_storage.hpp
+* path:      /include/re_std/cpp/type_traits/aligned_storage.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

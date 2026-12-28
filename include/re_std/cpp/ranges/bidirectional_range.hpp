@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      bidirectional_range.hpp
+* re_std [ranges]                                        bidirectional_range.hpp
 *
 * bidirectional_range concept-trait header:
 *   Provides the C++20 bidirectional_range concept as a SFINAE-
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/bidirectional_range.hpp
+* path:      /include/re_std/cpp/ranges/bidirectional_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.24

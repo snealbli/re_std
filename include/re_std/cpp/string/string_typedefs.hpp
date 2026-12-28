@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          string_typedefs.hpp
+* re_std [string]                                            string_typedefs.hpp
 *
 * The strings of the standard's characters:
 *   string, wstring, and u16string and u32string from C++11, where char16_t and
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_typedefs.hpp
+* path:      /include/re_std/cpp/string/string_typedefs.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

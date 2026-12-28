@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  year_month_weekday_last.hpp
+* re_std [chrono]                                    year_month_weekday_last.hpp
 *
 * chrono::year_month_weekday_last, the last of a weekday in a month of a year:
 *   2026y/May/Monday[last]. It converts to a sys_days.
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/year_month_weekday_last.hpp
+* path:      /include/re_std/cpp/chrono/year_month_weekday_last.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

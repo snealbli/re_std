@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     cref.hpp
+* re_std [functional]                                                   cref.hpp
 *
 * cref function header:
 * function: factory producing `reference_wrapper<const Type>`.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/cref.hpp
+* path:      /include/re_std/cpp/functional/cref.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

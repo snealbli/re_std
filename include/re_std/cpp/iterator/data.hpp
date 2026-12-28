@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     data.hpp
+* re_std [iterator]                                                     data.hpp
 *
 * data function header:
 * data(c) returns a pointer to the contiguous storage backing the
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/data.hpp
+* path:      /include/re_std/cpp/iterator/data.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

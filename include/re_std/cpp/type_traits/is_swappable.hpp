@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             is_swappable.hpp
+* re_std [type_traits]                                          is_swappable.hpp
 *
 * is_swappable trait:
 *   true_type if objects of type Type can be swapped with each other via
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_swappable.hpp
+* path:      /include/re_std/cpp/type_traits/is_swappable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           overflow_error.hpp
+* re_std [stdexception]                                       overflow_error.hpp
 *
 * overflow_error:
 *   <stdexcept> class derived from runtime_error; reported on arithmetic overflow. Runtime-provided,
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/overflow_error.hpp
+* path:      /include/re_std/cpp/stdexception/overflow_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          random_internal.hpp
+* re_std [random]                                            random_internal.hpp
 *
 * What every part of <random> is written with:
 *   Arithmetic in the widest unsigned integer the build can spell, and in two of
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/random_internal.hpp
+* path:      /include/re_std/cpp/random/random_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

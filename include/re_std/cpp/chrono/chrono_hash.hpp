@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              chrono_hash.hpp
+* re_std [chrono]                                                chrono_hash.hpp
 *
 * The hashes of <chrono>:
 *   So that a duration, a time or a date can be a key of an unordered container.
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_hash.hpp
+* path:      /include/re_std/cpp/chrono/chrono_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

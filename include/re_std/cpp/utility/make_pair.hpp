@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                make_pair.hpp
+* re_std [utility]                                                 make_pair.hpp
 *
 * pair factory function:
 *   Constructs a `pair` deducing element types from arguments.
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/utility/make_pair.hpp
+* path:      /include/re_std/cpp/utility/make_pair.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.04.30
 *                                                            revised: 2026.12.21

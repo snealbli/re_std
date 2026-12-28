@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   gslice.hpp
+* re_std [valarray]                                                   gslice.hpp
 *
 * The class gslice:
 *   Which elements of a valarray, in several dimensions: from one on, so many
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/gslice.hpp
+* path:      /include/re_std/cpp/valarray/gslice.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

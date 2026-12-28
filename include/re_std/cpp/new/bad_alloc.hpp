@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                bad_alloc.hpp
+* re_std [new]                                                     bad_alloc.hpp
 *
 * bad_alloc re-export header:
 *   re_std::bad_alloc is a using-alias for std::bad_alloc — the
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/bad_alloc.hpp
+* path:      /include/re_std/cpp/new/bad_alloc.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            tuple_compare.hpp
+* re_std [tuple]                                               tuple_compare.hpp
 *
 * tuple comparison operators header:
 *   Provides ==, !=, <, <=, >, >= for re_std::tuple. Comparison is
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_compare.hpp
+* path:      /include/re_std/cpp/tuple/tuple_compare.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

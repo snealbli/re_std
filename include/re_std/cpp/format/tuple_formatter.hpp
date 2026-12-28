@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          tuple_formatter.hpp
+* re_std [format]                                            tuple_formatter.hpp
 *
 * How a pair or a tuple is written:
 *   (1, "one"): its elements, each with no option, strings and characters
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/tuple_formatter.hpp
+* path:      /include/re_std/cpp/format/tuple_formatter.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

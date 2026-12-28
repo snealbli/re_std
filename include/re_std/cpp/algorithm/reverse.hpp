@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  reverse.hpp
+* re_std [algorithm]                                                 reverse.hpp
 *
 * reverse algorithm header:
 *   In-place reversal of the elements in [_first, _last). Walks
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/reverse.hpp
+* path:      /include/re_std/cpp/algorithm/reverse.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

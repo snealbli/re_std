@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         weights_internal.hpp
+* re_std [random]                                           weights_internal.hpp
 *
 * Weighted choice, for discrete_distribution and the two piecewise ones:
 *   Weights scaled to a sum of 1 and their running sums, in which a number in
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/weights_internal.hpp
+* path:      /include/re_std/cpp/random/weights_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

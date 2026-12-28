@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             system_error.hpp
+* re_std [system_error]                                         system_error.hpp
 *
 * the system_error exception type (re-export):
 *   system_error is the exception thrown for error_code-bearing failures;
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/system_error.hpp
+* path:      /include/re_std/cpp/system_error/system_error.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

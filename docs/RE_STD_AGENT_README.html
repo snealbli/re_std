@@ -234,7 +234,7 @@ Implementation Guide</h1>
 <blockquote>
 <p><strong>Last updated:</strong> 2026-12-24, against the tree at
 fa5de1993. <strong>For:</strong> whoever writes or changes a header
-under <code>inc/re_std/</code>. <strong>What is true now:</strong>
+under <code>include/re_std/</code>. <strong>What is true now:</strong>
 counts, floors and known defects are measured, and live in <a
 href="re_std_modules.html">re_std_modules.html</a> and <a
 href="re_std_compatibility.html">re_std_compatibility.html</a>. This
@@ -252,7 +252,7 @@ is re_std's own class at C++17 too, with one behaviour on every library.
 The exceptions are the entities the language or the runtime owns, which
 are re-exported (see <em>Marking re-exports</em>).</p>
 <p>It <strong>stands on its own</strong>. Nothing under
-<code>inc/re_std/</code> includes a file outside it. Its macros are
+<code>include/re_std/</code> includes a file outside it. Its macros are
 spelled <code>RE_STD_</code>, never <code>D_</code>, and its
 configuration is its own.</p>
 <h3 id="goals-in-priority-order">Goals, in priority order</h3>
@@ -273,7 +273,7 @@ whose rules the body meets.</li>
 </ol>
 <hr />
 <h2 id="layout">Layout</h2>
-<pre><code>inc/re_std/
+<pre><code>include/re_std/
 ├── config.h             configuration C and C++ both read
 ├── config.hpp           configuration only C++ needs; includes config.h
 ├── c/
@@ -282,10 +282,10 @@ whose rules the body meets.</li>
     ├── &lt;module&gt;/&lt;symbol&gt;.hpp    one facility each
     └── &lt;module&gt;/&lt;umbrella&gt;      every header of the module
 
-src/re_std/c/cstdint/dstdint.c   dstdint.h&#39;s compile-time checks
-tests/re_std/                    the suites
-docs/re_std/                     these pages, the catalogue, the workbooks
-scripts/re_std/                  the workbook tool, measure_re_std.py,
+src/c/cstdint/dstdint.c   dstdint.h&#39;s compile-time checks
+tests/                    the suites
+docs/                     these pages, the catalogue, the workbooks
+scripts/                  the workbook tool, measure_re_std.py,
                                  port_math_kernels.py,
                                  gen_charconv_powers.py,
                                  gen_format_characters.py,
@@ -698,13 +698,13 @@ or <code>constant_real</code>.</p></li>
 </ul>
 <p><strong>Not edited here:</strong> <code>kernel_*.hpp</code>, in
 <code>cmath/</code> and <code>complex/</code>.
-<code>scripts/re_std/port_math_kernels.py</code> writes them from
+<code>scripts/port_math_kernels.py</code> writes them from
 djinterp's math module. Fix a kernel there and run the script. Where that
 text computes a NaN, which no constant expression may, its
 <code>COMPLEX_MENDS</code> has the NaN returned instead, and the script
 stops once a change there is no longer needed. Nor
 <code>charconv/charconv_powers.hpp</code>, which
-<code>scripts/re_std/gen_charconv_powers.py</code> writes,
+<code>scripts/gen_charconv_powers.py</code> writes,
 <code>format/format_characters.hpp</code>, which
 <code>gen_format_characters.py</code> writes from Unicode's data,
 <code>chrono/leap_second_table.hpp</code>, which
@@ -713,7 +713,7 @@ database, or <code>chrono/windows_zones.hpp</code>, which
 <code>gen_chrono_windows_zones.py</code> writes from CLDR's
 <code>windowsZones.xml</code>. All five scripts take
 <code>--check</code>. The data of the two that come from Unicode is under
-its licence, in <code>docs/re_std/unicode_license_v3.txt</code>, which has
+its licence, in <code>docs/unicode_license_v3.txt</code>, which has
 to go with it.</p>
 <h3 id="names-a-macro-may-have">Names a macro may have</h3>
 <p><code>&lt;windows.h&gt;</code> defines <code>near</code>,
@@ -722,7 +722,7 @@ to go with it.</p>
 compile after it, so take another, and write
 <code>(limits::max)()</code>, where a class declares a <code>min</code>
 or <code>max</code> of its own too.
-<code>tests/unintegrated/re_std/cpp/macro_names_tests.cpp</code> reads
+<code>tests/unintegrated/cpp/macro_names_tests.cpp</code> reads
 every umbrella after those words: add a new one to it. It takes in the
 standard library first, for libstdc++ undefines <code>min</code> and
 <code>max</code> at the first of its headers and hides the fault from a
@@ -900,7 +900,7 @@ and <code>chrono/zone_format.hpp</code> do the same, and so do
 modules.</strong> <code>&lt;tuple&gt;</code> and <code>&lt;map&gt;</code>
 had an <code>internal::tuple_parts</code> each, and only a program with
 both did not compile. Look for a name in the whole of
-<code>inc/re_std</code> before you give it.</li>
+<code>include/re_std</code> before you give it.</li>
 <li><strong>Ask a class for its base by a pointer.</strong>
 <code>is_base_of&lt;Base, Type&gt;</code> stops the compiler where Type
 is not whole yet, as an element of a tuple need not be;
@@ -927,7 +927,7 @@ href="MODULE_WORKFLOW.html">MODULE_WORKFLOW.html</a>.</li>
 floor is C++98.</li>
 <li>Write the header, the banner first.</li>
 <li>Add it to the module's umbrella.</li>
-<li>Add a line to <code>scripts/re_std/measure_probes.txt</code> that
+<li>Add a line to <code>scripts/measure_probes.txt</code> that
 uses it, and check the line on std with <code>--against-std</code>.</li>
 <li>Run <code>measure_re_std.py</code>, <code>check_style.py</code> and
 the ladder.</li>

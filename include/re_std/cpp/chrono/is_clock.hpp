@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 is_clock.hpp
+* re_std [chrono]                                                   is_clock.hpp
 *
 * the is_clock trait:
 *   True if Type meets the Cpp17Clock requirements - that is, if it has
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/is_clock.hpp
+* path:      /include/re_std/cpp/chrono/is_clock.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

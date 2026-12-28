@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    is_trivially_copyable.hpp
+* re_std [type_traits]                                 is_trivially_copyable.hpp
 *
 * is_trivially_copyable trait header:
 *   is_trivially_copyable<T>::value is true iff T may be copied by copying
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_trivially_copyable.hpp
+* path:      /include/re_std/cpp/type_traits/is_trivially_copyable.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

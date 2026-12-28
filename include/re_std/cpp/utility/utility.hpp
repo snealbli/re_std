@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  utility.hpp
+* re_std [utility]                                                   utility.hpp
 *
 * umbrella header for re_std's <utility> implementation.
 *
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/utility/utility.hpp
+* path:      /include/re_std/cpp/utility/utility.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.09
 *                                                            revised: 2026.12.26

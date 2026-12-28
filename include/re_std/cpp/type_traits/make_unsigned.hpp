@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            make_unsigned.hpp
+* re_std [type_traits]                                         make_unsigned.hpp
 *
 * make_unsigned trait header:
 *   Yields the unsigned integral type corresponding to Type. Per
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/make_unsigned.hpp
+* path:      /include/re_std/cpp/type_traits/make_unsigned.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

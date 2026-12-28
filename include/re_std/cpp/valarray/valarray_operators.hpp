@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       valarray_operators.hpp
+* re_std [valarray]                                       valarray_operators.hpp
 *
 * The operators of two operands, for valarray:
 *   Element by element, of two arrays or of an array and a value on either side.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/valarray/valarray_operators.hpp
+* path:      /include/re_std/cpp/valarray/valarray_operators.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

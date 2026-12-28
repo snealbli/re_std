@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       calendar_operators.hpp
+* re_std [chrono]                                         calendar_operators.hpp
 *
 * The stroke that makes dates:
 *   2026y/December/24, December/24/2026 and 24d/December/2026 are one date, in
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/calendar_operators.hpp
+* path:      /include/re_std/cpp/chrono/calendar_operators.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

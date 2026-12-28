@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              repeat_view.hpp
+* re_std [ranges]                                                repeat_view.hpp
 *
 * repeat_view header:
 *   Provides the C++23 repeat adaptor. repeat_view<T, Bound> yields
@@ -46,7 +46,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/repeat_view.hpp
+* path:      /include/re_std/cpp/ranges/repeat_view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

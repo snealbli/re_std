@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   vprint.hpp
+* re_std [print]                                                      vprint.hpp
 *
 * Print with arguments that are kept already:
 *   vprint_unicode and vprint_nonunicode take a format string of any kind and
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/print/vprint.hpp
+* path:      /include/re_std/cpp/print/vprint.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    floor.hpp
+* re_std [chrono]                                                      floor.hpp
 *
 * chrono::floor for durations and time_points:
 *   Converts to a coarser precision, always rounding TOWARD NEGATIVE
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/floor.hpp
+* path:      /include/re_std/cpp/chrono/floor.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

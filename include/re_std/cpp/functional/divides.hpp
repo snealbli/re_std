@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  divides.hpp
+* re_std [functional]                                                divides.hpp
 *
 * divides class header:
 * function object: division (binary /).
@@ -19,7 +19,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/divides.hpp
+* path:      /include/re_std/cpp/functional/divides.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.21

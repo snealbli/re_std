@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       string_to_floating.hpp
+* re_std [string]                                         string_to_floating.hpp
 *
 * Floating-point numbers read from strings:
 *   stof, stod and stold read the number that a string begins with, past any
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_to_floating.hpp
+* path:      /include/re_std/cpp/string/string_to_floating.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

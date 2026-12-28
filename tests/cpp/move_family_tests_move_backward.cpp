@@ -1,9 +1,9 @@
 /*******************************************************************************
-* djinterp [re_std]                          move_family_tests_move_backward.cpp
+* re_std [core]                              move_family_tests_move_backward.cpp
 *
 *
 * requires:  C++20
-* path:      /tests/re_std/cpp/move_family_tests_move_backward.cpp
+* path:      /tests/cpp/move_family_tests_move_backward.cpp
 * link(s):   TBA
 * author(s): TBA                                                    created: TBA
 *                                                            revised: 2026.12.21

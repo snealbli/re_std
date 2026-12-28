@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    empty.hpp
+* re_std [iterator]                                                    empty.hpp
 *
 * empty function header:
 * empty(c) returns true iff the container is empty. For containers
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/empty.hpp
+* path:      /include/re_std/cpp/iterator/empty.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                   is_nothrow_invocable_r.hpp
+* re_std [type_traits]                                is_nothrow_invocable_r.hpp
 *
 * is_nothrow_invocable_r trait:
 *   true_type if is_invocable_r<R, F, Args...> is true_type AND the entire
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_nothrow_invocable_r.hpp
+* path:      /include/re_std/cpp/type_traits/is_nothrow_invocable_r.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.21

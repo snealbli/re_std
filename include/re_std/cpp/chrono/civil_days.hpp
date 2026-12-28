@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               civil_days.hpp
+* re_std [chrono]                                                 civil_days.hpp
 *
 * From a date to a count of days, and back:
 *   The Gregorian calendar, run on in both directions without an end, as the
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/civil_days.hpp
+* path:      /include/re_std/cpp/chrono/civil_days.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

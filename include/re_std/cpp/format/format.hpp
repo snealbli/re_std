@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   format.hpp
+* re_std [format]                                                     format.hpp
 *
 * Text made of values:
 *   format("{} is {:.2f}", name, value) gives a string where each {} is an
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format.hpp
+* path:      /include/re_std/cpp/format/format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

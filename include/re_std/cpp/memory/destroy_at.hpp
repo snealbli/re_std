@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               destroy_at.hpp
+* re_std [memory]                                                 destroy_at.hpp
 *
 * explicit destructor call, normalised to look like a function call:
 *   re_std::destroy_at(_p) calls _p->~T(). For arrays (C++20+),
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/destroy_at.hpp
+* path:      /include/re_std/cpp/memory/destroy_at.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.21

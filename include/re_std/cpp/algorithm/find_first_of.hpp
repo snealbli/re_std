@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            find_first_of.hpp
+* re_std [algorithm]                                           find_first_of.hpp
 *
 * find_first_of algorithm header:
 *   Returns the first iterator in [_first1, _last1) whose element
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/find_first_of.hpp
+* path:      /include/re_std/cpp/algorithm/find_first_of.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

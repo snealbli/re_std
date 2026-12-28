@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         nested_exception.hpp
+* re_std [exception]                                        nested_exception.hpp
 *
 * nested_exception:
 *   a mixin whose constructor captures current_exception(), enabling the
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/exception/nested_exception.hpp
+* path:      /include/re_std/cpp/exception/nested_exception.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              nth_element.hpp
+* re_std [algorithm]                                             nth_element.hpp
 *
 * nth_element algorithm header:
 *   Partially-sorts [_first, _last) such that the element at _nth is
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/nth_element.hpp
+* path:      /include/re_std/cpp/algorithm/nth_element.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

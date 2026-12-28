@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         vector_bool_hash.hpp
+* re_std [vector]                                           vector_bool_hash.hpp
 *
 * The hash of a vector<bool>:
 *   of all its bits, by the word, and of how many they are.
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_bool_hash.hpp
+* path:      /include/re_std/cpp/vector/vector_bool_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             is_invocable.hpp
+* re_std [type_traits]                                          is_invocable.hpp
 *
 * is_invocable trait:
 *   true_type if INVOKE(F, Args...) is a well-formed expression in
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_invocable.hpp
+* path:      /include/re_std/cpp/type_traits/is_invocable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.29
 *                                                            revised: 2026.12.21

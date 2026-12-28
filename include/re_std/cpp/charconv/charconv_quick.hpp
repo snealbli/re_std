@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           charconv_quick.hpp
+* re_std [charconv]                                           charconv_quick.hpp
 *
 * The fast paths of <charconv>, by one multiplication with a power of ten:
 *   The shortest digits of a float or a double, up to 17 digits of any value of
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/charconv/charconv_quick.hpp
+* path:      /include/re_std/cpp/charconv/charconv_quick.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

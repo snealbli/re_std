@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           cmath_internal.hpp
+* re_std [cmath]                                              cmath_internal.hpp
 *
 * cmath module internals header:
 *   What the functions of <cmath> share. No public symbols.
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/cmath_internal.hpp
+* path:      /include/re_std/cpp/cmath/cmath_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               stack_swap.hpp
+* re_std [stack]                                                  stack_swap.hpp
 *
 * The swap of two stacks:
 *   by exchanging their containers, whatever they hold.
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stack/stack_swap.hpp
+* path:      /include/re_std/cpp/stack/stack_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

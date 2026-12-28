@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     view.hpp
+* re_std [ranges]                                                       view.hpp
 *
 * view concept-trait header:
 *   Provides the C++20 view concept as a SFINAE-detection trait.
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/view.hpp
+* path:      /include/re_std/cpp/ranges/view.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

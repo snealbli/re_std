@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  t_dstdint.c
+* re_std [cstdint]                                                   t_dstdint.c
 *
 *   Conformance harness for dstdint.h. Builds as C (C99 and later) and as C++
 * (C++98 and later), on either backend - the platform's headers or the
@@ -24,11 +24,11 @@
 *
 *   Build (from the repo root), at any language level from C99 or C++98:
 *     cc  -std=c99   -Wall -Wextra -Wformat=2 -Werror                         \
-*         src/re_std/c/cstdint/dstdint.c tests/re_std/c/cstdint/t_dstdint.c \
+*         src/c/cstdint/dstdint.c tests/c/cstdint/t_dstdint.c \
 *         -o t_dstdint
 *     c++ -std=c++98 -pedantic-errors -DRE_STD_CFG_ISO_STRICT=1                \
 *         -Wall -Wextra -Wformat=2 -Werror -x c++                             \
-*         src/re_std/c/cstdint/dstdint.c tests/re_std/c/cstdint/t_dstdint.c \
+*         src/c/cstdint/dstdint.c tests/c/cstdint/t_dstdint.c \
 *         -o t_dstdint
 *   and, for the header's own definitions in C:
 *     cc  -std=c11 -DRE_STD_CFG_STDINT_BACKEND=RE_STD_CFG_STDINT_BACKEND_OWN \
@@ -36,18 +36,18 @@
 *   and, for a cross target:
 *     clang --target=arm-none-eabi -ffreestanding -nostdlibinc -fsyntax-only  \
 *           -Wformat -Werror -DT_DSTDINT_FREESTANDING                         \
-*           tests/re_std/c/cstdint/t_dstdint.c
+*           tests/c/cstdint/t_dstdint.c
 *   scripts/ci/check_dstdint.sh runs the whole matrix, these builds with
 * dstdint.c's own, and CI runs it on every push and pull request.
 *   Built with -DT_DSTDINT_DTEST and DTest's C face
 * (src/djinterp/modules/test/c/test_suite.c), as the leaf
-* build/cmake/config/testing/re_std/c/cstdint builds it, the harness is a
+* tests/c/cstdint builds it, the harness is a
 * DTest suite: the same checks, recorded in the suite and reported in its
 * table, with the build's profile as the module's note.
 *
 *
 * requires:  C17
-* path:      /tests/re_std/c/cstdint/t_dstdint.c
+* path:      /tests/c/cstdint/t_dstdint.c
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.09.29
 *                                                            revised: 2026.12.19
@@ -60,15 +60,15 @@
     #include <string.h>  // strcmp
 #endif  // T_DSTDINT_FREESTANDING
 // re_std
-#include "../../../../inc/re_std/c/cstdint/dstdint.h"  // module under test
+#include "../../../include/re_std/c/cstdint/dstdint.h"  // module under test
 // djinterp
-#include "../../../../inc/djinterp/env/env.h"  // D_ENV_LANG_USING_CPP,
-                                               // D_ENV_LANG_C_STANDARD
+#include <djinterp/env/env.h>  // D_ENV_LANG_USING_CPP,
+                               // D_ENV_LANG_C_STANDARD
 // DTest, when the leaf builds the harness as a suite (T_DSTDINT_DTEST); after
 // the header under test, so the header is read as a standalone build reads it
 #if ( defined(T_DSTDINT_DTEST) &&                                             \
       !defined(T_DSTDINT_FREESTANDING) )
-    #include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // C face
+    #include <djinterp/modules/test/c/test_suite.h>  // C face
 #endif
 
 // <stdio.h> and <string.h> come before the header. Where they bring the

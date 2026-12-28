@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             chrono_parse.hpp
+* re_std [chrono]                                               chrono_parse.hpp
 *
 * chrono::parse and from_stream, a time read from a stream:
 *   stream >> parse("%F %T", time). The conversions are those of a format
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_parse.hpp
+* path:      /include/re_std/cpp/chrono/chrono_parse.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

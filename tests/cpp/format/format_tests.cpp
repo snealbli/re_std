@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             format_tests.cpp
+* re_std [format]                                               format_tests.cpp
 *
 *   re_std's <format>: every type and every option of a field, the strings that
 * are refused, ranges, pairs and tuples, formatters of a program's own, the
@@ -11,7 +11,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/format/format_tests.cpp
+* path:      /tests/cpp/format/format_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23
@@ -36,13 +36,13 @@
     #include <random>  // std::mt19937
 #endif
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/format/format"  // the module
-#include "../../../../inc/re_std/cpp/format/format_locale.hpp"  // with a locale
-#include "../../../../inc/re_std/cpp/tuple/tuple"           // tuple
-#include "../../../../inc/re_std/cpp/utility/make_pair.hpp"  // make_pair
+#include "../../../include/re_std/cpp/format/format"  // the module
+#include "../../../include/re_std/cpp/format/format_locale.hpp"  // with a locale
+#include "../../../include/re_std/cpp/tuple/tuple"           // tuple
+#include "../../../include/re_std/cpp/utility/make_pair.hpp"  // make_pair
 
 
 NS_DJINTERP

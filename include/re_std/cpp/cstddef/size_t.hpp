@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   size_t.hpp
+* re_std [cstddef]                                                    size_t.hpp
 *
 * size_t typedef (identity-preserving re-export):
 *   size_t is the type `sizeof` yields. The language, not the library,
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cstddef/size_t.hpp
+* path:      /include/re_std/cpp/cstddef/size_t.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

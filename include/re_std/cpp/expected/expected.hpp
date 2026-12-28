@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 expected.hpp
+* re_std [expected]                                                 expected.hpp
 *
 * expected class header:
 *   re_std's back-port of std::expected<T, E> — a discriminated union
@@ -65,7 +65,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/expected.hpp
+* path:      /include/re_std/cpp/expected/expected.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.22

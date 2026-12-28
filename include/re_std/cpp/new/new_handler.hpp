@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              new_handler.hpp
+* re_std [new]                                                   new_handler.hpp
 *
 * new_handler facility header:
 *   The new-handler is the function called by operator new when
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/new/new_handler.hpp
+* path:      /include/re_std/cpp/new/new_handler.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.21

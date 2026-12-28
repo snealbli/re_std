@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              is_compound.hpp
+* re_std [type_traits]                                           is_compound.hpp
 *
 * is_compound trait header:
 *   Yields true_type if Type is a compound type, false_type otherwise.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_compound.hpp
+* path:      /include/re_std/cpp/type_traits/is_compound.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

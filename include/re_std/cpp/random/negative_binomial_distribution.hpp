@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                           negative_binomial_distribution.hpp
+* re_std [random]                             negative_binomial_distribution.hpp
 *
 * The class template negative_binomial_distribution:
 *   How many trials fail before the k-th that succeeds, each succeeding with
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/negative_binomial_distribution.hpp
+* path:      /include/re_std/cpp/random/negative_binomial_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

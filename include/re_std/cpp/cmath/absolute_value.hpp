@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           absolute_value.hpp
+* re_std [cmath]                                              absolute_value.hpp
 *
 * the absolute value, abs and fabs:
 *   abs IS std's, AS IT IS IN <cstdlib>. Its overloads for integers and for
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/absolute_value.hpp
+* path:      /include/re_std/cpp/cmath/absolute_value.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

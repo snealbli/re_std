@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            string_number.hpp
+* re_std [string]                                              string_number.hpp
 *
 * What the numbers in strings share:
 *   the report of a text that is no number, and the reading of what a number
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_number.hpp
+* path:      /include/re_std/cpp/string/string_number.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

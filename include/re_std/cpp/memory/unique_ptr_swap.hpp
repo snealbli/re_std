@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          unique_ptr_swap.hpp
+* re_std [memory]                                            unique_ptr_swap.hpp
 *
 * non-member ADL swap overload for unique_ptr:
 *   re_std::swap(_lhs, _rhs) delegates to _lhs.swap(_rhs).
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/unique_ptr_swap.hpp
+* path:      /include/re_std/cpp/memory/unique_ptr_swap.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

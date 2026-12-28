@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 midpoint.hpp
+* re_std [numeric]                                                  midpoint.hpp
 *
 * midpoint algorithm header:
 * midpoint(_a, _b) returns the average of _a and _b without overflow.
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/midpoint.hpp
+* path:      /include/re_std/cpp/numeric/midpoint.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.22

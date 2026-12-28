@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  numbers.hpp
+* re_std [numbers]                                                   numbers.hpp
 *
 * numbers header:
 *   The thirteen mathematical constants, each as a variable template
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/numbers/numbers.hpp
+* path:      /include/re_std/cpp/numbers/numbers.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

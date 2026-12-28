@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               file_clock.hpp
+* re_std [chrono]                                                 file_clock.hpp
 *
 * chrono::file_clock, the clock of files' times:
 *   What the times of files are counted by. The standard leaves its epoch to the
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/file_clock.hpp
+* path:      /include/re_std/cpp/chrono/file_clock.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

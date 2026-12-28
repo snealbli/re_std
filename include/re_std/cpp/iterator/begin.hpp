@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    begin.hpp
+* re_std [iterator]                                                    begin.hpp
 *
 * free-function begin(container) - the canonical way to start a range
 * iteration in generic code. Three overload categories:
@@ -40,7 +40,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/begin.hpp
+* path:      /include/re_std/cpp/iterator/begin.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

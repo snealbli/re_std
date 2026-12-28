@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            bad_exception.hpp
+* re_std [exception]                                           bad_exception.hpp
 *
 * the bad_exception type:
 *   re_std::bad_exception is thrown by the runtime when exception
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/exception/bad_exception.hpp
+* path:      /include/re_std/cpp/exception/bad_exception.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

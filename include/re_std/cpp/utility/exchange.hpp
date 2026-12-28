@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 exchange.hpp
+* re_std [utility]                                                  exchange.hpp
 *
 * value-replacing utility:
 *   Provides re_std::exchange, which replaces the value of an object
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/exchange.hpp
+* path:      /include/re_std/cpp/utility/exchange.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

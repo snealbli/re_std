@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              rotate_copy.hpp
+* re_std [algorithm]                                             rotate_copy.hpp
 *
 * rotate_copy algorithm header:
 *   Out-of-place sibling of rotate. Copies [_middle, _last) followed
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/rotate_copy.hpp
+* path:      /include/re_std/cpp/algorithm/rotate_copy.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

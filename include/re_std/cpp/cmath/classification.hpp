@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           classification.hpp
+* re_std [cmath]                                              classification.hpp
 *
 * the floating-point classification functions:
 *   fpclassify, isfinite, isinf, isnan, isnormal and signbit.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/classification.hpp
+* path:      /include/re_std/cpp/cmath/classification.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

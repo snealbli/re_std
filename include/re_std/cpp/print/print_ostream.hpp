@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            print_ostream.hpp
+* re_std [print]                                               print_ostream.hpp
 *
 * Print to a std::ostream:
 *   print(stream, "{}", value) and println write to a stream what they write to
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/print/print_ostream.hpp
+* path:      /include/re_std/cpp/print/print_ostream.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

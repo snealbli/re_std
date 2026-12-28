@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               make_tuple.hpp
+* re_std [tuple]                                                  make_tuple.hpp
 *
 * make_tuple factory header:
 *   Creates a tuple object, deducing element types from the arguments
@@ -41,7 +41,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/make_tuple.hpp
+* path:      /include/re_std/cpp/tuple/make_tuple.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.21

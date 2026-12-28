@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    dstdint.h
+* re_std [cstdint]                                                     dstdint.h
 *
 * Portable fixed-width integer types: the <stdint.h> interface, with the format
 * macros of <inttypes.h>, at every language level re_std supports.
@@ -79,7 +79,7 @@
 *
 * requires:  C99   <--> C23, or
 *            C++98 <--> C++26
-* path:      /inc/re_std/c/cstdint/dstdint.h
+* path:      /include/re_std/c/cstdint/dstdint.h
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.09.29
 *                                                            revised: 2026.12.11

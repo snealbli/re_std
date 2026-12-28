@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               owner_less.hpp
+* re_std [memory]                                                 owner_less.hpp
 *
 * owner_less class header:
 * control-block-based strict-weak ordering predicate for shared_ptr
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/owner_less.hpp
+* path:      /include/re_std/cpp/memory/owner_less.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          strong_ordering.hpp
+* re_std [compare]                                           strong_ordering.hpp
 *
 * strong_ordering class header:
 *   The strongest C++20 comparison category. Represents a total
@@ -55,7 +55,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/compare/strong_ordering.hpp
+* path:      /include/re_std/cpp/compare/strong_ordering.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.22

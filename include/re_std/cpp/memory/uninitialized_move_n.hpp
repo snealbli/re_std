@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     uninitialized_move_n.hpp
+* re_std [memory]                                       uninitialized_move_n.hpp
 *
 * sized variant of uninitialized_move.
 *
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_move_n.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_move_n.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

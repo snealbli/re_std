@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 as_const.hpp
+* re_std [utility]                                                  as_const.hpp
 *
 * const-view cast utility:
 *   Provides re_std::as_const, which returns a const reference to its
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/as_const.hpp
+* path:      /include/re_std/cpp/utility/as_const.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

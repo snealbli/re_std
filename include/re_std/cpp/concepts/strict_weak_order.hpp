@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        strict_weak_order.hpp
+* re_std [concepts]                                        strict_weak_order.hpp
 *
 * strict_weak_order concept header:
 *   Rel is a relation that is (semantically) a strict weak ordering.
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/strict_weak_order.hpp
+* path:      /include/re_std/cpp/concepts/strict_weak_order.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

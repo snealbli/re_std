@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      array_tuple_element.hpp
+* re_std [array]                                         array_tuple_element.hpp
 *
 * array tuple_element specialization header:
 *   Specialises re_std::tuple_element for array<Type, Size>:
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/array/array_tuple_element.hpp
+* path:      /include/re_std/cpp/array/array_tuple_element.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.22

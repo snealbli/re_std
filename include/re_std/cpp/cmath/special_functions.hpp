@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        special_functions.hpp
+* re_std [cmath]                                           special_functions.hpp
 *
 * the mathematical special functions:
 *   The twenty-one functions C++17 took from ISO 29124, each with an f and an l
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/special_functions.hpp
+* path:      /include/re_std/cpp/cmath/special_functions.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.23

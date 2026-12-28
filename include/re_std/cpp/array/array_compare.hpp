@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            array_compare.hpp
+* re_std [array]                                               array_compare.hpp
 *
 * array comparison operators header:
 *   Provides the six legacy relational operators for array<Type, Size>:
@@ -45,7 +45,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/array/array_compare.hpp
+* path:      /include/re_std/cpp/array/array_compare.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

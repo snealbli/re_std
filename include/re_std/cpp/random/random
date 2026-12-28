@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                       random
+* re_std [random]                                                         random
 *
 * <random>, complete:
 *   Every header of re_std's random module: the engines and the adaptors, the
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/random
+* path:      /include/re_std/cpp/random/random
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

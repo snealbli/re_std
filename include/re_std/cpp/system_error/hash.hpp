@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     hash.hpp
+* re_std [system_error]                                                 hash.hpp
 *
 * re_std::hash specialisations for error_code / error_condition:
 *   the functional module defers hash<error_code> and
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/system_error/hash.hpp
+* path:      /include/re_std/cpp/system_error/hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21

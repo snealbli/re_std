@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         next_permutation.hpp
+* re_std [algorithm]                                        next_permutation.hpp
 *
 * next_permutation algorithm header:
 *   Rearranges [_first, _last) into the next permutation in
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/next_permutation.hpp
+* path:      /include/re_std/cpp/algorithm/next_permutation.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.24
 *                                                            revised: 2026.12.21

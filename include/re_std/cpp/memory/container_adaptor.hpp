@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        container_adaptor.hpp
+* re_std [memory]                                          container_adaptor.hpp
 *
 * What the container adaptors share:
 *   stack, queue and priority_queue are a container with another face. This has
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_adaptor.hpp
+* path:      /include/re_std/cpp/memory/container_adaptor.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

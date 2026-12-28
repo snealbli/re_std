@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      normal_distribution.hpp
+* re_std [random]                                        normal_distribution.hpp
 *
 * The class template normal_distribution:
 *   The bell curve: numbers about a mean, two in three of them within one
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/normal_distribution.hpp
+* path:      /include/re_std/cpp/random/normal_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

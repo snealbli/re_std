@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      gcd.hpp
+* re_std [numeric]                                                       gcd.hpp
 *
 * gcd(_a, _b) returns the greatest common divisor of |_a| and |_b|.
 *
@@ -37,7 +37,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/gcd.hpp
+* path:      /include/re_std/cpp/numeric/gcd.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

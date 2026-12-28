@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 distance.hpp
+* re_std [iterator]                                                 distance.hpp
 *
 * distance function header:
 * distance(_first, _last) returns the number of increments needed to
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/distance.hpp
+* path:      /include/re_std/cpp/iterator/distance.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 mismatch.hpp
+* re_std [algorithm]                                                mismatch.hpp
 *
 * mismatch algorithm header:
 *   Walks two ranges in parallel and returns the first position where
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/mismatch.hpp
+* path:      /include/re_std/cpp/algorithm/mismatch.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           has_single_bit.hpp
+* re_std [bit]                                                has_single_bit.hpp
 *
 * has_single_bit header:
 *   True iff exactly one bit is set - i.e. the value is an integral
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/has_single_bit.hpp
+* path:      /include/re_std/cpp/bit/has_single_bit.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

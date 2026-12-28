@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    discrete_distribution.hpp
+* re_std [random]                                      discrete_distribution.hpp
 *
 * The class template discrete_distribution:
 *   A choice among n, each with its own weight: 0, 1 and on to n - 1. The
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/discrete_distribution.hpp
+* path:      /include/re_std/cpp/random/discrete_distribution.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

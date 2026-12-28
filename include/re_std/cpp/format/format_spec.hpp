@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              format_spec.hpp
+* re_std [format]                                                format_spec.hpp
 *
 * The options of a field, as <format>'s own types have them:
 * [[fill]align][sign][#][0][width][.precision][L][type]
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/format/format_spec.hpp
+* path:      /include/re_std/cpp/format/format_spec.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           time_zone_link.hpp
+* re_std [chrono]                                             time_zone_link.hpp
 *
 * chrono::time_zone_link, another name of a time zone:
 *   US/Eastern is one of America/New_York: an old one, as a rule, or that of a
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_zone_link.hpp
+* path:      /include/re_std/cpp/chrono/time_zone_link.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

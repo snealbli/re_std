@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            partial_order.hpp
+* re_std [compare]                                             partial_order.hpp
 *
 * partial_order customisation point object header:
 *   Per [cmp.alg]: a niebloid that produces a partial_ordering result
@@ -43,7 +43,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/compare/partial_order.hpp
+* path:      /include/re_std/cpp/compare/partial_order.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

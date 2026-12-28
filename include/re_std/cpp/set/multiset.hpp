@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 multiset.hpp
+* re_std [set]                                                      multiset.hpp
 *
 * Keys in an order, each of them as often as one likes:
 *   re_std::multiset<Key, Compare, Allocator> is a set that asks of no element
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/set/multiset.hpp
+* path:      /include/re_std/cpp/set/multiset.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

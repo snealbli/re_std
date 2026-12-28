@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      duration_arithmetic.hpp
+* re_std [chrono]                                        duration_arithmetic.hpp
 *
 * the duration arithmetic operators:
 *   +, -, *, / and % across mixed periods and against scalars.
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/duration_arithmetic.hpp
+* path:      /include/re_std/cpp/chrono/duration_arithmetic.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

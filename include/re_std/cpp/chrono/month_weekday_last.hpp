@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       month_weekday_last.hpp
+* re_std [chrono]                                         month_weekday_last.hpp
 *
 * chrono::month_weekday_last, the last of a weekday in a month, of no year:
 *   May/Monday[last].
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/month_weekday_last.hpp
+* path:      /include/re_std/cpp/chrono/month_weekday_last.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    align.hpp
+* re_std [memory]                                                      align.hpp
 *
 * runtime alignment helper:
 *   align(_alignment, _size, _ptr, _space) attempts to advance _ptr
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/align.hpp
+* path:      /include/re_std/cpp/memory/align.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.26

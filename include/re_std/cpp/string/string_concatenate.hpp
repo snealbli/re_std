@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       string_concatenate.hpp
+* re_std [string]                                         string_concatenate.hpp
 *
 * Strings one after the other:
 *   operator+ of a string with a string, a null-terminated one, a character, or
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_concatenate.hpp
+* path:      /include/re_std/cpp/string/string_concatenate.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

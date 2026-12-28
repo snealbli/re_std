@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                     is_reference_wrapper.hpp
+* re_std [functional]                                   is_reference_wrapper.hpp
 *
 * is_reference_wrapper trait header:
 *   The reference_wrapper DETECTION TRAIT, split out of
@@ -39,7 +39,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/is_reference_wrapper.hpp
+* path:      /include/re_std/cpp/functional/is_reference_wrapper.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.10.01
 *                                                            revised: 2026.12.21

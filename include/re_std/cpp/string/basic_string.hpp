@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             basic_string.hpp
+* re_std [string]                                               basic_string.hpp
 *
 * A string of characters:
 *   re_std::basic_string<CharT, Traits, Allocator> owns its characters, keeps
@@ -54,7 +54,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/basic_string.hpp
+* path:      /include/re_std/cpp/string/basic_string.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.25

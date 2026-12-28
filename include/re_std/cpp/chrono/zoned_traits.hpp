@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             zoned_traits.hpp
+* re_std [chrono]                                               zoned_traits.hpp
 *
 * chrono::zoned_traits, what a zoned_time asks of its pointer to a zone:
 *   Which zone it has when none is given, and how it finds one by a name. A
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zoned_traits.hpp
+* path:      /include/re_std/cpp/chrono/zoned_traits.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

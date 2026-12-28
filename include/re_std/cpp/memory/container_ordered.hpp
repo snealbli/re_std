@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        container_ordered.hpp
+* re_std [memory]                                          container_ordered.hpp
 *
 * What the containers that keep an order have in common:
 *   internal::ordered_container has the members of set and multiset, but for
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory/container_ordered.hpp
+* path:      /include/re_std/cpp/memory/container_ordered.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

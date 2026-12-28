@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             ranges_tests.hpp
+* re_std [ranges]                                               ranges_tests.hpp
 *
 *   What both suites of re_std's ranges read a view with: walked forward, back
 * and by jumps, each element as a number, or as a row of them where it is a
@@ -7,7 +7,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/ranges/ranges_tests.hpp
+* path:      /tests/cpp/ranges/ranges_tests.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -27,10 +27,10 @@
 #include <utility>       // std::pair
 #include <vector>        // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/ranges/ranges"
+#include "../../../include/re_std/cpp/ranges/ranges"
 
 
 NS_DJINTERP

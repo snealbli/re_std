@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              print_tests.cpp
+* re_std [print]                                                 print_tests.cpp
 *
 *   re_std's <print>: what goes into a file and into a stream, that it goes out
 * in one piece and in its place among what printf writes, what a failure does,
@@ -8,7 +8,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /tests/re_std/cpp/print/print_tests.cpp
+* path:      /tests/cpp/print/print_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24
@@ -24,12 +24,12 @@
 #include <system_error>  // std::system_error
 #include <vector>        // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../../inc/re_std/cpp/cstdint/cstdint.hpp"  // uint_least16_t
-#include "../../../../inc/re_std/cpp/print/print"          // the module
-#include "../../../../inc/re_std/cpp/print/print_ostream.hpp"  // to a stream
+#include "../../../include/re_std/cpp/cstdint/cstdint.hpp"  // uint_least16_t
+#include "../../../include/re_std/cpp/print/print"          // the module
+#include "../../../include/re_std/cpp/print/print_ostream.hpp"  // to a stream
 
 
 NS_DJINTERP

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              vector_swap.hpp
+* re_std [vector]                                                vector_swap.hpp
 *
 * The swap of two vectors:
 *   by exchanging what they hold, whatever they hold.
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_swap.hpp
+* path:      /include/re_std/cpp/vector/vector_swap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

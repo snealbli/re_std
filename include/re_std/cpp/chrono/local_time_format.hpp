@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        local_time_format.hpp
+* re_std [chrono]                                          local_time_format.hpp
 *
 * chrono::local_time_format, a local time with its zone's name:
 *   What a format string gives the zone's name and its offset from UTC for:
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/local_time_format.hpp
+* path:      /include/re_std/cpp/chrono/local_time_format.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          unique_ptr_hash.hpp
+* re_std [memory]                                            unique_ptr_hash.hpp
 *
 * unique_ptr hash support header:
 *   re_std::hash specialisation for unique_ptr.
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/unique_ptr_hash.hpp
+* path:      /include/re_std/cpp/memory/unique_ptr_hash.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

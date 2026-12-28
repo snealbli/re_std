@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                  advance.hpp
+* re_std [iterator]                                                  advance.hpp
 *
 * advance function header:
 * advance(_it, _n) moves _it forward (or backward, if _n is negative
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/advance.hpp
+* path:      /include/re_std/cpp/iterator/advance.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

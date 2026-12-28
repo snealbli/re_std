@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         unwrap_ref_decay.hpp
+* re_std [functional]                                       unwrap_ref_decay.hpp
 *
 * unwrap_ref_decay class header:
 * trait: composition of `decay` and `unwrap_reference`.
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/unwrap_ref_decay.hpp
+* path:      /include/re_std/cpp/functional/unwrap_ref_decay.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.25

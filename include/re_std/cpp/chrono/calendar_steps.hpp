@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           calendar_steps.hpp
+* re_std [chrono]                                             calendar_steps.hpp
 *
 * What goes on by months and by years:
 *   Four types of the calendar are a year, a month, and which day of it that is.
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/calendar_steps.hpp
+* path:      /include/re_std/cpp/chrono/calendar_steps.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

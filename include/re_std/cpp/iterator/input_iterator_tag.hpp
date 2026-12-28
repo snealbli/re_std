@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       input_iterator_tag.hpp
+* re_std [iterator]                                       input_iterator_tag.hpp
 *
 * iterator-category tag types are empty struct types used solely for
 * tag dispatch in iterator-aware algorithms. The inheritance hierarchy
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/iterator/input_iterator_tag.hpp
+* path:      /include/re_std/cpp/iterator/input_iterator_tag.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

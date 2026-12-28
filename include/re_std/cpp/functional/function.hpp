@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 function.hpp
+* re_std [functional]                                               function.hpp
 *
 * function class header:
 * class: type-erased owning callable wrapper - re_std's portable
@@ -60,7 +60,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/function.hpp
+* path:      /include/re_std/cpp/functional/function.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.07.25
 *                                                            revised: 2026.12.15

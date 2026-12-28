@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           pointer_traits.hpp
+* re_std [memory]                                             pointer_traits.hpp
 *
 * uniform interface for pointer-like types:
 *   pointer_traits<Ptr> exposes a fixed set of typedefs and the
@@ -48,7 +48,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/pointer_traits.hpp
+* path:      /include/re_std/cpp/memory/pointer_traits.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.01
 *                                                            revised: 2026.12.25

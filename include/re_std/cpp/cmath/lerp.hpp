@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     lerp.hpp
+* re_std [cmath]                                                        lerp.hpp
 *
 * lerp, linear interpolation:
 *   lerp(a, b, t) IS a + t * (b - a), and no single formula gives what std asks
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/cmath/lerp.hpp
+* path:      /include/re_std/cpp/cmath/lerp.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

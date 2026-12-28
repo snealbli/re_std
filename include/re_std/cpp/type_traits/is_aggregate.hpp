@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             is_aggregate.hpp
+* re_std [type_traits]                                          is_aggregate.hpp
 *
 * is_aggregate trait header:
 *   is_aggregate<T>::value is true iff T is an array type or a class type
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_aggregate.hpp
+* path:      /include/re_std/cpp/type_traits/is_aggregate.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

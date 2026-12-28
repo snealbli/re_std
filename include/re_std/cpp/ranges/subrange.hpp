@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 subrange.hpp
+* re_std [ranges]                                                   subrange.hpp
 *
 * subrange class template header:
 *   Provides the C++20 iterator/sentinel pair view. subrange<I, S, K>
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/subrange.hpp
+* path:      /include/re_std/cpp/ranges/subrange.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

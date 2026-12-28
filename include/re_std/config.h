@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     config.h
+* re_std [core]                                                         config.h
 *
 * The part of re_std's configuration that C can read as well as C++: which
 * language and level is being compiled, by which compiler, whether the C
@@ -32,7 +32,7 @@
 *
 * requires:  C99   <--> C23, or
 *            C++98 <--> C++26
-* path:      /inc/re_std/config.h
+* path:      /include/re_std/config.h
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.10.01
 *                                                            revised: 2026.12.25

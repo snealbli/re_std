@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         lasting_resource.hpp
+* re_std [memory_resource]                                  lasting_resource.hpp
 *
 * an object that is there as long as the program is:
 *   new_delete_resource and null_memory_resource give a pointer to an object
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/lasting_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/lasting_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

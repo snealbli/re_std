@@ -8,25 +8,25 @@ a "secondary" back-port tier. re_std is the canonical two-tier consumer --
 primary = "std", secondary = "re_std" -- and keeps two workbooks, one per
 language tree, laid out as the code is:
 
-    docs/re_std/cpp/data/            C++ data  -> re_std_cpp_coverage.xlsx
-    docs/re_std/c/data/              C data    -> re_std_c_coverage.xlsx
+    docs/cpp/data/            C++ data  -> re_std_cpp_coverage.xlsx
+    docs/c/data/              C data    -> re_std_c_coverage.xlsx
 
 This wrapper pins re_std's configuration for each (RE_STD_CONFIG,
 RE_STD_C_CONFIG) so day-to-day commands stay short:
 
     # regenerate a workbook (C++ by default)
-    python3 scripts/re_std/re_std.py build
-    python3 scripts/re_std/re_std.py build --lang c
+    python3 scripts/re_std.py build
+    python3 scripts/re_std.py build --lang c
 
     # print the configuration a build uses
-    python3 scripts/re_std/re_std.py show-config [--lang c]
+    python3 scripts/re_std.py show-config [--lang c]
 
     # (re)write <data dir>/_config.json, so a direct run of the generic
     # builder looks the same as a run through this wrapper
-    python3 scripts/re_std/re_std.py config [--lang c]
+    python3 scripts/re_std.py config [--lang c]
 
     # scaffold a new <header>.json unit
-    python3 scripts/re_std/re_std.py scaffold --header span.hpp \\
+    python3 scripts/re_std.py scaffold --header span.hpp \\
         --symbol "span<T,Extent>" "view class" \\
         --symbol "dynamic_extent"  "constant"
 

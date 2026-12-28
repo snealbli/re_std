@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           chrono_ostream.hpp
+* re_std [chrono]                                             chrono_ostream.hpp
 *
 * A time written to a stream:
 *   std::cout << system_clock::now(), and the same for a duration, for the times
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/chrono_ostream.hpp
+* path:      /include/re_std/cpp/chrono/chrono_ostream.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

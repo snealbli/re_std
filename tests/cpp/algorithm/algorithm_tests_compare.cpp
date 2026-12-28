@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  algorithm_tests_compare.cpp
+* re_std [algorithm]                                 algorithm_tests_compare.cpp
 *
 * re_std's tuples by the type of an element, and what its types' order is: from
 * C++11 by == and <, and from C++20 by <=>, whose result is one of std's
@@ -7,7 +7,7 @@
 *
 *
 * requires:  C++98 <--> C++23
-* path:      /tests/re_std/cpp/algorithm/algorithm_tests_compare.cpp
+* path:      /tests/cpp/algorithm/algorithm_tests_compare.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -21,28 +21,28 @@
     #include <type_traits>  // std::is_same
     #include <typeinfo>     // typeid
     // re_std
-    #include "../../../../inc/re_std/cpp/array/array.hpp"
-    #include "../../../../inc/re_std/cpp/array/array_compare.hpp"
-    #include "../../../../inc/re_std/cpp/array/array_compare_three_way.hpp"
-    #include "../../../../inc/re_std/cpp/chrono/duration_compare_three_way.hpp"
-    #include "../../../../inc/re_std/cpp/chrono/duration_typedefs.hpp"
-    #include "../../../../inc/re_std/cpp/compare/partial_order.hpp"
-    #include "../../../../inc/re_std/cpp/compare/strong_order.hpp"
-    #include "../../../../inc/re_std/cpp/compare/three_way_comparable.hpp"
-    #include "../../../../inc/re_std/cpp/compare/weak_order.hpp"
-    #include "../../../../inc/re_std/cpp/optional/optional.hpp"
-    #include "../../../../inc/re_std/cpp/optional/optional_three_way.hpp"
-    #include "../../../../inc/re_std/cpp/string_view/string_view_compare.hpp"
-    #include "../../../../inc/re_std/cpp/string_view/string_view_typedefs.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple_compare.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple_compare_three_way.hpp"
-    #include "../../../../inc/re_std/cpp/tuple/tuple_get.hpp"
-    #include "../../../../inc/re_std/cpp/typeindex/type_index.hpp"
-    #include "../../../../inc/re_std/cpp/utility/pair.hpp"
-    #include "../../../../inc/re_std/cpp/utility/pair_compare_three_way.hpp"
-    #include "../../../../inc/re_std/cpp/variant/variant.hpp"
-    #include "../../../../inc/re_std/cpp/variant/variant_three_way.hpp"
+    #include "../../../include/re_std/cpp/array/array.hpp"
+    #include "../../../include/re_std/cpp/array/array_compare.hpp"
+    #include "../../../include/re_std/cpp/array/array_compare_three_way.hpp"
+    #include "../../../include/re_std/cpp/chrono/duration_compare_three_way.hpp"
+    #include "../../../include/re_std/cpp/chrono/duration_typedefs.hpp"
+    #include "../../../include/re_std/cpp/compare/partial_order.hpp"
+    #include "../../../include/re_std/cpp/compare/strong_order.hpp"
+    #include "../../../include/re_std/cpp/compare/three_way_comparable.hpp"
+    #include "../../../include/re_std/cpp/compare/weak_order.hpp"
+    #include "../../../include/re_std/cpp/optional/optional.hpp"
+    #include "../../../include/re_std/cpp/optional/optional_three_way.hpp"
+    #include "../../../include/re_std/cpp/string_view/string_view_compare.hpp"
+    #include "../../../include/re_std/cpp/string_view/string_view_typedefs.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple_compare.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple_compare_three_way.hpp"
+    #include "../../../include/re_std/cpp/tuple/tuple_get.hpp"
+    #include "../../../include/re_std/cpp/typeindex/type_index.hpp"
+    #include "../../../include/re_std/cpp/utility/pair.hpp"
+    #include "../../../include/re_std/cpp/utility/pair_compare_three_way.hpp"
+    #include "../../../include/re_std/cpp/variant/variant.hpp"
+    #include "../../../include/re_std/cpp/variant/variant_three_way.hpp"
 #endif  // D_ENV_LANG_IS_CPP11_OR_HIGHER
 
 

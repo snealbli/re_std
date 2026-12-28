@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   values.hpp
+* re_std [complex]                                                    values.hpp
 *
 * The parts and the values of a complex number:
 *   real and imag, the parts; abs, arg and norm, the modulus, the angle and the
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/complex/values.hpp
+* path:      /include/re_std/cpp/complex/values.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22

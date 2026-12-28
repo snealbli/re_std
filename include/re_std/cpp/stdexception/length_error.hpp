@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             length_error.hpp
+* re_std [stdexception]                                         length_error.hpp
 *
 * length_error:
 *   <stdexcept> class derived from logic_error; reported when an object is asked to exceed its maximum permitted size. Runtime-provided,
@@ -23,7 +23,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/stdexception/length_error.hpp
+* path:      /include/re_std/cpp/stdexception/length_error.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

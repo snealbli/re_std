@@ -1,9 +1,9 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      compare
+* re_std [compare]                                                       compare
 *
 * compare umbrella header (extension-less, mirrors std's <compare>):
 *   Aggregates the granular per-symbol headers under
-* /inc/re_std/compare/.
+* /include/re_std/cpp/compare/.
 *
 *   GRANULARITY:
 *   Every public symbol lives in its own .hpp file under this directory.
@@ -17,7 +17,7 @@
 * operators). The header expands to nothing on C++98/03.
 *
 *
-* path:      /inc/re_std/cpp/compare/compare
+* path:      /include/re_std/cpp/compare/compare
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.11.05

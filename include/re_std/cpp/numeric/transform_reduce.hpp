@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         transform_reduce.hpp
+* re_std [numeric]                                          transform_reduce.hpp
 *
 * generalisation of reduce that fuses a transformation step:
 *
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/numeric/transform_reduce.hpp
+* path:      /include/re_std/cpp/numeric/transform_reduce.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

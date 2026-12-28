@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       constructible_from.hpp
+* re_std [concepts]                                       constructible_from.hpp
 *
 * constructible_from concept header:
 *   Type is constructible from Args and destructible.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/constructible_from.hpp
+* path:      /include/re_std/cpp/concepts/constructible_from.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

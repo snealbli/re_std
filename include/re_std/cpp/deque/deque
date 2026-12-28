@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                        deque
+* re_std [deque]                                                           deque
 *
 * The umbrella of re_std's <deque>:
 *   deque<Type, Allocator>, an array that grows at both ends; its comparisons,
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/deque/deque
+* path:      /include/re_std/cpp/deque/deque
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.26

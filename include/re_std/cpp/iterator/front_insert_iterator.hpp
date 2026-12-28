@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                    front_insert_iterator.hpp
+* re_std [iterator]                                    front_insert_iterator.hpp
 *
 * front_insert_iterator class header:
 * mirror of back_insert_iterator, but calls push_front instead of
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/front_insert_iterator.hpp
+* path:      /include/re_std/cpp/iterator/front_insert_iterator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

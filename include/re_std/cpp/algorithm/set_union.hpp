@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                set_union.hpp
+* re_std [algorithm]                                               set_union.hpp
 *
 * set_union algorithm header:
 *   Multiset union of two sorted ranges into a third. For elements
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/set_union.hpp
+* path:      /include/re_std/cpp/algorithm/set_union.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

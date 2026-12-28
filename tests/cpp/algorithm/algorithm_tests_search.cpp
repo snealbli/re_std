@@ -1,12 +1,12 @@
 /*******************************************************************************
-* djinterp [re_std]                                   algorithm_tests_search.cpp
+* re_std [algorithm]                                  algorithm_tests_search.cpp
 *
 * re_std's algorithms, block "search": what finds an element or a run of them,
 * counts them, or says whether they are all, any, sorted or the same.
 *
 *
 * requires:  C++98 <--> C++23
-* path:      /tests/re_std/cpp/algorithm/algorithm_tests_search.cpp
+* path:      /tests/cpp/algorithm/algorithm_tests_search.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -17,30 +17,30 @@
 #include <algorithm>  // what each is compared with
 #include <list>       // std::list, for an iterator that is no pointer
 // re_std
-#include "../../../../inc/re_std/cpp/algorithm/adjacent_find.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/all_of.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/any_of.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/binary_search.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/count.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/count_if.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/equal.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/equal_range.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/find.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/find_end.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/find_first_of.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/find_if.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/find_if_not.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/is_partitioned.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/is_permutation.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/is_sorted.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/is_sorted_until.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/lower_bound.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/mismatch.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/none_of.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/partition_point.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/search.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/search_n.hpp"
-#include "../../../../inc/re_std/cpp/algorithm/upper_bound.hpp"
+#include "../../../include/re_std/cpp/algorithm/adjacent_find.hpp"
+#include "../../../include/re_std/cpp/algorithm/all_of.hpp"
+#include "../../../include/re_std/cpp/algorithm/any_of.hpp"
+#include "../../../include/re_std/cpp/algorithm/binary_search.hpp"
+#include "../../../include/re_std/cpp/algorithm/count.hpp"
+#include "../../../include/re_std/cpp/algorithm/count_if.hpp"
+#include "../../../include/re_std/cpp/algorithm/equal.hpp"
+#include "../../../include/re_std/cpp/algorithm/equal_range.hpp"
+#include "../../../include/re_std/cpp/algorithm/find.hpp"
+#include "../../../include/re_std/cpp/algorithm/find_end.hpp"
+#include "../../../include/re_std/cpp/algorithm/find_first_of.hpp"
+#include "../../../include/re_std/cpp/algorithm/find_if.hpp"
+#include "../../../include/re_std/cpp/algorithm/find_if_not.hpp"
+#include "../../../include/re_std/cpp/algorithm/is_partitioned.hpp"
+#include "../../../include/re_std/cpp/algorithm/is_permutation.hpp"
+#include "../../../include/re_std/cpp/algorithm/is_sorted.hpp"
+#include "../../../include/re_std/cpp/algorithm/is_sorted_until.hpp"
+#include "../../../include/re_std/cpp/algorithm/lower_bound.hpp"
+#include "../../../include/re_std/cpp/algorithm/mismatch.hpp"
+#include "../../../include/re_std/cpp/algorithm/none_of.hpp"
+#include "../../../include/re_std/cpp/algorithm/partition_point.hpp"
+#include "../../../include/re_std/cpp/algorithm/search.hpp"
+#include "../../../include/re_std/cpp/algorithm/search_n.hpp"
+#include "../../../include/re_std/cpp/algorithm/upper_bound.hpp"
 
 
 NS_DJINTERP

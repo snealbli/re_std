@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          vector_internal.hpp
+* re_std [vector]                                            vector_internal.hpp
 *
 * What a vector does with its elements to let new ones in between:
 *   they move apart, and come back if the new ones do not. All else that is done
@@ -20,7 +20,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector_internal.hpp
+* path:      /include/re_std/cpp/vector/vector_internal.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

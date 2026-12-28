@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     hash.hpp
+* re_std [functional]                                                   hash.hpp
 *
 * class: customisation point for hashing values.
 *   Provides the primary `re_std::hash<Type>` template plus
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/functional/hash.hpp
+* path:      /include/re_std/cpp/functional/hash.hpp
 * link(s):   TBA
 * author(s): re_std                                          created: 2026.05.07
 *                                                            revised: 2026.12.25

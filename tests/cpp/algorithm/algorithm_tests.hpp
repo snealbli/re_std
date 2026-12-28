@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          algorithm_tests.hpp
+* re_std [algorithm]                                         algorithm_tests.hpp
 *
 * The suite of re_std's algorithms, of how it swaps, and of how its tuples
 * compare, in DTest's C face (modules/test/c/test_suite.h), so that it runs at
@@ -10,7 +10,7 @@
 *
 *
 * requires:  C++98 <--> C++23
-* path:      /tests/re_std/cpp/algorithm/algorithm_tests.hpp
+* path:      /tests/cpp/algorithm/algorithm_tests.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
@@ -24,8 +24,8 @@
 #include <cstddef>    // std::size_t
 #include <vector>     // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 
 
 NS_DJINTERP

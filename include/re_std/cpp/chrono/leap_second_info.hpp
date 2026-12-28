@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         leap_second_info.hpp
+* re_std [chrono]                                           leap_second_info.hpp
 *
 * chrono::leap_second_info, and what it is asked of:
 *   Whether a time of UTC is in a second that was put in, and how many have been
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/leap_second_info.hpp
+* path:      /include/re_std/cpp/chrono/leap_second_info.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

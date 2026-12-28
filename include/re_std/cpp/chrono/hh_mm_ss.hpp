@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 hh_mm_ss.hpp
+* re_std [chrono]                                                   hh_mm_ss.hpp
 *
 * chrono::hh_mm_ss, the time of a day:
 *   A duration, taken apart into hours, minutes, seconds and what is left of a
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/hh_mm_ss.hpp
+* path:      /include/re_std/cpp/chrono/hh_mm_ss.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

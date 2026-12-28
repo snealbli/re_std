@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                zone_hash.hpp
+* re_std [chrono]                                                  zone_hash.hpp
 *
 * The hashes of a zoned_time and of a leap_second:
 *   So that they can be keys of an unordered container.
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/zone_hash.hpp
+* path:      /include/re_std/cpp/chrono/zone_hash.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

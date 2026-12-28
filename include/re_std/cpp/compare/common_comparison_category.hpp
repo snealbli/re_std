@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               common_comparison_category.hpp
+* re_std [compare]                                common_comparison_category.hpp
 *
 * common_comparison_category meta-function header:
 *   Per [cmp.common]: yields the weakest common comparison category
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/compare/common_comparison_category.hpp
+* path:      /include/re_std/cpp/compare/common_comparison_category.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

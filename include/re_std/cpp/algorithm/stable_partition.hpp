@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         stable_partition.hpp
+* re_std [algorithm]                                        stable_partition.hpp
 *
 * stable_partition algorithm header:
 *   Like partition, but preserves the relative order within each half:
@@ -50,7 +50,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/stable_partition.hpp
+* path:      /include/re_std/cpp/algorithm/stable_partition.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

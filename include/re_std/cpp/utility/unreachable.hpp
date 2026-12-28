@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              unreachable.hpp
+* re_std [utility]                                               unreachable.hpp
 *
 * unreachable-code marker:
 *   Marks a code path as logically unreachable. Behaviour if reached
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/unreachable.hpp
+* path:      /include/re_std/cpp/utility/unreachable.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 ios_base.hpp
+* re_std [ios]                                                      ios_base.hpp
 *
 * ios_base class header:
 *   ios_base - the non-template base of every stream: format flags, stream
@@ -56,7 +56,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ios/ios_base.hpp
+* path:      /include/re_std/cpp/ios/ios_base.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.15

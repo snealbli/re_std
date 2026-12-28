@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       unexpected_compare.hpp
+* re_std [expected]                                       unexpected_compare.hpp
 *
 * unexpected comparison header:
 *   Provides operator== for two unexpected<E1> / unexpected<E2> wrappers.
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/expected/unexpected_compare.hpp
+* path:      /include/re_std/cpp/expected/unexpected_compare.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21

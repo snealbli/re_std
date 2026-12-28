@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              common_with.hpp
+* re_std [concepts]                                              common_with.hpp
 *
 * common_with concept header:
 *   TypeA and TypeB share a common type they both convert to.
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/common_with.hpp
+* path:      /include/re_std/cpp/concepts/common_with.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               tuple_size.hpp
+* re_std [tuple]                                                  tuple_size.hpp
 *
 * tuple_size trait header:
 *   Yields the number of elements in a tuple-like type as a
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/tuple_size.hpp
+* path:      /include/re_std/cpp/tuple/tuple_size.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    apply.hpp
+* re_std [tuple]                                                       apply.hpp
 *
 * apply function header:
 *   Invokes a callable with the elements of a tuple-like object as
@@ -44,7 +44,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/tuple/apply.hpp
+* path:      /include/re_std/cpp/tuple/apply.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.30
 *                                                            revised: 2026.12.26

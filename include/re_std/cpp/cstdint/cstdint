@@ -1,8 +1,8 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      cstdint
+* re_std [cstdint]                                                       cstdint
 *
 * <cstdint> umbrella header:
-*   Aggregates the granular headers under /inc/re_std/cstdint/.
+*   Aggregates the granular headers under /include/re_std/cpp/cstdint/.
 * Mirrors the standard <cstdint> convenience header and adds no symbols of
 * its own.
 *
@@ -33,7 +33,7 @@
 * first reason.
 *
 *
-* path:      /inc/re_std/cpp/cstdint/cstdint
+* path:      /include/re_std/cpp/cstdint/cstdint
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

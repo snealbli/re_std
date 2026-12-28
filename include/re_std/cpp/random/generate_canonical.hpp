@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       generate_canonical.hpp
+* re_std [random]                                         generate_canonical.hpp
 *
 * The function template generate_canonical:
 *   A floating-point number in [0, 1), of as many random digits as are asked
@@ -35,7 +35,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/random/generate_canonical.hpp
+* path:      /include/re_std/cpp/random/generate_canonical.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                               sentinel_t.hpp
+* re_std [ranges]                                                 sentinel_t.hpp
 *
 * sentinel_t alias template header:
 *   Yields the sentinel type of a range: the return type of end()
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/sentinel_t.hpp
+* path:      /include/re_std/cpp/ranges/sentinel_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

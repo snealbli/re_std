@@ -58,7 +58,7 @@
   {
     "priority": 0,
     "header": "<cstdint>",
-    "summary": "SHIPPED 2026-08-25; REACHES C++98 since 2026.10.02. All 32 typedefs re-exported with identity preserved, one header plus the umbrella, now taken from dstdint.h -- re_std's own <stdint.h>, at inc/re_std/c/cstdint/dstdint.h, tracked in the C workbook -- instead of <cstdint>, which is C++11. Every family is gated on its own limit macro: the optional exact-width and pointer-sized pairs, and the mandatory ones dstdint.h cannot spell in a given build (the 64-bit types under ISO strict C++98 where the ABI makes them `long long`; the fast types where it cannot tell the platform's choice). Measured with gcc 13: every family from ISO strict C++98 to C++2b on x86_64 Linux, identical to std:: from C++11. The format macros of <cinttypes> come with it at every level. Granularity is a documented exception (one header, not thirty-two). Fixes the range of every ratio and therefore every chrono duration period, via intmax_t.",
+    "summary": "SHIPPED 2026-08-25; REACHES C++98 since 2026.10.02. All 32 typedefs re-exported with identity preserved, one header plus the umbrella, now taken from dstdint.h -- re_std's own <stdint.h>, at include/re_std/c/cstdint/dstdint.h, tracked in the C workbook -- instead of <cstdint>, which is C++11. Every family is gated on its own limit macro: the optional exact-width and pointer-sized pairs, and the mandatory ones dstdint.h cannot spell in a given build (the 64-bit types under ISO strict C++98 where the ABI makes them `long long`; the fast types where it cannot tell the platform's choice). Measured with gcc 13: every family from ISO strict C++98 to C++2b on x86_64 Linux, identical to std:: from C++11. The format macros of <cinttypes> come with it at every level. Granularity is a documented exception (one header, not thirty-two). Fixes the range of every ratio and therefore every chrono duration period, via intmax_t.",
     "blockers": "—",
     "est_min_cpp": "C++98 / C++11"
   },
@@ -240,7 +240,7 @@
   {
     "priority": 0,
     "header": "<cmath>",
-    "summary": "SHIPPED 2026-12-22. 50 of 51 rows, 49 of them at C++98. 18 family headers, two of internals and helpers aside, and the umbrella cmath/cmath. constexpr ahead of std: the C++23 set from C++11 or C++14, and the elementary functions, C++26's, from C++14, by kernels ported from djinterp's math module (scripts/re_std/port_math_kernels.py writes them; do not edit them in re_std). LEFT: constexpr fma, erf, erfc, lgamma and tgamma where the compiler does not fold them; special functions of re_std's own for libc++, and for MSVC below C++17; overloads for the extended floating-point types.",
+    "summary": "SHIPPED 2026-12-22. 50 of 51 rows, 49 of them at C++98. 18 family headers, two of internals and helpers aside, and the umbrella cmath/cmath. constexpr ahead of std: the C++23 set from C++11 or C++14, and the elementary functions, C++26's, from C++14, by kernels ported from djinterp's math module (scripts/port_math_kernels.py writes them; do not edit them in re_std). LEFT: constexpr fma, erf, erfc, lgamma and tgamma where the compiler does not fold them; special functions of re_std's own for libc++, and for MSVC below C++17; overloads for the extended floating-point types.",
     "blockers": "—",
     "est_min_cpp": "C++98"
   },
@@ -254,7 +254,7 @@
   {
     "priority": 0,
     "header": "<complex>",
-    "summary": "SHIPPED 2026-12-22. 28 of 29 rows, 26 of them at C++98, in 13 headers, four of generated kernels and two of internals aside, and the umbrella complex/complex. The functions' kernels are ported from djinterp's math module, whose pure and library texts are one here, a template over the real functions it calls. Where that text computes a NaN, which no constant expression may, the port returns one instead (COMPLEX_MENDS in scripts/re_std/port_math_kernels.py says where). LEFT: the extended floating-point types; a power of a long double, or of a double where nothing wider is in hardware, more accurate than std's formula.",
+    "summary": "SHIPPED 2026-12-22. 28 of 29 rows, 26 of them at C++98, in 13 headers, four of generated kernels and two of internals aside, and the umbrella complex/complex. The functions' kernels are ported from djinterp's math module, whose pure and library texts are one here, a template over the real functions it calls. Where that text computes a NaN, which no constant expression may, the port returns one instead (COMPLEX_MENDS in scripts/port_math_kernels.py says where). LEFT: the extended floating-point types; a power of a long double, or of a double where nothing wider is in hardware, more accurate than std's formula.",
     "blockers": "—",
     "est_min_cpp": "C++98"
   },

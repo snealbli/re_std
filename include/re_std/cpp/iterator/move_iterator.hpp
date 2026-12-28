@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            move_iterator.hpp
+* re_std [iterator]                                            move_iterator.hpp
 *
 * move_iterator class header:
 * iterator adaptor that wraps a base iterator and modifies dereference
@@ -49,7 +49,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/move_iterator.hpp
+* path:      /include/re_std/cpp/iterator/move_iterator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

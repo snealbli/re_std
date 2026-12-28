@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            ranges_access.hpp
+* re_std [ranges]                                              ranges_access.hpp
 *
 * ranges access CPO header:
 *   Provides the C++20 ranges::begin / end / cbegin / cend / rbegin /
@@ -56,7 +56,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/ranges_access.hpp
+* path:      /include/re_std/cpp/ranges/ranges_access.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

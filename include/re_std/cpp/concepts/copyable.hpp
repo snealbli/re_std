@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 copyable.hpp
+* re_std [concepts]                                                 copyable.hpp
 *
 * copyable concept header:
 *   Type is movable and copy-assignable from every spelling.
@@ -32,7 +32,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/concepts/copyable.hpp
+* path:      /include/re_std/cpp/concepts/copyable.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

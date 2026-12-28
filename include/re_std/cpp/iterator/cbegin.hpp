@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   cbegin.hpp
+* re_std [iterator]                                                   cbegin.hpp
 *
 * cbegin(c) — explicit const-iteration access. Conceptually:
 *
@@ -28,7 +28,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/cbegin.hpp
+* path:      /include/re_std/cpp/iterator/cbegin.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.25

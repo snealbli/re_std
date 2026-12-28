@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       uninitialized_fill.hpp
+* re_std [memory]                                         uninitialized_fill.hpp
 *
 * uninitialized_fill function header:
 * fill the uninitialised range [_first, _last) by copy-constructing
@@ -24,7 +24,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/uninitialized_fill.hpp
+* path:      /include/re_std/cpp/memory/uninitialized_fill.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

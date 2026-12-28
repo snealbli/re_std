@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           priority_queue.hpp
+* re_std [queue]                                              priority_queue.hpp
 *
 * A queue in which the greatest goes first:
 *   re_std::priority_queue<Type, Container, Compare> gives back its elements by
@@ -56,7 +56,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/queue/priority_queue.hpp
+* path:      /include/re_std/cpp/queue/priority_queue.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              bitset_hash.hpp
+* re_std [bitset]                                                bitset_hash.hpp
 *
 * bitset hash support header:
 *   re_std::hash specialisation for bitset.
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bitset/bitset_hash.hpp
+* path:      /include/re_std/cpp/bitset/bitset_hash.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

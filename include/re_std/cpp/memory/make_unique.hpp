@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              make_unique.hpp
+* re_std [memory]                                                make_unique.hpp
 *
 * factory functions for unique_ptr:
 *   make_unique<T>(_args...)       single T,         value-initialized
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/memory/make_unique.hpp
+* path:      /include/re_std/cpp/memory/make_unique.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.02
 *                                                            revised: 2026.12.21

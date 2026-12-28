@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 bit_cast.hpp
+* re_std [bit]                                                      bit_cast.hpp
 *
 * bit_cast header:
 *   Reinterprets the object representation of From as a To of the
@@ -56,7 +56,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/bit/bit_cast.hpp
+* path:      /include/re_std/cpp/bit/bit_cast.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

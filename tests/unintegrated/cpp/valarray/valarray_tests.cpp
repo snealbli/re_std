@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                           valarray_tests.cpp
+* re_std [valarray]                                           valarray_tests.cpp
 *
 * Tests of re_std's <valarray>.
 *
@@ -14,7 +14,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/unintegrated/re_std/cpp/valarray/valarray_tests.cpp
+* path:      /tests/unintegrated/cpp/valarray/valarray_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23
@@ -24,9 +24,9 @@
 #include <cstddef>  // size_t
 #include <cstdio>   // printf
 // re_std
-#include "../../../../../inc/re_std/cpp/valarray/valarray"  // tested here
-#include "../../../../../inc/re_std/cpp/cmath/cmath"        // sin, pow
-#include "../../../../../inc/re_std/cpp/complex/complex"    // complex
+#include "../../../../include/re_std/cpp/valarray/valarray"  // tested here
+#include "../../../../include/re_std/cpp/cmath/cmath"        // sin, pow
+#include "../../../../include/re_std/cpp/complex/complex"    // complex
 
 
 namespace

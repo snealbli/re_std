@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                terminate.hpp
+* re_std [exception]                                               terminate.hpp
 *
 * the terminate facility:
 *   terminate_handler, terminate(), set_terminate(), get_terminate().
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/exception/terminate.hpp
+* path:      /include/re_std/cpp/exception/terminate.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.21

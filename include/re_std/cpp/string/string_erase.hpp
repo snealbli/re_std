@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                             string_erase.hpp
+* re_std [string]                                               string_erase.hpp
 *
 * Characters taken out of a string:
 *   erase takes every one that equals a value, and erase_if every one that a
@@ -21,7 +21,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/string/string_erase.hpp
+* path:      /include/re_std/cpp/string/string_erase.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23

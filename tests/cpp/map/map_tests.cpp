@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                map_tests.cpp
+* re_std [map]                                                     map_tests.cpp
 *
 *   re_std's <map>: long runs of random operations beside std's map and
 * multimap, with an order to which many that differ are the same; what a key
@@ -10,7 +10,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /tests/re_std/cpp/map/map_tests.cpp
+* path:      /tests/cpp/map/map_tests.cpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25
@@ -23,11 +23,11 @@
 #include <utility>    // std::pair
 #include <vector>     // std::vector
 // djinterp
-#include "../../../../inc/djinterp/cpp/djinterp.hpp"  // framework root
-#include "../../../../inc/djinterp/modules/test/c/test_suite.h"  // D_TEST_*
+#include <djinterp/cpp/djinterp.hpp>  // framework root
+#include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 #include "../containers/container_objects.hpp"  // counted, numbered, dice ...
 // re_std
-#include "../../../../inc/re_std/cpp/map/map"  // the module
+#include "../../../include/re_std/cpp/map/map"  // the module
 
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
     // std

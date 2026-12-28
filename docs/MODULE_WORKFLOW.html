@@ -253,17 +253,17 @@ a facility, the umbrella, and the levels each reaches. Then measure it
 before considering the phase done. From the tree's root:</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># every header alone, the umbrellas&#39; reach, and every probe</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/measure_re_std.py</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/measure_re_std.py</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># the same probes on the compiler&#39;s own library: a probe that fails here is</span></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># wrong itself</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/measure_re_std.py <span class="at">--only</span> probes <span class="at">--against-std</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/measure_re_std.py <span class="at">--only</span> probes <span class="at">--against-std</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># the tree&#39;s own gates</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/ci/check_style.py <span class="at">--warnings</span> inc/re_std/cpp/<span class="op">&lt;</span>module<span class="op">&gt;</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/ci/check_style.py <span class="at">--warnings</span> include/re_std/cpp/<span class="op">&lt;</span>module<span class="op">&gt;</span></span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/ci/ladder.py <span class="at">--groups</span> re_std</span></code></pre></div>
 <p>A module is done when each facility has a line in
-<code>scripts/re_std/measure_probes.txt</code> that uses it, and that
+<code>scripts/measure_probes.txt</code> that uses it, and that
 line passes at every level from the floor its row claims. Compiling the
 umbrella is not enough: on 2026-12-21 every header compiled, and 76 of
 344 probes failed.</p>
@@ -286,14 +286,14 @@ absent at C++98 for no reason.</li>
 read <code>*.hpp</code> alone. An extensionless umbrella is checked by
 <code>measure_re_std.py</code> and nothing else.</li>
 </ul>
-<p>Output: <code>inc/re_std/cpp/&lt;module&gt;/*.hpp</code>, the
+<p>Output: <code>include/re_std/cpp/&lt;module&gt;/*.hpp</code>, the
 umbrella, and the probes.</p>
 <hr />
 <h2 id="phase-2--coverage-json">Phase 2 — Coverage JSON</h2>
 <p>Each std header has exactly one JSON file:
-<code>docs/re_std/cpp/data/&lt;header&gt;.json</code>. These files are
+<code>docs/cpp/data/&lt;header&gt;.json</code>. These files are
 the data source; the workbook builder <strong>discovers them by
-globbing</strong> <code>docs/re_std/cpp/data/*.json</code> — any file
+globbing</strong> <code>docs/cpp/data/*.json</code> — any file
 whose name starts with <code>_</code> (such as <code>_config.json</code>
 and <code>_roadmap.json</code>) is skipped. One header JSON → one data
 sheet. There is no manifest or module list to maintain: drop a JSON in
@@ -417,13 +417,13 @@ Coverage Failures sheet.</td>
 </table>
 <h3 id="validation">Validation</h3>
 <div class="sourceCode" id="cb3"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-c</span> <span class="st">&quot;import json; json.load(open(&#39;docs/re_std/cpp/data/&lt;header&gt;.json&#39;))&quot;</span></span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-c</span> <span class="st">&quot;import json; json.load(open(&#39;docs/cpp/data/&lt;header&gt;.json&#39;))&quot;</span></span></code></pre></div>
 <p>If JSON parses, move to phase 3.</p>
 <hr />
 <h2 id="phase-3--workbook-build--roadmap-update">Phase 3 — Workbook
 build + roadmap update</h2>
 <h3 id="3a-roadmap-entry">3a. Roadmap entry</h3>
-<p>Edit <code>docs/re_std/cpp/data/_roadmap.json</code>:</p>
+<p>Edit <code>docs/cpp/data/_roadmap.json</code>:</p>
 <ol type="1">
 <li><strong>If the module had a planned entry</strong> (priority &gt;
 0), remove it.</li>
@@ -445,22 +445,22 @@ the header to the meta entry's list (priority 9999).</li>
 </ol>
 <h3 id="3b-regenerate">3b. Regenerate</h3>
 <div class="sourceCode" id="cb5"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/re_std/re_std.py build            <span class="co"># C++</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/re_std/re_std.py build <span class="at">--lang</span> c   <span class="co"># C</span></span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/re_std.py build            <span class="co"># C++</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/re_std.py build <span class="at">--lang</span> c   <span class="co"># C</span></span></code></pre></div>
 <p><code>re_std.py</code> is re_std's thin specialization: it injects
 re_std's config (see <em>Tooling architecture</em> below) and calls the
 generic <code>build_coverage_workbook.py</code>. The builder reads every
-<code>*.json</code> in <code>docs/re_std/cpp/data/</code> (skipping
+<code>*.json</code> in <code>docs/cpp/data/</code> (skipping
 anything starting with <code>_</code>) — one header JSON per data sheet
 — and produces sheets in this order:</p>
 <pre><code>Legend → To Do → &lt;header sheets, alphabetical&gt; → Pending Dependencies → Coverage Failures → Re-exports</code></pre>
-<p>…writing to <code>docs/re_std/cpp/re_std_cpp_coverage.xlsx</code>.
+<p>…writing to <code>docs/cpp/re_std_cpp_coverage.xlsx</code>.
 <strong>The tree keeps its workbooks one folder up</strong>, in
-<code>docs/re_std/</code>, so name the output until one of the two
+<code>docs/</code>, so name the output until one of the two
 moves:</p>
 <div class="sourceCode" id="cb7"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/re_std/re_std.py build <span class="dt">\</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>        <span class="at">--output</span> docs/re_std/re_std_cpp_coverage.xlsx</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/re_std.py build <span class="dt">\</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>        <span class="at">--output</span> docs/re_std_cpp_coverage.xlsx</span></code></pre></div>
 <p>The first two and last sheets are <strong>synthesized</strong> with
 no backing data file: Legend, To Do (which also reads
 <code>_roadmap.json</code>), Pending Dependencies, Coverage Failures,
@@ -470,8 +470,8 @@ emitted only when at least one symbol is flagged
 <code>reexport: true</code>.</p>
 <h3 id="3c-rewrite-the-pages">3c. Rewrite the pages</h3>
 <div class="sourceCode" id="cb8"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/measure_re_std.py <span class="at">--json</span> /tmp/re_std.json</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/re_std/write_pages.py /tmp/re_std.json</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/measure_re_std.py <span class="at">--json</span> /tmp/re_std.json</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/write_pages.py /tmp/re_std.json</span></code></pre></div>
 <p>This writes <code>re_std_modules.html</code> and
 <code>re_std_compatibility.html</code> from the catalogue and the
 measurement. Do not edit those two by hand.</p>
@@ -504,7 +504,7 @@ std entity (<code>reexport: true</code>), those symbols appear on the
 <h2 id="tooling-architecture">Tooling architecture</h2>
 <p>The workbook is built by two files, the engine in
 <code>scripts/workbook/</code> and re_std's part in
-<code>scripts/re_std/</code>:</p>
+<code>scripts/</code>:</p>
 <ul>
 <li><strong><code>build_coverage_workbook.py</code></strong> — the
 generic, project-agnostic engine, in <code>scripts/workbook/</code>. It
@@ -522,7 +522,7 @@ specialization. It holds re_std's config as the
 <code>re_std</code>, the library-centric "coverage" colouring, lowercase
 categories, and the merged support/constexpr column block) and exposes
 <code>build</code>, <code>scaffold</code>, and <code>show-config</code>
-subcommands. <code>python3 scripts/re_std/re_std.py build</code> is the
+subcommands. <code>python3 scripts/re_std.py build</code> is the
 equivalent of the old <code>build_workbook.py</code> run.</li>
 </ul>
 <p><strong>Config is layered</strong>, deep-merged in this order:</p>
@@ -540,7 +540,7 @@ present.</li>
 (or <code>RE_STD_C_CONFIG</code> with <code>--lang c</code>). re_std's
 configuration is baked into <code>re_std.py</code>, the single source of
 truth (dump it with
-<code>python3 scripts/re_std/re_std.py show-config</code>). The
+<code>python3 scripts/re_std.py show-config</code>). The
 <code>_config.json</code> beside each data dir is a copy written by
 <code>re_std.py config</code>; a build never reads or rewrites it, and
 it exists so a direct run of the generic builder looks the same. Running
@@ -548,7 +548,7 @@ the generic <code>build_coverage_workbook.py</code> directly, without
 that config, produces a neutral baseline look; re_std's appearance only
 comes through <code>re_std.py</code>.</p>
 <p><strong>Data discovery is by globbing, not a list:</strong> every
-<code>*.json</code> in <code>docs/re_std/cpp/data/</code> whose name
+<code>*.json</code> in <code>docs/cpp/data/</code> whose name
 does not start with <code>_</code> becomes one data sheet
 (alphabetical). <code>_config.json</code> and <code>_roadmap.json</code>
 are skipped by that leading-underscore rule.</p>
@@ -562,30 +562,30 @@ Re-exports appears only when some symbol is flagged
 appearance</h3>
 <p>re_std's look — colours, the coverage-vs-baseline colouring mode,
 category casing, and which column blocks appear — lives in
-<code>RE_STD_CONFIG</code> in <code>scripts/re_std/re_std.py</code>.
+<code>RE_STD_CONFIG</code> in <code>scripts/re_std.py</code>.
 Engine-wide visual primitives that aren't exposed through config (the
 <code>FILLS</code> / <code>FONTS</code> / fixed dimensions) live in the
 <code>STYLE</code> section near the top of
 <code>build_coverage_workbook.py</code>. To re-theme: edit
 <code>RE_STD_CONFIG</code> for re_std-specific choices, or the
 <code>STYLE</code> block for engine-wide primitives, then re-run
-<code>python3 scripts/re_std/re_std.py build</code>.</p>
+<code>python3 scripts/re_std.py build</code>.</p>
 <hr />
 <h2 id="common-deliverables-checklist-per-module">Common deliverables
 checklist (per module)</h2>
 <ul class="task-list">
 <li><label><input type="checkbox" />Granular per-symbol
 <code>.hpp</code> files under
-<code>inc/re_std/cpp/&lt;module&gt;/</code></label></li>
+<code>include/re_std/cpp/&lt;module&gt;/</code></label></li>
 <li><label><input type="checkbox" />Umbrella header in
-<code>inc/re_std/cpp/&lt;module&gt;/</code>, reaching every
+<code>include/re_std/cpp/&lt;module&gt;/</code>, reaching every
 header</label></li>
 <li><label><input type="checkbox" /><code>measure_re_std.py</code>:
 every header compiles alone, no include leaves re_std</label></li>
 <li><label><input type="checkbox" />A probe for every facility, passing
 from the floor its row claims</label></li>
 <li><label><input
-type="checkbox" /><code>docs/re_std/cpp/data/&lt;header&gt;.json</code>
+type="checkbox" /><code>docs/cpp/data/&lt;header&gt;.json</code>
 exists with the full symbol roster</label></li>
 <li><label><input type="checkbox" /><code>failure_reason</code>
 populated for every symbol whose <code>secondary_min</code> isn't

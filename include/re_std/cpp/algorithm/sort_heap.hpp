@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                sort_heap.hpp
+* re_std [algorithm]                                               sort_heap.hpp
 *
 * sort_heap algorithm header:
 *   Converts the max-heap [_first, _last) into a non-descending sorted
@@ -31,7 +31,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/sort_heap.hpp
+* path:      /include/re_std/cpp/algorithm/sort_heap.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.22

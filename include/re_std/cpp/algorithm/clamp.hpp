@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                    clamp.hpp
+* re_std [algorithm]                                                   clamp.hpp
 *
 * clamp algorithm header:
 *   Returns a reference to _v confined to [_lo, _hi]:
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/clamp.hpp
+* path:      /include/re_std/cpp/algorithm/clamp.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.24
 *                                                            revised: 2026.12.21

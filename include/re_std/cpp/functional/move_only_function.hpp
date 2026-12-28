@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                       move_only_function.hpp
+* re_std [functional]                                     move_only_function.hpp
 *
 * move_only_function class header:
 *   move_only_function - an OWNING type-erased callable, holding a target that need not be copyable.
@@ -49,7 +49,7 @@ copies it - a requirement that rejects perfectly good callables.
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/functional/move_only_function.hpp
+* path:      /include/re_std/cpp/functional/move_only_function.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21

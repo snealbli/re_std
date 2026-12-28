@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                        string_conversion.hpp
+* re_std [cstdlib]                                         string_conversion.hpp
 *
 * the string-to-number conversions (re-exports):
 *   atof / atoi / atol / atoll and the strto* family, surfaced in re_std::
@@ -42,7 +42,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/cstdlib/string_conversion.hpp
+* path:      /include/re_std/cpp/cstdlib/string_conversion.hpp
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21

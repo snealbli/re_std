@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                              shift_right.hpp
+* re_std [algorithm]                                             shift_right.hpp
 *
 * shift_right algorithm header:
 *   Shifts the elements of [_first, _last) rightward by _n positions.
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/algorithm/shift_right.hpp
+* path:      /include/re_std/cpp/algorithm/shift_right.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

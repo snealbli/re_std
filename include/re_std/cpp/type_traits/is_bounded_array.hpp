@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         is_bounded_array.hpp
+* re_std [type_traits]                                      is_bounded_array.hpp
 *
 * is_bounded_array trait header:
 *   is_bounded_array<T>::value is true iff T is an array type of KNOWN
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_bounded_array.hpp
+* path:      /include/re_std/cpp/type_traits/is_bounded_array.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.27
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                  contiguous_iterator_tag.hpp
+* re_std [iterator]                                  contiguous_iterator_tag.hpp
 *
 * contiguous_iterator_tag class header:
 * tag for contiguous iterators — random-access PLUS the guarantee that
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++20 <--> C++26
-* path:      /inc/re_std/cpp/iterator/contiguous_iterator_tag.hpp
+* path:      /include/re_std/cpp/iterator/contiguous_iterator_tag.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

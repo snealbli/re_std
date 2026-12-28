@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   intcmp.hpp
+* re_std [utility]                                                    intcmp.hpp
 *
 * sign-safe integer comparison functions:
 *   cmp_equal, cmp_not_equal, cmp_less, cmp_greater, cmp_less_equal,
@@ -51,7 +51,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/intcmp.hpp
+* path:      /include/re_std/cpp/utility/intcmp.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.09
 *                                                            revised: 2026.12.22

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            forward_range.hpp
+* re_std [ranges]                                              forward_range.hpp
 *
 * forward_range concept-trait header:
 *   Provides the C++20 forward_range concept as a SFINAE-detection
@@ -30,7 +30,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/forward_range.hpp
+* path:      /include/re_std/cpp/ranges/forward_range.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.24

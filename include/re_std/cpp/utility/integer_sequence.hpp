@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                         integer_sequence.hpp
+* re_std [utility]                                          integer_sequence.hpp
 *
 * compile-time integer pack:
 *   integer_sequence<T, Is...> wraps a parameter pack of compile-time
@@ -38,7 +38,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/integer_sequence.hpp
+* path:      /include/re_std/cpp/utility/integer_sequence.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

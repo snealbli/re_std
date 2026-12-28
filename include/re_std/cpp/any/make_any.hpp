@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                 make_any.hpp
+* re_std [any]                                                      make_any.hpp
 *
 * make_any factory header:
 *   Provides factory functions for constructing re_std::any objects
@@ -26,7 +26,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/any/make_any.hpp
+* path:      /include/re_std/cpp/any/make_any.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.10
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                          insert_iterator.hpp
+* re_std [iterator]                                          insert_iterator.hpp
 *
 * output-iterator adaptor that inserts at a tracked position via
 * container.insert(iter, value). Unlike back/front_inserter, this
@@ -33,7 +33,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/iterator/insert_iterator.hpp
+* path:      /include/re_std/cpp/iterator/insert_iterator.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.08
 *                                                            revised: 2026.12.21

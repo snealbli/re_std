@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      literal_zero_helper.hpp
+* re_std [compare]                                       literal_zero_helper.hpp
 *
 * literal_zero_helper internal type:
 *   Pseudo-type accepted ONLY when its argument is the literal 0.
@@ -47,7 +47,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/compare/literal_zero_helper.hpp
+* path:      /include/re_std/cpp/compare/literal_zero_helper.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.17
 *                                                            revised: 2026.12.21

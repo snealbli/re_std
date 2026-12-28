@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      new_delete_resource.hpp
+* re_std [memory_resource]                               new_delete_resource.hpp
 *
 * the resource that asks operator new:
 *   What new_delete_resource() points to gives memory from ::operator new, at
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/new_delete_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/new_delete_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26

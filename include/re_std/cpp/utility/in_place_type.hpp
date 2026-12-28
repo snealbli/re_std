@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                            in_place_type.hpp
+* re_std [utility]                                             in_place_type.hpp
 *
 * in_place_type tag type and variable:
 *   Disambiguating tag for type-tagged in-place construction in
@@ -34,7 +34,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/utility/in_place_type.hpp
+* path:      /include/re_std/cpp/utility/in_place_type.hpp
 * link(s):   TBA
 * author(s): re_std team                                     created: 2026.05.02
 *                                                            revised: 2026.12.21

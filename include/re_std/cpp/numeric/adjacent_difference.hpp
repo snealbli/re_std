@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                      adjacent_difference.hpp
+* re_std [numeric]                                       adjacent_difference.hpp
 *
 * adjacent_difference algorithm header:
 * adjacent_difference(_first, _last, _d_first [, _op]) writes the
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/numeric/adjacent_difference.hpp
+* path:      /include/re_std/cpp/numeric/adjacent_difference.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                is_scalar.hpp
+* re_std [type_traits]                                             is_scalar.hpp
 *
 * is_scalar trait header:
 *   Yields true_type if Type is a scalar type (per [basic.types]):
@@ -36,7 +36,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/type_traits/is_scalar.hpp
+* path:      /include/re_std/cpp/type_traits/is_scalar.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21

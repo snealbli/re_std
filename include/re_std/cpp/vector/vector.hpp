@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                   vector.hpp
+* re_std [vector]                                                     vector.hpp
 *
 * An array that grows:
 *   re_std::vector<Type, Allocator> keeps its elements side by side, in room
@@ -56,7 +56,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/vector/vector.hpp
+* path:      /include/re_std/cpp/vector/vector.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.25

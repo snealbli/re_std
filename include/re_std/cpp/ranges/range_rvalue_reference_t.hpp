@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                 range_rvalue_reference_t.hpp
+* re_std [ranges]                                   range_rvalue_reference_t.hpp
 *
 * range_rvalue_reference_t header:
 *   Provides the C++20 range_rvalue_reference_t<R> alias —
@@ -27,7 +27,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/ranges/range_rvalue_reference_t.hpp
+* path:      /include/re_std/cpp/ranges/range_rvalue_reference_t.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.21

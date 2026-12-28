@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                time_zone.hpp
+* re_std [chrono]                                                  time_zone.hpp
 *
 * chrono::time_zone, a zone and all that its clocks ever did:
 *   What a tzdb has one of for each zone. It has a name and tells a time of UTC
@@ -29,7 +29,7 @@
 *
 *
 * requires:  C++11 <--> C++26
-* path:      /inc/re_std/cpp/chrono/time_zone.hpp
+* path:      /include/re_std/cpp/chrono/time_zone.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24

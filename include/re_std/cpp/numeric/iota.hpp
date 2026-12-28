@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                     iota.hpp
+* re_std [numeric]                                                      iota.hpp
 *
 * iota algorithm header:
 * iota(_first, _last, _value) fills [_first, _last) with values
@@ -25,7 +25,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/numeric/iota.hpp
+* path:      /include/re_std/cpp/numeric/iota.hpp
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.05.09
 *                                                            revised: 2026.12.21

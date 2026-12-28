@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                                                      map.hpp
+* re_std [map]                                                           map.hpp
 *
 * What is found by a key, each key once:
 *   re_std::map<Key, Mapped, Compare, Allocator> keeps pairs of a key and what
@@ -67,7 +67,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/map/map.hpp
+* path:      /include/re_std/cpp/map/map.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.25
 *                                                            revised: 2026.12.25

@@ -1,5 +1,5 @@
 /*******************************************************************************
-* djinterp [re_std]                               synchronized_pool_resource.hpp
+* re_std [memory_resource]                        synchronized_pool_resource.hpp
 *
 * pools of blocks for more than one thread:
 *   unsynchronized_pool_resource with a lock before it, so that any number of
@@ -22,7 +22,7 @@
 *
 *
 * requires:  C++98 <--> C++26
-* path:      /inc/re_std/cpp/memory_resource/synchronized_pool_resource.hpp
+* path:      /include/re_std/cpp/memory_resource/synchronized_pool_resource.hpp
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
