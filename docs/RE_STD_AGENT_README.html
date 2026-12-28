@@ -276,6 +276,7 @@ whose rules the body meets.</li>
 <pre><code>include/re_std/
 ├── config.h             configuration C and C++ both read
 ├── config.hpp           configuration only C++ needs; includes config.h
+├── version.h            the version, which up to 1.0.0 is djinterp's too
 ├── c/
 │   └── cstdint/dstdint.h    &lt;stdint.h&gt; and &lt;inttypes.h&gt;&#39;s formats
 └── cpp/
@@ -286,11 +287,14 @@ src/c/cstdint/dstdint.c   dstdint.h&#39;s compile-time checks
 tests/                    the suites
 docs/                     these pages, the catalogue, the workbooks
 scripts/                  the workbook tool, measure_re_std.py,
-                                 port_math_kernels.py,
-                                 gen_charconv_powers.py,
-                                 gen_format_characters.py,
-                                 gen_chrono_leap_seconds.py and
-                                 gen_chrono_windows_zones.py</code></pre>
+                          port_math_kernels.py,
+                          gen_charconv_powers.py,
+                          gen_format_characters.py,
+                          gen_chrono_leap_seconds.py and
+                          gen_chrono_windows_zones.py
+scripts/ci/               the checks, which are djinterp's; what they know of
+                          this tree is tree_rules.py
+cmake/, CMakeLists.txt    the package, and the build of the tests</code></pre>
 <p>There is no <code>internal/</code> folder. Helpers live in
 <code>namespace internal</code> beside what uses them.</p>
 <p><strong>Umbrella names are not uniform.</strong> Most have no
@@ -301,9 +305,9 @@ extension and take the module's name (<code>ratio/ratio</code>,
 <code>type_traits</code> and <code>utility</code> use <code>.hpp</code>.
 Eight modules have none. The modules page lists each. Match what the
 module does, and remember that a search for <code>*.hpp</code> does not
-see an extensionless file: the ladder and the style checker both miss
-them, which is how sixteen came to include a configuration header that
-is not there.</p>
+see an extensionless file: the ladder and the style checker missed them
+too until 2026-12-28, which is how sixteen came to include a configuration
+header that is not there.</p>
 <p><strong>Granularity has exceptions.</strong>
 <code>numbers/numbers.hpp</code> holds all thirteen constants, since a
 table of literals has no dependency to narrow.

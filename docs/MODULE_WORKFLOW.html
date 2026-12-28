@@ -261,7 +261,7 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># the tree&#39;s own gates</span></span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/ci/check_style.py <span class="at">--warnings</span> include/re_std/cpp/<span class="op">&lt;</span>module<span class="op">&gt;</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/ci/ladder.py <span class="at">--groups</span> re_std</span></code></pre></div>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/ci/ladder.py include/re_std/cpp/<span class="op">&lt;</span>module<span class="op">&gt;</span>/<span class="op">&lt;</span>header<span class="op">&gt;</span></span></code></pre></div>
 <p>A module is done when each facility has a line in
 <code>scripts/measure_probes.txt</code> that uses it, and that
 line passes at every level from the floor its row claims. Compiling the
@@ -282,9 +282,9 @@ The pattern is in <code>any/bad_any_cast.hpp</code> and
 needs C++11; <code>&lt;cstdlib&gt;</code> and
 <code>uninitialized_copy</code> have one and do not need it, and so are
 absent at C++98 for no reason.</li>
-<li><code>scripts/ci/ladder.py</code> and <code>check_style.py</code>
-read <code>*.hpp</code> alone. An extensionless umbrella is checked by
-<code>measure_re_std.py</code> and nothing else.</li>
+<li>A search for <code>*.hpp</code> does not see an umbrella, which has no
+extension. <code>scripts/ci/ladder.py</code> and
+<code>check_style.py</code> read it as they read any header.</li>
 </ul>
 <p>Output: <code>include/re_std/cpp/&lt;module&gt;/*.hpp</code>, the
 umbrella, and the probes.</p>

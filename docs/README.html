@@ -236,8 +236,8 @@ standards introduced, with the fixed-width integers for C as well. It
 includes nothing from djinterp and depends on nothing but a
 compiler.</p>
 <blockquote>
-<p><strong>State of 2026-12-25,</strong> measured on the tree at
-fa5de1993 with <code>&lt;random&gt;</code>,
+<p><strong>State of 2026-12-25,</strong> measured on djinterp's
+tree at fa5de1993, which re_std was a part of, with <code>&lt;random&gt;</code>,
 <code>&lt;valarray&gt;</code>, <code>&lt;charconv&gt;</code>,
 <code>&lt;string&gt;</code>, <code>&lt;format&gt;</code>,
 <code>&lt;print&gt;</code>, <code>&lt;vector&gt;</code>,
@@ -251,8 +251,10 @@ numbers here and on the two generated pages come from
 <code>scripts/measure_re_std.py</code>.</p>
 </blockquote>
 <h2 id="using-it">Using it</h2>
-<p>Put <code>inc/</code> on the include path, and include one facility's
-header or its module's umbrella:</p>
+<p>Put <code>include/</code> on the include path, or take the CMake
+package, <code>find_package(re_std)</code> or <code>FetchContent</code>,
+whose target is <code>re_std::re_std</code>. Include one facility's header or
+its module's umbrella:</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&lt;re_std/cpp/expected/expected.hpp&gt;</span><span class="pp">  </span><span class="co">// one facility</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&lt;re_std/cpp/span/span&gt;</span><span class="pp">              </span><span class="co">// the module</span></span>
@@ -289,7 +291,7 @@ too</td>
 </tr>
 <tr class="even">
 <td>Suites</td>
-<td>Those that the build knows, <code>all_re_std</code>, pass:
+<td>Those that the build knows pass:
 <code>&lt;algorithm&gt;</code>, <code>any</code>,
 <code>&lt;bitset&gt;</code>, <code>&lt;chrono&gt;</code>,
 <code>&lt;format&gt;</code>, <code>&lt;print&gt;</code>,
@@ -467,7 +469,7 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;cmath&gt;&#39;s and &lt;complex&gt;&#39;s kernels against djinterp&#39;s math module, which they</span></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># are copied from</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/port_math_kernels.py <span class="at">--check</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/port_math_kernels.py <span class="at">--check</span> <span class="at">--djinterp</span> <span class="op">&lt;</span>a checkout of djinterp<span class="op">&gt;</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;charconv&gt;&#39;s powers of ten against the script that writes them</span></span>
 <span id="cb2-7b"><a href="#cb2-7b" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/gen_charconv_powers.py <span class="at">--check</span></span>
 <span id="cb2-7d"><a href="#cb2-7d" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;format&gt;&#39;s characters against Unicode&#39;s (pip install regex unicodedata2)</span></span>
@@ -476,11 +478,11 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="
 <span id="cb2-7g"><a href="#cb2-7g" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-I</span> scripts/gen_chrono_leap_seconds.py <span class="at">--check</span></span>
 <span id="cb2-7c"><a href="#cb2-7c" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co"># the suites</span></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> build/cmake/config <span class="at">-B</span> /tmp/build</span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">--build</span> /tmp/build <span class="at">--target</span> all_re_std</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">-S</span> . <span class="at">-B</span> out</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="fu">cmake</span> <span class="at">--build</span> out <span class="kw">&amp;&amp;</span> <span class="ex">ctest</span> <span class="at">--test-dir</span> out</span>
 <span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co"># dstdint.h&#39;s matrix of levels, backends and targets</span></span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="ex">scripts/ci/check_dstdint.sh</span></span></code></pre></div>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="fu">bash</span> scripts/ci/check_dstdint.sh</span></code></pre></div>
 <h2 id="the-documents">The documents</h2>
 <table>
 <thead>
@@ -516,7 +518,7 @@ href="re_std_audit_2026-12-21.html">re_std_audit_2026-12-21.html</a></td>
 <tr class="even">
 <td><a
 href="re_std_spinoff_plan_2026-12-21.html">re_std_spinoff_plan_2026-12-21.html</a></td>
-<td>The plan for a repository of its own</td>
+<td>The plan for a repository of its own, carried out on 2026-12-28</td>
 </tr>
 <tr class="odd">
 <td><code>cpp/data/</code>, <code>c/data/</code></td>
