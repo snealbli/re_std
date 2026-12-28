@@ -31,8 +31,7 @@ import os
 import re
 import sys
 
-TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
-    __file__))))
+TREE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEADER = 'include/re_std/cpp/chrono/leap_second_table.hpp'
 SYSTEM = '/usr/share/zoneinfo/leapseconds'
 EPOCH = datetime.date(1970, 1, 1)
@@ -43,7 +42,7 @@ EXPIRES = re.compile(r'^#expires\s+\d+\s+\((\S+)')
 
 TOP = '''\
 /*******************************************************************************
-* djinterp [re_std]                                        leap_second_table.hpp
+* re_std [chrono]                                          leap_second_table.hpp
 *
 * The leap seconds that utc_clock counts:
 *   One entry for each second that was put in since 1970: the start of the day

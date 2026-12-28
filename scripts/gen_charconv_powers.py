@@ -29,8 +29,7 @@ import argparse
 import os
 import sys
 
-TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
-    __file__))))
+TREE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEADER = 'include/re_std/cpp/charconv/charconv_powers.hpp'
 LEAST = -342
 MOST = 324
@@ -38,7 +37,7 @@ BITS = 128
 
 TOP = '''\
 /*******************************************************************************
-* djinterp [re_std]                                          charconv_powers.hpp
+* re_std [charconv]                                          charconv_powers.hpp
 *
 * The powers of ten <charconv>'s fast paths multiply by, to 128 bits:
 *   Row n - charconv_least_power is 5^n with a power of two taken out, as an

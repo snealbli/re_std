@@ -36,8 +36,7 @@ import argparse
 import os
 import sys
 
-TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
-    __file__))))
+TREE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEADER = 'include/re_std/cpp/format/format_characters.hpp'
 COUNT = 0x110000
 
@@ -55,7 +54,7 @@ ALSO_WIDE = ((0x4DC0, 0x4DFF), (0x1F300, 0x1F5FF), (0x1F900, 0x1F9FF))
 
 TOP = '''\
 /*******************************************************************************
-* djinterp [re_std]                                        format_characters.hpp
+* re_std [format]                                          format_characters.hpp
 *
 * What <format> knows of each Unicode character:
 *   Characters that follow each other and are alike are one entry of the table:

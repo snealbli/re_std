@@ -2,10 +2,10 @@
 #*******************************************************************************
 # re_std [scripts]                                          port_math_kernels.py
 #
-# Writes re_std's elementary-function kernels, kernel_*.hpp in include/re_std/cpp's
-# cmath and complex, from djinterp's math module. re_std includes nothing of
-# djinterp's, so it takes a copy; made by a script, the copy is made again when
-# a kernel there changes, and is not edited here.
+# Writes re_std's elementary-function kernels, kernel_*.hpp in cmath/ and
+# complex/ under include/re_std/cpp, from djinterp's math module. re_std
+# includes nothing of djinterp's, so it takes a copy; made by a script, the copy
+# is made again when a kernel there changes, and is not edited here.
 #   FOR <cmath>, the pure bodies, which a constant expression takes.
 #   What is taken is what twenty-four functions need, from sin to pow: each
 # one's pure body, and every function and struct that body reaches. The math
@@ -21,8 +21,10 @@
 # over the real functions it calls. Where that text computes a NaN, which no
 # constant expression may, it is changed on the way: COMPLEX_MENDS says how.
 #
-#   usage:   python3 -I scripts/port_math_kernels.py [options]
-#   options: --tree DIR   the tree (default: the one this script is in)
+#   usage:   python3 -I scripts/port_math_kernels.py --djinterp DIR [options]
+#   options: --djinterp DIR
+#                         a checkout of djinterp, or the folder djinterp/ in it
+#            --tree DIR   re_std's tree (default: the one this script is in)
 #            --out DIR    where cmath's headers go, and complex's beside them
 #                         (default: the tree's cmath/)
 #            --check      write nothing; fail if a header would change
@@ -647,7 +649,7 @@ def banner(name, files, text, date, module='cmath', target=TARGET):
     """A generated header's banner: text is what it holds, or the paragraphs
     themselves."""
     rule = '*' * 79
-    title = '* djinterp [re_std]'
+    title = '* re_std [%s]' % module
     lines = ['/' + rule, title + name.rjust(80 - len(title)), '*',
              "* %s module, a kernel header:" % module]
     body = text if files is None else [
@@ -1213,11 +1215,11 @@ def complex_function(writer, found, name, kind):
         body)
 
 
-def complex_texts(tree):
+def complex_texts(math):
     """The text to port of each kernel, helper and struct, by its name."""
     read = {}
     for name in COMPLEX_FILES:
-        with open(os.path.join(tree, SOURCE, COMPLEX_SOURCE, name),
+        with open(os.path.join(math, SOURCE, COMPLEX_SOURCE, name),
                   encoding='utf-8') as handle:
             text = handle.read().replace('\r\n', '\n')
         for found in COMPLEX_FUNCTION.finditer(text):
@@ -1335,25 +1337,27 @@ def complex_part(part, texts, writer, date):
 def main():
     """Reads the math module and writes re_std's kernel headers."""
     parser = argparse.ArgumentParser(description='Port the math kernels.')
-    parser.add_argument('--tree', default=os.path.join(HERE, '..', '..'))
+    parser.add_argument('--djinterp', required=True)
+    parser.add_argument('--tree', default=os.path.join(HERE, '..'))
     parser.add_argument('--out')
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--date',
                         default=datetime.date.today().strftime('%Y.%m.%d'))
     options = parser.parse_args()
     out = options.out or os.path.join(options.tree, TARGET)
+    math = options.djinterp
+    if not os.path.isdir(os.path.join(math, SOURCE)):
+        math = os.path.join(math, 'djinterp')
     items, functions = {}, {}
     try:
         for part in PARTS:
             for source in part[1]:
-                items[source] = read_items(os.path.join(options.tree, SOURCE,
-                                                        source))
+                items[source] = read_items(os.path.join(math, SOURCE, source))
         # the long double texts, to compare the float ones with
         others = ['real/exponential/exponential_ldbl.h', 'real/power_ldbl.h']
         read = dict(items)
         for source in others:
-            read[source] = read_items(os.path.join(options.tree, SOURCE,
-                                                   source))
+            read[source] = read_items(os.path.join(math, SOURCE, source))
         for found in [item[1] for listed in read.values() for item in listed
                       if item[0] == 'function']:
             # the double's own, and the faces C++ overloads, are not taken
@@ -1386,7 +1390,7 @@ def main():
         wanted = {'function': names, 'struct': used}
         written = {part[0]: write_part(part, items, wanted, writer,
                                        options.date) for part in PARTS}
-        texts = complex_texts(options.tree)
+        texts = complex_texts(math)
         writer = ComplexWriter(functions)
         written.update({'../complex/' + part[0]:
                         complex_part(part, texts, writer, options.date)

@@ -356,13 +356,13 @@ def main():
     parser.add_argument('--against-std', action='store_true')
     parser.add_argument('--json')
     parser.add_argument('--jobs', type=int, default=os.cpu_count() or 1)
-    parser.add_argument('--tree', default=os.path.join(HERE, '..', '..'))
+    parser.add_argument('--tree', default=os.path.join(HERE, '..'))
     options = parser.parse_args()
     parts = options.only.split(',')
     options.levels = options.levels.split(',')
     options.cxx = [name for name in options.cxx.split(',')
                    if shutil.which(name)]
-    root = os.path.join(os.path.abspath(options.tree), 'inc', 're_std')
+    root = os.path.join(os.path.abspath(options.tree), 'include', 're_std')
 
     if not options.cxx or not os.path.isdir(root) or set(parts) - set(PARTS):
         print('measure_re_std: no compiler, no include/re_std, or an unknown '

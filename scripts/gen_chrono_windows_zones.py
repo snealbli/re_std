@@ -27,15 +27,14 @@ import os
 import re
 import sys
 
-TREE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(
-    __file__))))
+TREE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEADER = 'include/re_std/cpp/chrono/windows_zones.hpp'
 ZONE = re.compile(r'<mapZone\s+other="([^"]+)"\s+territory="001"\s+'
                   r'type="([^" ]+)')
 
 TOP = '''\
 /*******************************************************************************
-* djinterp [re_std]                                            windows_zones.hpp
+* re_std [chrono]                                              windows_zones.hpp
 *
 * What Windows calls the time zones:
 *   Windows has names of its own, Eastern Standard Time for America/New_York.

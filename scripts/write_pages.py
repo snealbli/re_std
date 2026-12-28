@@ -224,13 +224,13 @@ def main():
     """Reads the catalogue and the measurement, and writes both pages."""
     parser = argparse.ArgumentParser(description='Write re_std\'s pages.')
     parser.add_argument('measurement')
-    parser.add_argument('--tree', default=os.path.join(HERE, '..', '..'))
+    parser.add_argument('--tree', default=os.path.join(HERE, '..'))
     parser.add_argument('--out')
     parser.add_argument('--date',
                         default=datetime.date.today().isoformat())
     parser.add_argument('--revision')
     options = parser.parse_args()
-    docs = os.path.join(options.tree, 'docs', 're_std')
+    docs = os.path.join(options.tree, 'docs')
     out = options.out or docs
 
     if not shutil.which('pandoc'):

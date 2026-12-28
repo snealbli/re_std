@@ -44,7 +44,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "workbook"))
+sys.path.insert(0, os.path.join(HERE, "workbook"))
 
 import build_coverage_workbook as bcw  # noqa: E402
 
@@ -57,11 +57,11 @@ LANGS = ("cpp", "c")
 
 
 def default_data_dir(lang):
-    return os.path.join("docs", "re_std", lang, "data")
+    return os.path.join("docs", lang, "data")
 
 
 def default_output(lang):
-    return os.path.join("docs", "re_std", lang, f"re_std_{lang}_coverage.xlsx")
+    return os.path.join("docs", lang, f"re_std_{lang}_coverage.xlsx")
 
 
 # Only the keys that differ from build_coverage_workbook.DEFAULT_CONFIG are
