@@ -17,17 +17,18 @@
 *                                                            revised: 2026.12.23
 *******************************************************************************/
 // std
-#include <cstddef>    // std::size_t
-#include <iterator>   // std::back_inserter
-#include <limits>     // std::numeric_limits
-#include <list>       // std::list
-#include <locale>     // std::locale, std::numpunct
-#include <map>        // std::map
-#include <set>        // std::set
-#include <string>     // std::string
-#include <tuple>      // std::tuple
-#include <utility>    // std::pair
-#include <vector>     // std::vector
+#include <cstddef>      // std::size_t
+#include <iterator>     // std::back_inserter
+#include <limits>       // std::numeric_limits
+#include <list>         // std::list
+#include <locale>       // std::locale, std::numpunct
+#include <map>          // std::map
+#include <set>          // std::set
+#include <string>       // std::string
+#include <tuple>        // std::tuple
+#include <type_traits>  // std::is_default_constructible
+#include <utility>      // std::pair
+#include <vector>       // std::vector
 #if (__cplusplus >= 202002L)
     #include <version>  // __cpp_lib_format
 #endif
@@ -39,10 +40,11 @@
 #include <djinterp/cpp/djinterp.hpp>  // framework root
 #include <djinterp/modules/test/c/test_suite.h>  // D_TEST_*
 // re_std
-#include "../../../include/re_std/cpp/format/format"  // the module
+#include "../../../include/re_std/cpp/format/format"             // the module
 #include "../../../include/re_std/cpp/format/format_locale.hpp"  // with a locale
-#include "../../../include/re_std/cpp/tuple/tuple"           // tuple
-#include "../../../include/re_std/cpp/utility/make_pair.hpp"  // make_pair
+#include "../../../include/re_std/cpp/optional/optional.hpp"     // optional
+#include "../../../include/re_std/cpp/tuple/tuple"               // tuple
+#include "../../../include/re_std/cpp/utility/make_pair.hpp"     // make_pair
 
 
 NS_DJINTERP
@@ -647,6 +649,14 @@ namespace
         D_TEST_REQUIRE(refuses("{::s}", numbers));
         D_TEST_REQUIRE(refuses("{:ns}", letters));
         D_TEST_REQUIRE(refuses("{:s:}", letters));
+
+        // an optional is a range, and is not written as one
+        D_TEST_REQUIRE((std::is_default_constructible<
+                            re_std::formatter<std::vector<int>,
+                                              char> >::value));
+        D_TEST_REQUIRE((!std::is_default_constructible<
+                            re_std::formatter<re_std::optional<int>,
+                                              char> >::value));
 
         return true;
     }
