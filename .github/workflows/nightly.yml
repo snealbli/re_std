@@ -1,0 +1,120 @@
+# re_std - .github/workflows/nightly.yml
+#
+#   Over the whole library: the full ladder, every header at every level with
+# GCC and Clang, in four parts side by side; and the tests three times more:
+# with Clang's address and undefined-behavior sanitizers, optimized by GCC 14
+# as a release builds them, and on macOS with Apple's Clang and its library.
+#   It is started by hand. A schedule for every night goes in where the comment
+# below has it once the repository is public, since a private one pays for each
+# minute, and for macOS's ten times.
+
+name: nightly
+
+on:
+  # schedule:
+  #   - cron: '47 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  ladder:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    name: ladder (${{ matrix.part }} of 4)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: the full ladder
+        run: >
+          python3 -I scripts/ci/ladder.py
+          --shard ${{ matrix.part }}/4
+          --json "$RUNNER_TEMP/ladder.json"
+
+      - name: keep the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ladder-${{ matrix.part }}
+          path: ${{ runner.temp }}/ladder.json
+
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: sanitizers
+            os: ubuntu-24.04
+            cc: clang-18
+            cxx: clang++-18
+            type: Debug
+            flags: >-
+              -g1 -fno-omit-frame-pointer -fsanitize=address,undefined
+              -fno-sanitize-recover=undefined
+          - name: optimized
+            os: ubuntu-24.04
+            cc: gcc-14
+            cxx: g++-14
+            type: Release
+            flags: ''
+          - name: macos
+            os: macos-15
+            cc: clang
+            cxx: clang++
+            type: Debug
+            flags: ''
+    name: tests (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: the compiler
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-14 g++-14 libclang-rt-18-dev
+
+      - name: the djinterp that DTest comes from
+        id: dtest
+        run: echo "ref=$(bash scripts/ci/dtest_ref.sh)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        with:
+          repository: djinterp/djinterp
+          ref: ${{ steps.dtest.outputs.ref }}
+          path: out/djinterp
+
+      - name: configure
+        id: configure
+        env:
+          CC: ${{ matrix.cc }}
+          CXX: ${{ matrix.cxx }}
+          CFLAGS: ${{ matrix.flags }}
+          CXXFLAGS: ${{ matrix.flags }}
+        run: >
+          cmake -S . -B out/build -DCMAKE_BUILD_TYPE=${{ matrix.type }}
+          "-DFETCHCONTENT_SOURCE_DIR_DJINTERP=$PWD/out/djinterp"
+
+      - name: build
+        run: cmake --build out/build --parallel 4 -- -k
+
+      #   a suite that asks for more memory than there is wants a null pointer,
+      # which malloc gives and the sanitizer by default does not
+      - name: test
+        if: ${{ !cancelled() && steps.configure.outcome == 'success' }}
+        env:
+          ASAN_OPTIONS: allocator_may_return_null=1
+          UBSAN_OPTIONS: print_stacktrace=1
+        run: >
+          ctest --test-dir out/build --output-on-failure --parallel 4
+          --timeout 1800

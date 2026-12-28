@@ -1,0 +1,217 @@
+# re_std - .github/workflows/ci.yml
+#
+#   On every push to main or to a release's branch, and every pull request: the
+# gates (the style of every file, what the umbrella headers bring in, every
+# header in one program, single hyphens in prose, each folder's kinds of file,
+# line endings, the version, which up to 1.0.0 is djinterp's too, and no lane
+# named in an added line or a commit message); the ladder over the headers that
+# changed, at every level with GCC and Clang, in four parts side by side; the
+# tests with GCC, Clang and MSVC; and dstdint.h's checks, built in every
+# configuration they were written for.
+#   The checks are djinterp's, byte for byte, and scripts/ci/tree_rules.py is
+# what they know of this tree.
+#   One run says every failure it can: each gate runs whatever an earlier gate
+# found, the build keeps going past a unit that fails, and the tests run over
+# whatever was built.
+#   The Windows job doesn't fail the run until it has passed once.
+
+name: ci
+
+on:
+  push:
+    branches: [main, 'release/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  gates:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: the base
+        id: base
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="$(bash scripts/ci/push_base.sh)"
+          echo "rev=$base" >> "$GITHUB_OUTPUT"
+          git log --format='%B' "$base..HEAD" > "$RUNNER_TEMP/messages.txt"
+
+      - name: the style of every file
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_style.py
+
+      - name: the umbrella headers
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_umbrellas.py
+
+      - name: every header in one program
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_one_program.py
+
+      - name: every header after another system's names
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_one_program.py --names c17 c++98 c++17
+
+      - name: every header without exceptions
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: >
+          python3 -I scripts/ci/check_one_program.py
+          --flag=-fno-exceptions c++98 c++11 c++17 c++20
+
+      #   macOS and the BSDs have LLVM's C++ library, and Linux GCC's, which
+      # every build here links: what LLVM's lacks shows in no other step
+      - name: every header with LLVM's C++ library
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libc++-18-dev libc++abi-18-dev
+          python3 -I scripts/ci/check_one_program.py --cxx clang++-18 \
+              --flag=-stdlib=libc++ c++98 c++11 c++17 c++20 c++23
+
+      - name: single hyphens in prose
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_hyphens.py
+
+      - name: each folder's kinds of file
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_file_kinds.py
+
+      - name: line endings
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_eol.py
+
+      - name: the version
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: python3 -I scripts/ci/check_version.py
+
+      - name: the version, and djinterp's
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        env:
+          BRANCH: ${{ github.base_ref || github.ref_name }}
+        run: bash scripts/ci/check_same_version.sh "$BRANCH"
+
+      - name: no lane named
+        if: ${{ !cancelled() && steps.base.outcome == 'success' }}
+        run: >
+          python3 -I scripts/ci/check_lane_names.py
+          --base "${{ steps.base.outputs.rev }}"
+          --message "$RUNNER_TEMP/messages.txt"
+
+  #   The ladder over the changed units, in four parts side by side: a push
+  # that touches some hundreds of headers compiles tens of thousands of times,
+  # and a pull request waits for the last of them. nightly.yml has it over
+  # every header.
+  ladder:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    name: ladder (${{ matrix.part }} of 4)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: the base
+        id: base
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="$(bash scripts/ci/push_base.sh)"
+          echo "rev=$base" >> "$GITHUB_OUTPUT"
+
+      - name: the ladder over the changed headers
+        run: >
+          python3 -I scripts/ci/ladder.py
+          --changed "${{ steps.base.outputs.rev }}"
+          --shard ${{ matrix.part }}/4
+
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # keep: the native tool's keep-going switch (MSBuild keeps going)
+          - { name: gcc,   os: ubuntu-24.04, cc: gcc,   cxx: g++,     keep: -k }
+          - { name: clang, os: ubuntu-24.04, cc: clang, cxx: clang++, keep: -k }
+          - { name: msvc,  os: windows-2022, cc: cl,    cxx: cl,      keep: '' }
+    name: tests (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.name == 'msvc' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: the djinterp that DTest comes from
+        id: dtest
+        run: echo "ref=$(bash scripts/ci/dtest_ref.sh)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        with:
+          repository: djinterp/djinterp
+          ref: ${{ steps.dtest.outputs.ref }}
+          path: out/djinterp
+
+      - name: configure
+        id: configure
+        env:
+          CC: ${{ matrix.cc }}
+          CXX: ${{ matrix.cxx }}
+        run: >
+          cmake -S . -B out/build -DCMAKE_BUILD_TYPE=Debug
+          "-DFETCHCONTENT_SOURCE_DIR_DJINTERP=$PWD/out/djinterp"
+
+      - name: build
+        env:
+          KEEP: ${{ matrix.keep }}
+        run: >
+          cmake --build out/build --config Debug --parallel 4
+          ${KEEP:+-- $KEEP}
+
+      - name: test
+        if: ${{ !cancelled() && steps.configure.outcome == 'success' }}
+        run: >
+          ctest --test-dir out/build -C Debug --output-on-failure --parallel 4
+          --timeout 600
+
+  #   dstdint.h's two checks. None passes a row it cannot run, so the job gives
+  # them every tool their rows need: gcc's 32-bit libraries, and zig from pip
+  # at the version scripts/ci/requirements.txt pins.
+  dstdint:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/ci/requirements.txt
+
+      - name: gcc's 32-bit libraries, and zig
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-multilib g++-multilib
+          python3 -m pip install -r scripts/ci/requirements.txt
+
+      - name: dstdint, in every configuration its checks were written for
+        run: bash scripts/ci/check_dstdint.sh

@@ -1,0 +1,5 @@
+# re_std: what scripts/ci/check_dstdint.sh installs from pip, at the version CI
+# installs (.github/workflows/ci.yml, its dstdint job): zig, whose C compiler
+# and C library headers build dstdint.h for the platforms a runner is not.
+#   python3 -m pip install -r scripts/ci/requirements.txt
+ziglang==0.17.1
