@@ -1,40 +1,20 @@
-# ============================================================================
-# djinterp [test] : restd move-family test module wiring
+# =============================================================================
+# re_std [test]                                                   CMakeLists.txt
 #
-#   Header-only leaf recipe for the restd move-family suite. The runner
-# (move_family_tests_runner.cpp) lives beside this file; the per-section
-# translation units live under the tests tree. Globbing the sections keeps the
-# list maintenance-free as sections are added or removed.
-#
-#   This suite is cross-cutting: it exercises headers from several restd
-# components (utility, algorithm, memory, iterator, type_traits), all reached
-# from the standard include root that djinterp_add_test_executable adds
-# automatically. The leaf therefore only needs the tests directory on the
-# include path (for the bare "move_family_tests.hpp" include).
-#
-#   Slug: re_std/cpp/move_family
-#     suite header : ${DJINTERP_TESTS_ROOT}/re_std/cpp/move_family_tests.hpp
-#     sections     : ${DJINTERP_TESTS_ROOT}/re_std/cpp/move_family_tests_*.cpp
-#     runner       : ${CMAKE_CURRENT_SOURCE_DIR}/move_family_tests_runner.cpp
-# ============================================================================
+#   Test leaf for the move family, which runs through several of re_std's
+# components (utility, algorithm, memory, iterator and type_traits): the
+# runner and a unit for each section, all in this directory, in DTest's C++
+# face.
+# =============================================================================
 
-set(_tests_dir "${DJINTERP_TESTS_ROOT}/re_std/cpp")
-
-# every per-section translation unit for this suite
-file(GLOB _sources CONFIGURE_DEPENDS "${_tests_dir}/move_family_tests_*.cpp")
-
-# never sweep in a hand-rolled entry point
-list(FILTER _sources EXCLUDE REGEX "_main\\.cpp$")
-
-# The sections and runner include a bare "move_family_tests.hpp", and the suite
-# header reaches the headers under test via their restd / djinterp include paths
-# from the auto-added include root.
-djinterp_add_test_executable(move_family_tests
-    SOURCES
-        "${CMAKE_CURRENT_SOURCE_DIR}/move_family_tests_runner.cpp"
-        ${_sources}
-    INCLUDES
-        "${_tests_dir}")
-
-# and the leaves below: re_std's C++ suites by component
-djinterp_add_test_subtree(all_re_std_cpp)
+re_std_add_test(re_std_move_family_tests
+    SOURCES move_family_tests_runner.cpp
+            move_family_tests_algorithm_move.cpp
+            move_family_tests_iter_move.cpp
+            move_family_tests_move_backward.cpp
+            move_family_tests_move_if_noexcept.cpp
+            move_family_tests_move_iterator.cpp
+            move_family_tests_traits.cpp
+            move_family_tests_uninitialized_move.cpp
+            move_family_tests_uninitialized_move_n.cpp
+            move_family_tests_utility_move.cpp)
