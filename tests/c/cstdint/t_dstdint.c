@@ -50,7 +50,7 @@
 * path:      /tests/c/cstdint/t_dstdint.c
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.09.29
-*                                                            revised: 2026.12.19
+*                                                            revised: 2026.12.28
 *******************************************************************************/
 // std
 #include <limits.h>  // CHAR_BIT
@@ -61,9 +61,6 @@
 #endif  // T_DSTDINT_FREESTANDING
 // re_std
 #include "../../../include/re_std/c/cstdint/dstdint.h"  // module under test
-// djinterp
-#include <djinterp/env/env.h>  // D_ENV_LANG_USING_CPP,
-                               // D_ENV_LANG_C_STANDARD
 // DTest, when the leaf builds the harness as a suite (T_DSTDINT_DTEST); after
 // the header under test, so the header is read as a standalone build reads it
 #if ( defined(T_DSTDINT_DTEST) &&                                             \
@@ -88,13 +85,22 @@
     #error "t_dstdint.c: <stdio.h> declared types this build cannot spell"
 #endif
 
-// the 8-bit families' scanf formats use `hh`, which C++ before C++11 lacks
-#if ( (D_ENV_LANG_USING_CPP == 0) ||                                          \
-      (D_ENV_LANG_IS_CPP11_OR_HIGHER) )
+// the 8-bit families' scanf formats use `hh`, which C++ before C++11 lacks.
+// MSVC says its level in _MSVC_LANG, and that is C++14's at the least
+#if ( !defined(__cplusplus)     ||                                            \
+      (__cplusplus >= 201103L)  ||                                            \
+      defined(_MSVC_LANG) )
     #define T_SCANF_8 1
 #else
     #define T_SCANF_8 0
 #endif
+
+// the level of C, which MSVC states only where it is asked for one
+#ifdef __STDC_VERSION__
+    #define T_C_STANDARD __STDC_VERSION__
+#else
+    #define T_C_STANDARD 0
+#endif  // __STDC_VERSION__
 
 #ifndef T_DSTDINT_FREESTANDING
 
@@ -679,14 +685,14 @@ main(
     (void)d_test_suite_describe(dj_internal_tests_suite,
                                 "re_std/c/cstdint/dstdint.h: the formats of "
                                 "the fixed-width integers");
-#if (D_ENV_LANG_USING_CPP == 1)
+#ifdef __cplusplus
     (void)d_test_suite_note(dj_internal_tests_suite,
                             "language=C++ %ld",
                             (long)__cplusplus);
 #else
     (void)d_test_suite_note(dj_internal_tests_suite,
                             "language=C %ld",
-                            (long)D_ENV_LANG_C_STANDARD);
+                            (long)T_C_STANDARD);
 #endif
     (void)d_test_suite_note(dj_internal_tests_suite,
                             "iso_strict=%d\nbackend=%s\npresent=%s",
@@ -722,10 +728,10 @@ main(
 int
 main(void)
 {
-#if (D_ENV_LANG_USING_CPP == 1)
+#ifdef __cplusplus
     printf("t_dstdint: C++ %ld, ", (long)__cplusplus);
 #else
-    printf("t_dstdint: C %ld, ", (long)D_ENV_LANG_C_STANDARD);
+    printf("t_dstdint: C %ld, ", (long)T_C_STANDARD);
 #endif
 
 #if RE_STD_CFG_ISO_STRICT
