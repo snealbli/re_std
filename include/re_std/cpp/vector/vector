@@ -29,8 +29,8 @@
 *                                                            revised: 2026.12.26
 *******************************************************************************/
 
-#ifndef RE_STD_VECTOR_VECTOR
-#define RE_STD_VECTOR_VECTOR 1
+#ifndef RE_STD_VECTOR
+#define RE_STD_VECTOR 1
 
 // re_std
 #include "./vector.hpp"                  // vector
@@ -43,4 +43,4 @@
 #include "../iterator/range_access.hpp"  // begin, end, size, data ...
 
 
-#endif  // RE_STD_VECTOR_VECTOR
+#endif  // RE_STD_VECTOR

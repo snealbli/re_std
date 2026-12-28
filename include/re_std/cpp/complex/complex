@@ -43,8 +43,8 @@
 *                                                            revised: 2026.12.22
 *******************************************************************************/
 
-#ifndef RE_STD_COMPLEX_COMPLEX
-#define RE_STD_COMPLEX_COMPLEX 1
+#ifndef RE_STD_COMPLEX
+#define RE_STD_COMPLEX 1
 
 // re_std
 #include "../../config.hpp"             // RE_STD_* configuration
@@ -64,4 +64,4 @@
 #include "./complex_get.hpp"            // get<I>
 
 
-#endif  // RE_STD_COMPLEX_COMPLEX
+#endif  // RE_STD_COMPLEX

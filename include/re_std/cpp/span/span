@@ -20,15 +20,30 @@
 *   Not a dependency: <string_view>. span has no relationship to
 *   basic_string_view; the two modules are independent.
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <span>, or one of the headers
+* it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/span/span
 * link(s):   TBA
 * author(s): re_std contributors                             created: 2026.06.04
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_SPAN_SPAN
-#define RE_STD_SPAN_SPAN 1
+#ifndef RE_STD_SPAN
+#define RE_STD_SPAN 1
 
 #include "./dynamic_extent.hpp"
 #include "./span.hpp"
@@ -36,4 +51,5 @@
 #include "./as_writable_bytes.hpp"
 #include "../iterator/range_access.hpp"
 
-#endif  // RE_STD_SPAN_SPAN
+
+#endif  // RE_STD_SPAN

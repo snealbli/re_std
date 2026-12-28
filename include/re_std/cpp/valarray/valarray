@@ -39,8 +39,8 @@
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_VALARRAY_VALARRAY
-#define RE_STD_VALARRAY_VALARRAY 1
+#ifndef RE_STD_VALARRAY
+#define RE_STD_VALARRAY 1
 
 // re_std
 #include "../../config.hpp"              // RE_STD_* configuration
@@ -56,4 +56,4 @@
 #include "../iterator/range_access.hpp"  // begin, end, size ...
 
 
-#endif  // RE_STD_VALARRAY_VALARRAY
+#endif  // RE_STD_VALARRAY

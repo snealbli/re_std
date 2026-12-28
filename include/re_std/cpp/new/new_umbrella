@@ -29,20 +29,35 @@
 *     hardware_interference_size.hpp      - C++17 back-port (portable defaults)
 *     destroying_delete.hpp               - C++20 back-port (gated C++11+)
 *
-*   Placement new is a language operator, not a function — `#include
+*   Placement new is a language operator, not a function - `#include
 * <new>` directly gives you the operator overloads. re_std does not
 * and cannot reimplement them; user code that needs placement new
 * should `#include <new>` directly.
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <new>, or one of the headers
+* it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/new/new_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.10.01
 *******************************************************************************/
 
-#ifndef RE_STD_NEW_NEW_UMBRELLA
-#define RE_STD_NEW_NEW_UMBRELLA 1
+#ifndef RE_STD_NEW_UMBRELLA
+#define RE_STD_NEW_UMBRELLA 1
 
 #include "./bad_alloc.hpp"
 #include "./bad_array_new_length.hpp"
@@ -54,4 +69,4 @@
 #include "./destroying_delete.hpp"
 
 
-#endif  // RE_STD_NEW_NEW_UMBRELLA
+#endif  // RE_STD_NEW_UMBRELLA

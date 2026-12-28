@@ -29,8 +29,8 @@
 *                                                            revised: 2026.12.26
 *******************************************************************************/
 
-#ifndef RE_STD_LIST_LIST
-#define RE_STD_LIST_LIST 1
+#ifndef RE_STD_LIST
+#define RE_STD_LIST 1
 
 // re_std
 #include "./list.hpp"                    // list
@@ -41,4 +41,4 @@
 #include "../iterator/range_access.hpp"  // begin, end, size ...
 
 
-#endif  // RE_STD_LIST_LIST
+#endif  // RE_STD_LIST

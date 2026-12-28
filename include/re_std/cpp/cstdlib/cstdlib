@@ -12,20 +12,20 @@
 * free; atexit's handlers must land on the runtime's list; getenv reads
 * the process environment; the multibyte functions read the active
 * locale. A reimplementation would be a second, disconnected copy of
-* state the process already has one of -- so re_std::malloc IS
+* state the process already has one of - so re_std::malloc IS
 * std::malloc, and a pointer crosses between the two spellings freely.
 *
 *   This is the same reasoning as <new> and <typeinfo>, and the opposite
 * of <bitset> or <expected>, which are pure library code re_std owns
 * outright.
 *
-*   GRANULARITY IS BY FAMILY, NOT BY SYMBOL -- A DOCUMENTED EXCEPTION:
+*   GRANULARITY IS BY FAMILY, NOT BY SYMBOL - A DOCUMENTED EXCEPTION:
 *   The module's forty-odd symbols are grouped into eight headers by what
 * they do. The usual one-symbol-per-header rule exists to narrow
 * compile-time dependencies, and it has nothing to narrow here: every
 * symbol has the identical dependency, <cstdlib> itself. Forty headers
 * each holding one using-declaration and the same #include would buy
-* nothing. Families are the useful unit instead -- a caller who wants
+* nothing. Families are the useful unit instead - a caller who wants
 * only the termination functions includes process_control.hpp:
 *
 *     string_conversion.hpp   atof, atoi, atol, atoll, strtod, strtof,
@@ -58,15 +58,30 @@
 * malloc, from_chars over atoi. The C functions are surfaced for
 * interoperation and for porting, not as recommendations.
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <cstdlib>, or one of the
+* headers it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/cstdlib/cstdlib
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_CSTDLIB_CSTDLIB
-#define RE_STD_CSTDLIB_CSTDLIB 1
+#ifndef RE_STD_CSTDLIB
+#define RE_STD_CSTDLIB 1
 
 // re_std
 #include "../../config.hpp"  // RE_STD_* configuration
@@ -81,4 +96,4 @@
 #include "./multibyte.hpp"
 
 
-#endif  // RE_STD_CSTDLIB_CSTDLIB
+#endif  // RE_STD_CSTDLIB

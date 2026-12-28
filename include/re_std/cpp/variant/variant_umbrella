@@ -23,26 +23,41 @@
 *     variant_hash.hpp                    - hash<variant<Ts...>>
 *
 *   PORTABILITY:
-*   The entire module is gated on C++11+. No C++98 back-port path —
+*   The entire module is gated on C++11+. No C++98 back-port path -
 * the design requires variadic templates, rvalue references,
 * defaulted/deleted special members, and union-with-non-trivial-
 * members.
 *
 *   NOT SHIPPED (deferred to a follow-up phase):
-*     - Reference alternatives variant<T&, U> — rebinding semantics
+*     - Reference alternatives variant<T&, U> - rebinding semantics
 *     - Allocator-aware ctors
 *     - Conditional triviality of special member functions
 *     - Full constexpr surface
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <variant>, or one of the
+* headers it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/variant/variant_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.22
 *******************************************************************************/
 
-#ifndef RE_STD_VARIANT_VARIANT_UMBRELLA
-#define RE_STD_VARIANT_VARIANT_UMBRELLA 1
+#ifndef RE_STD_VARIANT_UMBRELLA
+#define RE_STD_VARIANT_UMBRELLA 1
 
 #include "./monostate.hpp"
 #include "./bad_variant_access.hpp"
@@ -61,4 +76,4 @@
 #include "./variant_hash.hpp"
 
 
-#endif  // RE_STD_VARIANT_VARIANT_UMBRELLA
+#endif  // RE_STD_VARIANT_UMBRELLA

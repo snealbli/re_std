@@ -24,15 +24,30 @@
 * what C++98 cannot spell (moves, in_place, the monadic operations,
 * operator bool), so code written to it means the same at every level.
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <expected>, or one of the
+* headers it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/expected/expected_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.10.04
 *******************************************************************************/
 
-#ifndef RE_STD_EXPECTED_EXPECTED_UMBRELLA
-#define RE_STD_EXPECTED_EXPECTED_UMBRELLA 1
+#ifndef RE_STD_EXPECTED_UMBRELLA
+#define RE_STD_EXPECTED_UMBRELLA 1
 
 #include "./unexpect.hpp"
 #include "./bad_expected_access.hpp"
@@ -43,4 +58,4 @@
 #include "./expected_swap.hpp"
 
 
-#endif  // RE_STD_EXPECTED_EXPECTED_UMBRELLA
+#endif  // RE_STD_EXPECTED_UMBRELLA

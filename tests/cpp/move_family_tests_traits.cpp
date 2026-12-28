@@ -5,7 +5,7 @@
 * requires:  C++20
 * path:      /tests/cpp/move_family_tests_traits.cpp
 * link(s):   TBA
-* author(s): TBA                                                    created: TBA
+* author(s): TBA                                             created: 2026.07.10
 *                                                            revised: 2026.12.21
 *******************************************************************************/
 // djinterp [test] : move_family_tests_traits.cpp

@@ -1,18 +1,19 @@
-/******************************************************************************
+/*******************************************************************************
 * re_std [core]                                     move_family_tests_runner.cpp
 *
-*   Entry point for the restd move-family unit-test module. Defines
-* DTEST_SPEC_MODE so the suite header compiles its move_family_spec() provider,
-* builds the default option set, requests a PDF report, and hands the module
-* spec to run_module. The section translation units supply the predicate bodies
-* the spec's entries reference.
+*   Entry point for the move family's suite. Defines DTEST_SPEC_MODE so that the
+* suite header compiles its move_family_spec() provider, builds the default
+* option set, requests a PDF report, and hands the module spec to run_module.
+* The section translation units supply the predicate bodies the spec's entries
+* reference.
 *
 *
 * requires:  C++20
-* path:  /tests/cpp/move_family_tests_runner.cpp
-* author(s): Samuel 'teer' Neal-Blim                       created: 2026.07.10
-******************************************************************************/
-
+* path:      /tests/cpp/move_family_tests_runner.cpp
+* link(s):   TBA
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.10
+*                                                            revised: 2026.12.28
+*******************************************************************************/
 #define DTEST_SPEC_MODE
 
 #include <string>

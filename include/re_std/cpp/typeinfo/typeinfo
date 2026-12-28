@@ -17,7 +17,22 @@
 * evaluation support for type_info comparisons ride along from the std
 * type with no re_std involvement.
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <typeinfo>, or one of the
+* headers it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. Without RTTI (RE_STD_HAS_RTTI, in
+* config.hpp) it is empty.
+*
+*
+* requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/typeinfo/typeinfo
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
@@ -27,42 +42,40 @@
 /*
 TABLE OF CONTENTS
 =================
-I.    type_info
-      ---------
-
-II.   bad_cast
-      --------
-
-III.  bad_typeid
-      ----------
+1.  TYPE_INFO
+    ---------
+2.  BAD_CAST
+    --------
+3.  BAD_TYPEID
+    ----------
 */
 
-#ifndef RE_STD_TYPEINFO_TYPEINFO
-#define RE_STD_TYPEINFO_TYPEINFO 1
+#ifndef RE_STD_TYPEINFO
+#define RE_STD_TYPEINFO 1
 
 // re_std
 #include "../../config.hpp"  // RE_STD_* configuration
 
 
-// =============================================================================
-// I.   type_info
-// =============================================================================
+//==============================================================================
+// 1.  TYPE_INFO
+//==============================================================================
 
 #include "./type_info.hpp"
 
 
-// =============================================================================
-// II.  bad_cast
-// =============================================================================
+//==============================================================================
+// 2.  BAD_CAST
+//==============================================================================
 
 #include "./bad_cast.hpp"
 
 
-// =============================================================================
-// III. bad_typeid
-// =============================================================================
+//==============================================================================
+// 3.  BAD_TYPEID
+//==============================================================================
 
 #include "./bad_typeid.hpp"
 
 
-#endif  // RE_STD_TYPEINFO_TYPEINFO
+#endif  // RE_STD_TYPEINFO

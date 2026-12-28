@@ -30,13 +30,14 @@
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_STACK_STACK
-#define RE_STD_STACK_STACK 1
+#ifndef RE_STD_STACK
+#define RE_STD_STACK 1
 
 // re_std
 #include "./stack.hpp"          // stack
 #include "./stack_compare.hpp"  // the six, and <=>
 #include "./stack_swap.hpp"     // swap
+
 
 // the formatter, where <format> is there; where <format> comes later it
 // brings it itself
@@ -45,4 +46,4 @@
 #endif  // RE_STD_FORMAT_FORMATTER_HPP
 
 
-#endif  // RE_STD_STACK_STACK
+#endif  // RE_STD_STACK

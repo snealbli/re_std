@@ -59,25 +59,39 @@
 *
 *   std::chrono is itself C++11, so the module's floor is C++11 and there
 * is no back-port win on the core types. What re_std adds there is one
-* implementation with one behaviour -- including a documented, honest
+* implementation with one behaviour - including a documented, honest
 * answer for steady_clock::is_steady on platforms without a monotonic
 * source, where implementations otherwise differ.
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <chrono>, or one of the
+* headers it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/chrono/chrono
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.24
 *******************************************************************************/
 
-#ifndef RE_STD_CHRONO_CHRONO
-#define RE_STD_CHRONO_CHRONO 1
+#ifndef RE_STD_CHRONO
+#define RE_STD_CHRONO 1
 
 // re_std
 #include "../../config.hpp"  // RE_STD_* configuration
 
-
-// -- duration ---------------------------------------------------------------
+// duration
 #include "./duration_fwd.hpp"
 #include "./treat_as_floating_point.hpp"
 #include "./duration_values.hpp"
@@ -90,7 +104,7 @@
 #include "./duration_compare_three_way.hpp"
 #include "./duration_typedefs.hpp"
 
-// -- time_point -------------------------------------------------------------
+// time_point
 #include "./time_point.hpp"
 #include "./time_point_common_type.hpp"
 #include "./time_point_cast.hpp"
@@ -98,7 +112,7 @@
 #include "./time_point_compare.hpp"
 #include "./time_point_compare_three_way.hpp"
 
-// -- clocks -----------------------------------------------------------------
+// clocks
 #include "./system_clock.hpp"
 #include "./steady_clock.hpp"
 #include "./high_resolution_clock.hpp"
@@ -110,13 +124,13 @@
 #include "./leap_second_info.hpp"
 #include "./is_clock.hpp"
 
-// -- rounding ---------------------------------------------------------------
+// rounding
 #include "./floor.hpp"
 #include "./ceil.hpp"
 #include "./round.hpp"
 #include "./abs.hpp"
 
-// -- calendar ---------------------------------------------------------------
+// calendar
 #include "./last_spec.hpp"
 #include "./day.hpp"
 #include "./month.hpp"
@@ -133,22 +147,22 @@
 #include "./year_month_weekday_last.hpp"
 #include "./calendar_operators.hpp"
 
-// -- times of a day ---------------------------------------------------------
+// times of a day
 #include "./local_time.hpp"
 #include "./hh_mm_ss.hpp"
 #include "./clock_hours.hpp"
 
-// -- hashes -----------------------------------------------------------------
+// hashes
 #include "./chrono_hash.hpp"
 
-// -- literals ---------------------------------------------------------------
+// literals
 #include "./chrono_literals.hpp"
 
-// -- formatters, where <format> is there ------------------------------------
+// formatters, where <format> is there
 #if defined(RE_STD_FORMAT_FORMATTER_HPP)
     #include "./chrono_format.hpp"
     #include "./local_time_format.hpp"
 #endif  // RE_STD_FORMAT_FORMATTER_HPP
 
 
-#endif  // RE_STD_CHRONO_CHRONO
+#endif  // RE_STD_CHRONO

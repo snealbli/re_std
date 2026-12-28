@@ -4,7 +4,7 @@
 * ranges umbrella header:
 *   Pulls in every public symbol of the <ranges> module that is
 * currently shipped in re_std. Mirrors the convention for #include
-* <ranges> — users may include this header to obtain the full
+* <ranges> - users may include this header to obtain the full
 * surface, or include the individual granular modules for finer
 * control over compile-time cost.
 *
@@ -20,17 +20,17 @@
 *   - Phase R9:  unreachable_sentinel_t + unbounded iota_view
 *   - Phase R10: range_adaptor_closure + operator| pipe syntax across
 *                all shipped views::*
-*   - Phase R11: as_rvalue_view (C++23) — pipe-enabled
-*   - Phase R12: stride_view (C++23, forward category) — pipe-enabled
-*   - Phase R13: chunk_view (C++23, forward category) — pipe-enabled
-*   - Phase R14: chunk_by_view (C++23, forward category) — pipe-enabled
-*   - Phase R15: slide_view (C++23, forward category) — pipe-enabled
-*   - Phase R16: split_view (C++23, single-element delimiter) — pipe-enabled
+*   - Phase R11: as_rvalue_view (C++23) - pipe-enabled
+*   - Phase R12: stride_view (C++23, forward category) - pipe-enabled
+*   - Phase R13: chunk_view (C++23, forward category) - pipe-enabled
+*   - Phase R14: chunk_by_view (C++23, forward category) - pipe-enabled
+*   - Phase R15: slide_view (C++23, forward category) - pipe-enabled
+*   - Phase R16: split_view (C++23, single-element delimiter) - pipe-enabled
 *   - Phase R17: repeat_view (C++23, bounded + unbounded)
-*   - Phase R18: join_with_view (C++23, single-value separator) — pipe-enabled
-*   - Phase R19: as_const_view (C++23, simplified) — pipe-enabled
+*   - Phase R18: join_with_view (C++23, single-value separator) - pipe-enabled
+*   - Phase R19: as_const_view (C++23, simplified) - pipe-enabled
 *   - Phase R21: output_range trait + viewable_range trait + lazy_split_view (C++20)
-*   - Phase R22: internal utilities — re_std::iter_move CPO +
+*   - Phase R22: internal utilities - re_std::iter_move CPO +
 *                iter_rvalue_reference_t (in iterator/), basic_const_iterator +
 *                iter_const_reference_t (in iterator/), non_propagating_cache
 *                + movable_box (ranges/internal/). Upgraded as_rvalue_view to
@@ -38,38 +38,38 @@
 *                as a thin wrapper over basic_const_iterator (dropping ~250
 *                lines of duplicated iterator surface).
 *   - Phase R23: range_rvalue_reference_t, range_const_reference_t,
-*                constant_range — three one-liner traits over R22's machinery.
-*   - Phase R24: ranges:: niebloid CPOs — begin / end / cbegin / cend /
+*                constant_range - three one-liner traits over R22's machinery.
+*   - Phase R24: ranges:: niebloid CPOs - begin / end / cbegin / cend /
 *                rbegin / rend / crbegin / crend / size / ssize / empty /
 *                data / cdata. All 13 in a single file using the same
 *                priority<N> + poison-pill ADL pattern as iter_move (R22).
 *                Live in re_std::ranges:: sub-namespace to avoid collision
 *                with the existing flat-namespace re_std::begin et al.
 *                ordinary-template overloads in <iterator>.
-*   - Phase R25: join_view upgrade — removed the static_assert that
+*   - Phase R25: join_view upgrade - removed the static_assert that
 *                rejected prvalue inner ranges. The view now carries a
 *                mutable non_propagating_cache; iterators use tag-
 *                dispatched _materialize_inner / _current_inner helpers
 *                so reference inners pay zero overhead while prvalue
 *                inners route through the cache.
-*   - Phase R26: repeat_view upgrade — stored value now lives in a
+*   - Phase R26: repeat_view upgrade - stored value now lives in a
 *                movable_box (the R22 utility). The view's default ctor
 *                is well-formed for any T; non-default-constructible T
 *                leaves the box empty until a value ctor populates it.
 *   - Phase R27: movable_box sweep across the 5 callable-storing
-*                adaptors — transform_view (m_fn), filter_view /
+*                adaptors - transform_view (m_fn), filter_view /
 *                take_while_view / drop_while_view / chunk_by_view
 *                (m_pred). Each adaptor's predicate or function is now
 *                wrapped, giving the views proper view-concept-
 *                compliant assignability even when the callable itself
 *                is a non-assignable lambda.
-*   - Phase R28: bidirectional upgrade — initially for stride_view,
+*   - Phase R28: bidirectional upgrade - initially for stride_view,
 *                chunk_view, slide_view; completed across chunk_by_view,
 *                split_view, join_view, join_with_view. Each iterator's
 *                category is now derived from the underlying via a
 *                nested _bidi_clamp trait; bidi underlyings yield bidi
 *                adaptor iterators. stride_view tracks m_missing to
-*                recover the correct last stride boundary on -- from
+*                recover the correct last stride boundary on - from
 *                end. join_with_view restructured ++ so canonical
 *                separator state has m_outer at the next non-empty
 *                inner (allows forward / backward equality).
@@ -95,15 +95,30 @@
 * basic_istream_view (needs iostream); views::counted; cartesian_product_view;
 * concat_view (needs variant); generator (needs coroutine).
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <ranges>, or one of the
+* headers it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/ranges/ranges
 * link(s):   TBA
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_RANGES_RANGES
-#define RE_STD_RANGES_RANGES 1
+#ifndef RE_STD_RANGES
+#define RE_STD_RANGES 1
 
 // FLOOR, FOR NOW: below C++11 this header is empty rather than an error
 // (README rule 5; re_std omits rather than degrades). The owner's ruling:
@@ -111,8 +126,7 @@
 #include "../../config.hpp"  // RE_STD_* configuration
 #if RE_STD_LANG_IS_CPP11_OR_HIGHER
 
-
-// I.    foundations (no concept dependencies, available C++98+)
+// foundations (no concept dependencies, available C++98+)
 #include "./dangling.hpp"
 #include "./from_range.hpp"
 #include "./view_base.hpp"
@@ -121,7 +135,7 @@
 #include "./subrange_kind.hpp"
 #include "./unreachable_sentinel_t.hpp"
 
-// II.   range type aliases (C++11+)
+// range type aliases (C++11+)
 #include "./iterator_t.hpp"
 #include "./sentinel_t.hpp"
 #include "./range_value_t.hpp"
@@ -129,78 +143,77 @@
 #include "./range_reference_t.hpp"
 #include "./range_size_t.hpp"
 
-// II.b  range type aliases unblocked by R22 (depend on iter_move CPO / basic_const_iterator)
+// range type aliases unblocked by R22 (depend on iter_move CPO / basic_const_iterator)
 #include "./range_rvalue_reference_t.hpp"  // R23
 #include "./range_const_reference_t.hpp"   // R23
 
-// III.  core types (C++11+)
+// core types (C++11+)
 #include "./view_interface.hpp"
 #include "./subrange.hpp"
 
-// IV.   borrowed-range helpers (C++11+)
+// borrowed-range helpers (C++11+)
 #include "./borrowed_iterator_t.hpp"
 #include "./borrowed_subrange_t.hpp"
 
-// V.    range concept layer (Phase R2)
+// range concept layer (Phase R2)
 #include "./range.hpp"
 #include "./sized_range.hpp"
 #include "./common_range.hpp"
 #include "./borrowed_range.hpp"
 #include "./view.hpp"
 
-// VI.   iterator-category-based range concepts (Phase R2)
+// iterator-category-based range concepts (Phase R2)
 #include "./input_range.hpp"
 #include "./forward_range.hpp"
 #include "./bidirectional_range.hpp"
 #include "./random_access_range.hpp"
 #include "./contiguous_range.hpp"  // C++20+ only
 
-// VI.b  additional concept traits (Phase R21)
+// additional concept traits (Phase R21)
 #include "./output_range.hpp"    // R21 (two-parameter trait)
 #include "./viewable_range.hpp"  // R21 (disjunction trait)
 #include "./constant_range.hpp"  // R23 (depends on range_const_reference_t)
 
-// VII.  pipe infrastructure (Phase R10)
+// pipe infrastructure (Phase R10)
 #include "./range_adaptor_closure.hpp"
 
-// VII.b R22 internal utilities (exposition-only in std, re_std::internal::)
+// R22 internal utilities (exposition-only in std, re_std::internal::)
 #include "./non_propagating_cache.hpp"
 #include "./movable_box.hpp"
 
-// VII.c ranges:: niebloid CPOs (Phase R24) — 13 customisation point
-//       objects in re_std::ranges:: sub-namespace
+// ranges:: customisation points, thirteen of them
 #include "./ranges_access.hpp"
 
-// VIII. view factories (Phase R3; iota_view extended in Phase R9)
+// view factories (Phase R3; iota_view extended in Phase R9)
 #include "./empty_view.hpp"
 #include "./single_view.hpp"
 #include "./iota_view.hpp"
 
-// IX.   range-wrapping adaptors + views::all closure (Phase R4 / R10)
+// range-wrapping adaptors + views::all closure (Phase R4 / R10)
 #include "./ref_view.hpp"
 #include "./owning_view.hpp"
 #include "./all.hpp"
 
-// X.    substantive view adaptors (Phase R5; pipe-enabled R10)
+// substantive view adaptors (Phase R5; pipe-enabled R10)
 #include "./take_view.hpp"
 #include "./drop_view.hpp"
 #include "./transform_view.hpp"
 
-// XI.   filter + reverse (Phase R6; pipe-enabled R10)
+// filter + reverse (Phase R6; pipe-enabled R10)
 #include "./filter_view.hpp"
 #include "./reverse_view.hpp"
 
-// XII.  predicate-driven slicing (Phase R7; pipe-enabled R10)
+// predicate-driven slicing (Phase R7; pipe-enabled R10)
 #include "./take_while_view.hpp"
 #include "./drop_while_view.hpp"
 
-// XIII. range-of-ranges flattening (Phase R8; pipe-enabled R10)
+// range-of-ranges flattening (Phase R8; pipe-enabled R10)
 #include "./join_view.hpp"
 
-// XIII.b lazy_split_view (Phase R21) — input-friendly split, complements R16's split_view
+// lazy_split_view (Phase R21) - input-friendly split, complements R16's split_view
 #include "./lazy_split_view.hpp"
 
-// XIV.  C++23 adaptors (Phases R11+)
+// C++23 adaptors (Phases R11+)
 #include "./as_rvalue_view.hpp"  // R11
 #include "./stride_view.hpp"     // R12
 #include "./chunk_view.hpp"      // R13
@@ -211,7 +224,7 @@
 #include "./join_with_view.hpp"  // R18 (single separator)
 #include "./as_const_view.hpp"   // R19 (simplified)
 
-// XV.   the views of tuples, and a common end (Phase R30)
+// the views of tuples, and a common end (Phase R30)
 #include "./common_view.hpp"
 #include "./elements_view.hpp"
 #include "./enumerate_view.hpp"
@@ -219,10 +232,10 @@
 #include "./zip_transform_view.hpp"
 #include "./adjacent_view.hpp"
 
-// XVI.  a container of a range's elements (Phase R31)
+// a container of a range's elements (Phase R31)
 #include "./to.hpp"
 
 #endif  // floor, for now
 
 
-#endif  // RE_STD_RANGES_RANGES
+#endif  // RE_STD_RANGES

@@ -44,8 +44,8 @@
 *                                                            revised: 2026.12.23
 *******************************************************************************/
 
-#ifndef RE_STD_RANDOM_RANDOM
-#define RE_STD_RANDOM_RANDOM 1
+#ifndef RE_STD_RANDOM
+#define RE_STD_RANDOM 1
 
 // re_std
 #include "../../config.hpp"  // RE_STD_* configuration
@@ -91,4 +91,4 @@
 #include "./piecewise_linear_distribution.hpp"    // a line graph
 
 
-#endif  // RE_STD_RANDOM_RANDOM
+#endif  // RE_STD_RANDOM

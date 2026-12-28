@@ -34,8 +34,8 @@
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_QUEUE_QUEUE
-#define RE_STD_QUEUE_QUEUE 1
+#ifndef RE_STD_QUEUE
+#define RE_STD_QUEUE 1
 
 // re_std
 #include "./priority_queue.hpp"       // priority_queue
@@ -45,6 +45,7 @@
 #include "./queue_swap.hpp"           // swap
 #include "../functional/greater.hpp"  // greater
 
+
 // the formatters, where <format> is there; where <format> comes later it
 // brings them itself
 #if defined(RE_STD_FORMAT_FORMATTER_HPP)
@@ -52,4 +53,4 @@
 #endif  // RE_STD_FORMAT_FORMATTER_HPP
 
 
-#endif  // RE_STD_QUEUE_QUEUE
+#endif  // RE_STD_QUEUE

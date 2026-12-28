@@ -22,15 +22,30 @@
 *   As std's does, it brings begin, end, size and the rest of their family too,
 * from C++11 (iterator/range_access.hpp).
 *
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <array>, or one of the headers
+* it includes for a part.
 *
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/array/array_umbrella
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.25
 *******************************************************************************/
 
-#ifndef RE_STD_ARRAY_ARRAY_UMBRELLA
-#define RE_STD_ARRAY_ARRAY_UMBRELLA 1
+#ifndef RE_STD_ARRAY_UMBRELLA
+#define RE_STD_ARRAY_UMBRELLA 1
 
 // FROM C++98: the array is C++98's now (array.hpp), for math's geometry,
 // whose floor is C++98.
@@ -51,4 +66,4 @@
 #include "../iterator/range_access.hpp"
 
 
-#endif  // RE_STD_ARRAY_ARRAY_UMBRELLA
+#endif  // RE_STD_ARRAY_UMBRELLA

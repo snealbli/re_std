@@ -30,8 +30,8 @@
 *                                                            revised: 2026.12.26
 *******************************************************************************/
 
-#ifndef RE_STD_MAP_MAP
-#define RE_STD_MAP_MAP 1
+#ifndef RE_STD_MAP
+#define RE_STD_MAP 1
 
 // re_std
 #include "./map.hpp"                     // map
@@ -46,4 +46,4 @@
 #include "../iterator/range_access.hpp"  // begin, end, size ...
 
 
-#endif  // RE_STD_MAP_MAP
+#endif  // RE_STD_MAP

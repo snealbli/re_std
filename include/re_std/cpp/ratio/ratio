@@ -10,9 +10,24 @@
 *   <ratio> exists almost entirely to serve <chrono>. duration<Rep,
 * Period> carries its tick period as a ratio, and every duration_cast is
 * a ratio_divide resolved at compile time. Nothing here is meant to be
-* used at run time -- there is no ratio object to construct.
+* used at run time - there is no ratio object to construct.
+*
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <ratio>, or one of the headers
+* it includes for a part.
+*
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
 *
 *
+* requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/ratio/ratio
 * link(s):   TBA
 * author(s): TBA                                             created: 2026.08.25
@@ -22,36 +37,33 @@
 /*
 TABLE OF CONTENTS
 =================
-I.    THE CLASS
-      ---------
-
-II.   ARITHMETIC
-      ----------
-
-III.  COMPARISON
-      ----------
-
-IV.   SI PREFIX TYPEDEFS
-      ------------------
+1.  THE CLASS
+    ---------
+2.  ARITHMETIC
+    ----------
+3.  COMPARISON
+    ----------
+4.  SI PREFIX TYPEDEFS
+    ------------------
 */
 
-#ifndef RE_STD_RATIO_RATIO
-#define RE_STD_RATIO_RATIO 1
+#ifndef RE_STD_RATIO
+#define RE_STD_RATIO 1
 
 // re_std
 #include "../../config.hpp"  // RE_STD_* configuration
 
 
-// =============================================================================
-// I.   THE CLASS
-// =============================================================================
+//==============================================================================
+// 1.  THE CLASS
+//==============================================================================
 
 #include "./ratio.hpp"
 
 
-// =============================================================================
-// II.  ARITHMETIC
-// =============================================================================
+//==============================================================================
+// 2.  ARITHMETIC
+//==============================================================================
 
 #include "./ratio_add.hpp"
 #include "./ratio_subtract.hpp"
@@ -59,9 +71,9 @@ IV.   SI PREFIX TYPEDEFS
 #include "./ratio_divide.hpp"
 
 
-// =============================================================================
-// III. COMPARISON
-// =============================================================================
+//==============================================================================
+// 3.  COMPARISON
+//==============================================================================
 
 #include "./ratio_equal.hpp"
 #include "./ratio_not_equal.hpp"
@@ -71,11 +83,11 @@ IV.   SI PREFIX TYPEDEFS
 #include "./ratio_greater_equal.hpp"
 
 
-// =============================================================================
-// IV.  SI PREFIX TYPEDEFS
-// =============================================================================
+//==============================================================================
+// 4.  SI PREFIX TYPEDEFS
+//==============================================================================
 
 #include "./ratio_typedefs.hpp"
 
 
-#endif  // RE_STD_RATIO_RATIO
+#endif  // RE_STD_RATIO

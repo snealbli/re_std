@@ -40,8 +40,8 @@
 *                                                            revised: 2026.12.23
 *******************************************************************************/
 
-#ifndef RE_STD_CHARCONV_CHARCONV
-#define RE_STD_CHARCONV_CHARCONV 1
+#ifndef RE_STD_CHARCONV
+#define RE_STD_CHARCONV 1
 
 // re_std
 #include "../../config.hpp"           // RE_STD_* configuration
@@ -54,4 +54,4 @@
 #include "./from_chars_floating.hpp"  // from_chars of a floating-point value
 
 
-#endif  // RE_STD_CHARCONV_CHARCONV
+#endif  // RE_STD_CHARCONV
