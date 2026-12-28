@@ -14,8 +14,25 @@
 re_std_add_test(re_std_algorithm_tests
     SOURCES algorithm_tests_runner.cpp
             algorithm_tests_compare.cpp
+            algorithm_tests_effort.cpp
             algorithm_tests_modify.cpp
             algorithm_tests_order.cpp
             algorithm_tests_search.cpp
             algorithm_tests_swap.cpp
     LEVELS  98 11 14 17 20 23)
+
+re_std_add_test(re_std_ranges_algorithm_look_tests
+    SOURCES ranges_algorithm_tests_look.cpp
+    LEVELS  11 14 17 20 23)
+
+re_std_add_test(re_std_ranges_algorithm_write_tests
+    SOURCES ranges_algorithm_tests_write.cpp
+    LEVELS  11 14 17 20 23)
+
+re_std_add_test(re_std_ranges_algorithm_order_tests
+    SOURCES ranges_algorithm_tests_order.cpp
+    LEVELS  11 14 17 20 23)
+
+re_std_add_test(re_std_ranges_algorithm_std_tests
+    SOURCES ranges_algorithm_tests_std.cpp
+    LEVELS  20 23)
