@@ -1,0 +1,37 @@
+/*******************************************************************************
+* re_std [streambuf]                                                   streambuf
+*
+* <streambuf>, whole but for what asks a locale:
+*   basic_streambuf, and streambuf and wstreambuf.
+*
+* HOW TO USE
+* ----------
+*   Include this header for the whole of re_std's <streambuf>, or one of the
+* headers it includes for a part.
+*
+* OPTIONS
+* -------
+*   None: nothing in this header is chosen at run time.
+*
+* CONFIGURATION
+* -------------
+*   None: no knob of its own changes it. The language level config.hpp finds
+* chooses what it declares.
+*
+*
+* requires:  C++11 <--> C++26
+* path:      /include/re_std/cpp/streambuf/streambuf
+* link(s):   TBA
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
+*                                                            revised: 2026.12.26
+*******************************************************************************/
+
+#ifndef RE_STD_STREAMBUF
+#define RE_STD_STREAMBUF 1
+
+// re_std
+#include "../../config.hpp"       // RE_STD_* configuration
+#include "./basic_streambuf.hpp"  // basic_streambuf
+
+
+#endif  // RE_STD_STREAMBUF
