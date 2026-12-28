@@ -86,6 +86,8 @@ target_include_directories(re_std INTERFACE
 #                                  extension, as the standard's have none
 #     share/cmake/re_std           what find_package(re_std) reads
 #     share/pkgconfig/re_std.pc    the same for pkg-config
+#     share/licenses/re_std        the licence, and that of the Unicode data in
+#                                  two of the headers, which goes with them
 if (RE_STD_INSTALL)
     include(CMakePackageConfigHelpers)
     set(_re_std_package "${CMAKE_INSTALL_DATADIR}/cmake/re_std")
@@ -95,6 +97,11 @@ if (RE_STD_INSTALL)
             COMPONENT   re_std
             PATTERN ".*" EXCLUDE
             PATTERN "*~" EXCLUDE)
+
+    install(FILES       "${PROJECT_SOURCE_DIR}/LICENSE"
+                        "${PROJECT_SOURCE_DIR}/docs/unicode_license_v3.txt"
+            DESTINATION "${CMAKE_INSTALL_DATADIR}/licenses/re_std"
+            COMPONENT   re_std)
 
     install(TARGETS re_std EXPORT re_std_targets)
     install(EXPORT      re_std_targets
