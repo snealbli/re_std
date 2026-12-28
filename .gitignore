@@ -1,0 +1,4 @@
+# what a build makes
+/out/
+/build/
+__pycache__/
