@@ -72,29 +72,29 @@ TABLE OF CONTENTS
 // RE_STD_VERSION_MAJOR
 //   constant: the major version: 0 until 1.0.0, then a change that breaks
 // the stable API.
-#define RE_STD_VERSION_MAJOR        0
+#define RE_STD_VERSION_MAJOR        1
 
 // 1.1.2
 // RE_STD_VERSION_MINOR
 //   constant: the minor version: a release that adds to the API.
-#define RE_STD_VERSION_MINOR        9
+#define RE_STD_VERSION_MINOR        0
 
 // 1.1.3
 // RE_STD_VERSION_PATCH
 //   constant: the patch version: a release that only fixes.
-#define RE_STD_VERSION_PATCH        1
+#define RE_STD_VERSION_PATCH        0
 
 // 1.1.4
 // RE_STD_VERSION_PRERELEASE
 //   constant: the pre-release label, as a string: "dev" while the release is
 // being built, "rc.1" and so on for its candidates, and "" for the release.
-#define RE_STD_VERSION_PRERELEASE   ""
+#define RE_STD_VERSION_PRERELEASE   "dev"
 
 // 1.1.5
 // RE_STD_VERSION_IS_RELEASE
 //   constant: 1 for a release, 0 while the label is not empty, so that #if
 // can tell the two apart.
-#define RE_STD_VERSION_IS_RELEASE   1
+#define RE_STD_VERSION_IS_RELEASE   0
 
 // 1.2    Its forms
 //------------------------------------------------------------------------------
@@ -102,7 +102,7 @@ TABLE OF CONTENTS
 // RE_STD_VERSION_STRING
 //   constant: the version as semantic versioning spells it: the three
 // numbers, and the label after a hyphen where there is one.
-#define RE_STD_VERSION_STRING       "0.9.1"
+#define RE_STD_VERSION_STRING       "1.0.0-dev"
 
 // 1.2.2
 // RE_STD_VERSION_NUMBER
