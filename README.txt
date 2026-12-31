@@ -36,5 +36,12 @@ Reading on
     docs/re_std_modules.html         every module, and the levels it works at
     docs/re_std_compatibility.html   every facility, beside std's
 
+Licence
+-------
+MIT: LICENSE. Three headers hold others' work too, whose notices go with them:
+    docs/freebsd_catrig_license.txt  complex/kernel_hyperbolic.hpp
+    docs/unicode_license_v3.txt      chrono/windows_zones.hpp and
+                                     format/format_characters.hpp
+
 re_std was a part of djinterp, https://github.com/djinterp/djinterp, up to
 0.9.0. The two are released together, with one version, up to 1.0.0.

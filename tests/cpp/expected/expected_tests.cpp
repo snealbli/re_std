@@ -12,6 +12,7 @@
 * requires:  C++98 <--> C++26
 * path:      /tests/cpp/expected/expected_tests.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
 *******************************************************************************/

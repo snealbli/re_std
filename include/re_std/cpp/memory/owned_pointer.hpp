@@ -24,6 +24,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/memory/owned_pointer.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.27
 *                                                            revised: 2026.12.27
 *******************************************************************************/

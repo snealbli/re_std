@@ -8,6 +8,7 @@
 * requires:  C++98 <--> C++23
 * path:      /tests/cpp/algorithm/algorithm_tests_runner.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.27
 *******************************************************************************/

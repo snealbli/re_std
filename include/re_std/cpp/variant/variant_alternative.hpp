@@ -28,6 +28,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/variant/variant_alternative.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): TBA                                             created: 2026.05.20
 *                                                            revised: 2026.12.27
 *******************************************************************************/

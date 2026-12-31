@@ -31,6 +31,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/type_traits/remove_all_extents.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.04.28
 *                                                            revised: 2026.12.21
 *******************************************************************************/

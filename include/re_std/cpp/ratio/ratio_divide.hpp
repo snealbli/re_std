@@ -34,6 +34,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/ratio/ratio_divide.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21
 *******************************************************************************/

@@ -30,6 +30,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/format/format_characters.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT AND Unicode-3.0
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.24
 *******************************************************************************/

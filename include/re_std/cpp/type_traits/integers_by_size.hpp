@@ -25,6 +25,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/type_traits/integers_by_size.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
 *******************************************************************************/

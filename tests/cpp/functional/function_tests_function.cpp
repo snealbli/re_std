@@ -9,6 +9,7 @@
 * requires:  C++20
 * path:      /tests/cpp/functional/function_tests_function.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.11.11
 *                                                            revised: 2026.12.21
 *******************************************************************************/

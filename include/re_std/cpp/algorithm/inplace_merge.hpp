@@ -50,6 +50,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/algorithm/inplace_merge.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.13
 *                                                            revised: 2026.12.27
 *******************************************************************************/

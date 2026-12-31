@@ -25,6 +25,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/ranges/enumerate_view.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.25
 *                                                            revised: 2026.12.27
 *******************************************************************************/

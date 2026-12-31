@@ -9,6 +9,7 @@
 * requires:  C++11 <--> C++26
 * path:      /tests/cpp/exception/nested_exception_tests.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
 *******************************************************************************/

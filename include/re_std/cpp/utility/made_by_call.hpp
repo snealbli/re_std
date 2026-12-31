@@ -23,6 +23,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/utility/made_by_call.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.26
 *                                                            revised: 2026.12.26
 *******************************************************************************/

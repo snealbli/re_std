@@ -86,8 +86,10 @@ target_include_directories(re_std INTERFACE
 #                                  extension, as the standard's have none
 #     share/cmake/re_std           what find_package(re_std) reads
 #     share/pkgconfig/re_std.pc    the same for pkg-config
-#     share/licenses/re_std        the licence, and that of the Unicode data in
-#                                  two of the headers, which goes with them
+#     share/licenses/re_std        the licence, and the notices of what others
+#                                  wrote in three of the headers, the Unicode
+#                                  data and FreeBSD's catrig.c, which go with
+#                                  them
 if (RE_STD_INSTALL)
     include(CMakePackageConfigHelpers)
     set(_re_std_package "${CMAKE_INSTALL_DATADIR}/cmake/re_std")
@@ -99,6 +101,7 @@ if (RE_STD_INSTALL)
             PATTERN "*~" EXCLUDE)
 
     install(FILES       "${PROJECT_SOURCE_DIR}/LICENSE"
+                        "${PROJECT_SOURCE_DIR}/docs/freebsd_catrig_license.txt"
                         "${PROJECT_SOURCE_DIR}/docs/unicode_license_v3.txt"
             DESTINATION "${CMAKE_INSTALL_DATADIR}/licenses/re_std"
             COMPONENT   re_std)

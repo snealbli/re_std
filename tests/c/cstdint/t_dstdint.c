@@ -49,6 +49,7 @@
 * requires:  C17
 * path:      /tests/c/cstdint/t_dstdint.c
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.09.29
 *                                                            revised: 2026.12.28
 *******************************************************************************/

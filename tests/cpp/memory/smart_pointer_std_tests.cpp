@@ -14,6 +14,7 @@
 * requires:  C++20 <--> C++26
 * path:      /tests/cpp/memory/smart_pointer_std_tests.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.27
 *                                                            revised: 2026.12.27
 *******************************************************************************/

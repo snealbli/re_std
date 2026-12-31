@@ -25,6 +25,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/system_error/is_error_condition_enum.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.12.21
 *******************************************************************************/
