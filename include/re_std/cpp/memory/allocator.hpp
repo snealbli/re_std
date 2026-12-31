@@ -79,7 +79,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/memory/allocator.hpp
 * link(s):   TBA
-* author(s): re_std contributors                             created: 2026.05.01
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.01
 *                                                            revised: 2026.12.27
 *******************************************************************************/
 

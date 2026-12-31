@@ -26,7 +26,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/iterator/crbegin.hpp
 * link(s):   TBA
-* author(s): re_std contributors                             created: 2026.05.08
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.08
 *                                                            revised: 2026.12.26
 *******************************************************************************/
 

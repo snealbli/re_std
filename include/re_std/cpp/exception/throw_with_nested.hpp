@@ -31,7 +31,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/exception/throw_with_nested.hpp
 * link(s):   TBA
-* author(s): re_std contributors                             created: 2026.06.04
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.26
 *******************************************************************************/
 

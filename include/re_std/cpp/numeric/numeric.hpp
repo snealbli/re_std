@@ -49,7 +49,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/numeric/numeric.hpp
 * link(s):   TBA
-* author(s): re_std contributors                             created: 2026.05.09
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.09
 *                                                            revised: 2026.12.27
 *******************************************************************************/
 
