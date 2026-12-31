@@ -9,7 +9,7 @@
 #     Or a copy the build fetches itself:
 #       include(FetchContent)
 #       FetchContent_Declare(re_std
-#           GIT_REPOSITORY https://github.com/djinterp/re_std.git
+#           GIT_REPOSITORY https://github.com/snealbli/re_std.git
 #           GIT_TAG        v0.9.1)
 #       FetchContent_MakeAvailable(re_std)
 #       target_link_libraries(program PRIVATE re_std::re_std)
