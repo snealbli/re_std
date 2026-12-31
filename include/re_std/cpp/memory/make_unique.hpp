@@ -36,7 +36,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/memory/make_unique.hpp
 * link(s):   TBA
-* author(s): re_std contributors                             created: 2026.05.02
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.02
 *                                                            revised: 2026.12.21
 *******************************************************************************/
 

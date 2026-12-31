@@ -27,7 +27,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/utility/cmp.hpp
 * link(s):   TBA
-* author(s): re_std team                                     created: 2026.05.02
+* author(s): Samuel 'teer' Neal-Blim                         created: 2026.05.02
 *                                                            revised: 2026.12.21
 *******************************************************************************/
 
