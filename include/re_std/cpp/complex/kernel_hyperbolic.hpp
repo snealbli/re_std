@@ -17,6 +17,10 @@
 * Hull, Fairgrieve and Tang's as FreeBSD's catrig.c has them. The branch cuts
 * and the values at the zeros, the infinities and the NaNs are C's Annex G's.
 *
+*   THE INVERSE FUNCTIONS FOLLOW FreeBSD's catrig.c, by Stephen
+* Montgomery-Smith. Its licence is in docs/freebsd_catrig_license.txt and has to
+* go with this file.
+*
 * HOW TO USE
 * ----------
 *   Not included by a program: the module's headers include it.
@@ -34,6 +38,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/complex/kernel_hyperbolic.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT AND BSD-2-Clause
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.23
 *******************************************************************************/

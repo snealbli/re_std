@@ -19,6 +19,7 @@
 #
 # path:      /scripts/gen_chrono_windows_zones.py
 # link(s):   TBA
+# SPDX-License-Identifier: MIT
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 #                                                            revised: 2026.12.24
 #*******************************************************************************
@@ -63,6 +64,7 @@ TOP = '''\
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/chrono/windows_zones.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT AND Unicode-3.0
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.24
 *                                                            revised: 2026.12.24
 *******************************************************************************/

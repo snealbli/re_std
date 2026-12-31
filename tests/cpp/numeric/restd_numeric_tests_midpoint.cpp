@@ -11,6 +11,7 @@
 * requires:  C++11
 * path:      /tests/cpp/numeric/restd_numeric_tests_midpoint.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 *                                                            revised: 2026.12.22
 *******************************************************************************/

@@ -36,6 +36,7 @@
 * requires:  C++20
 * path:      /tests/cpp/move_family_tests.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.07.10
 *                                                            revised: 2026.12.21
 *******************************************************************************/

@@ -25,6 +25,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/cstddef/ptrdiff_t.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): TBA                                             created: 2026.08.25
 *                                                            revised: 2026.12.21
 *******************************************************************************/

@@ -29,6 +29,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/expected/unexpected_compare.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): TBA                                             created: 2026.05.19
 *                                                            revised: 2026.12.21
 *******************************************************************************/

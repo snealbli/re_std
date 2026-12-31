@@ -35,6 +35,7 @@
 #
 # path:      /scripts/port_math_kernels.py
 # link(s):   TBA
+# SPDX-License-Identifier: MIT
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.22
 #                                                            revised: 2026.12.22
 #*******************************************************************************
@@ -645,7 +646,8 @@ def write_struct(writer, found, name, family):
         .replace('(limits::', '(numeric_limits<Float>::'))
 
 
-def banner(name, files, text, date, module='cmath', target=TARGET):
+def banner(name, files, text, date, module='cmath', target=TARGET,
+           licence='MIT'):
     """A generated header's banner: text is what it holds, or the paragraphs
     themselves."""
     rule = '*' * 79
@@ -680,7 +682,8 @@ def banner(name, files, text, date, module='cmath', target=TARGET):
               '*   None: no knob of its own changes it. The language level '
               'config.hpp finds', '* chooses what it declares.', '*', '*',
               '* requires:  C++98 <--> C++26',
-              '* path:      /' + target + name, '* link(s):   TBA']
+              '* path:      /' + target + name, '* link(s):   TBA',
+              '* SPDX-License-Identifier: ' + licence]
     author = "* author(s): Samuel 'teer' Neal-Blim"
     lines += [author + ('created: ' + date).rjust(80 - len(author)),
               '*' + ('revised: ' + date).rjust(79), rule + '/']
@@ -1312,6 +1315,13 @@ def complex_part(part, texts, writer, date):
                 'Kahan\'s, and Hull, Fairgrieve and Tang\'s as FreeBSD\'s '
                 'catrig.c has them. The branch cuts and the values at the '
                 'zeros, the infinities and the NaNs are C\'s Annex G\'s.')
+    licence = 'MIT'
+    if name == 'kernel_hyperbolic.hpp':
+        licence = 'MIT AND BSD-2-Clause'
+        about.append(
+            'THE INVERSE FUNCTIONS FOLLOW FreeBSD\'s catrig.c, by Stephen '
+            'Montgomery-Smith. Its licence is in '
+            'docs/freebsd_catrig_license.txt and has to go with this file.')
     guard = 'RE_STD_COMPLEX_' + re.sub(r'\W', '_', name).upper()
     table = '\n'.join('%d.  %s\n    %s' % (number, title, '-' * len(title))
                       for number, title in enumerate(titles, 1))
@@ -1330,7 +1340,8 @@ def complex_part(part, texts, writer, date):
             'their parts.\nnamespace complex_kernel\n{\n%s\n}  // '
             'complex_kernel\n\n}  // internal\n\n}  // re_std\n\n\n'
             '#endif  // %s\n'
-            % (banner(name, None, about, date, 'complex', COMPLEX_TARGET),
+            % (banner(name, None, about, date, 'complex', COMPLEX_TARGET,
+                      licence),
                table, guard, guard, '\n'.join(includes), knobs, body, guard))
 
 

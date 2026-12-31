@@ -22,6 +22,7 @@
 #
 # path:      /scripts/write_pages.py
 # link(s):   TBA
+# SPDX-License-Identifier: MIT
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.21
 #                                                            revised: 2026.12.21
 #*******************************************************************************

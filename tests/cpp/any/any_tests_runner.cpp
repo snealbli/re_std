@@ -8,6 +8,7 @@
 * requires:  C++20
 * path:      /tests/cpp/any/any_tests_runner.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.11.23
 *                                                            revised: 2026.12.21
 *******************************************************************************/

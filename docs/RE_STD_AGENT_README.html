@@ -719,6 +719,16 @@ database, or <code>chrono/windows_zones.hpp</code>, which
 <code>--check</code>. The data of the two that come from Unicode is under
 its licence, in <code>docs/unicode_license_v3.txt</code>, which has
 to go with it.</p>
+<h3 id="a-files-licence">A file's licence</h3>
+<p>re_std is under the MIT licence. Each file says so in its banner, on
+the line below <code>link(s):</code>, as
+<code>SPDX-License-Identifier: MIT</code>;
+<code>scripts/ci/check_licences.py</code> holds them to it. Before you
+write code after another's, read its licence: what is taken from it
+names both licences on that line, its notice goes into
+<code>docs/</code>, and the script's table has the two. So it is with
+<code>complex/kernel_hyperbolic.hpp</code>, whose inverse functions
+follow FreeBSD's <code>catrig.c</code>.</p>
 <h3 id="names-a-macro-may-have">Names a macro may have</h3>
 <p><code>&lt;windows.h&gt;</code> defines <code>near</code>,
 <code>far</code> and <code>small</code>, and <code>min</code> and

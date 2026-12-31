@@ -28,6 +28,7 @@
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/system_error/system_error
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.05
 *                                                            revised: 2026.10.01
 *******************************************************************************/

@@ -22,6 +22,7 @@
 #
 # path:      /scripts/gen_charconv_powers.py
 # link(s):   TBA
+# SPDX-License-Identifier: MIT
 # author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 #                                                            revised: 2026.12.23
 #*******************************************************************************
@@ -63,6 +64,7 @@ TOP = '''\
 * requires:  C++98 <--> C++26
 * path:      /include/re_std/cpp/charconv/charconv_powers.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.12.23
 *                                                            revised: 2026.12.23
 *******************************************************************************/

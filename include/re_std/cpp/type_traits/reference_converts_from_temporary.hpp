@@ -67,6 +67,7 @@
 * path:      /include/re_std/cpp/type_traits/reference_converts_from_temporary.hpp
 *                                      reference_converts_from_temporary.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.15
 *******************************************************************************/

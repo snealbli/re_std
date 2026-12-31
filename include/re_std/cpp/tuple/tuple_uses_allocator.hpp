@@ -39,6 +39,7 @@
 * requires:  C++11 <--> C++26
 * path:      /include/re_std/cpp/tuple/tuple_uses_allocator.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.08.13
 *                                                            revised: 2026.12.21
 *******************************************************************************/

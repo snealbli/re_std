@@ -5,6 +5,7 @@
 * requires:  C++20
 * path:      /tests/cpp/move_family_tests_utility_move.cpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): TBA                                             created: 2026.07.10
 *                                                            revised: 2026.12.21
 *******************************************************************************/

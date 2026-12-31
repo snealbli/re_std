@@ -38,6 +38,7 @@
 * requires:  C99 <--> C23
 * path:      /src/c/cstdint/dstdint.c
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.09.29
 *                                                            revised: 2026.12.28
 *******************************************************************************/

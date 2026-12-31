@@ -28,6 +28,7 @@
 * requires:  C++17 <--> C++26
 * path:      /include/re_std/cpp/span/as_bytes.hpp
 * link(s):   TBA
+* SPDX-License-Identifier: MIT
 * author(s): Samuel 'teer' Neal-Blim                         created: 2026.06.04
 *                                                            revised: 2026.12.21
 *******************************************************************************/
